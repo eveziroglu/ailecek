@@ -3,7 +3,7 @@
    yıldız geçişi, ortam sesleri ve aile seviyesi.
    Simgeler: resim/ (Fluent Emoji, MIT). Metinlerdeki simgeler ekrana gelirken kendiliğinden resme döner;
    resmi olmayan simge olduğu gibi kalır. İnsan figürü, peygamber, melek ve kutsal kavram resmedilmez. */
-const SAHNE_SURUM = "20261222-2019";
+const SAHNE_SURUM = "20261222-2124";
 
 const SAHNE = (() => {
   /* ---------- Üç boyutlu simgeler ---------- */

@@ -18,7 +18,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Ailecek">
-<link rel="stylesheet" href="yazi/yazi.css?v=20261222-2019">
+<link rel="stylesheet" href="yazi/yazi.css?v=20261222-2124">
 <style>
 /* Ailecek tasarım sistemi: tasarim/project/ altındaki tokens.json ve bundle.css'ten üretilir (python3 tasarim/esitle.py). Elle düzenlemeyin. */
 /* @tokenlar:başla */
@@ -963,6 +963,25 @@ body:is([data-ekran="toren"], [data-ekran="belge"], [data-ekran="kusfinal"], [da
 @media (max-height: 640px) { #cark-alan { gap: 6px; } #cark-alan .ak-avatar--lg { width: 58px; height: 58px; font-size: 34px; margin: 2px auto 0; } #cark-alan h2 { font-size: 22px !important; line-height: 26px !important; } #cark-alan .wheel-wrap { width: 206px; margin-top: 26px; } .dunya svg { inset: auto 0 92px; height: 440px; } .levha text { font-size: 15px; } .ana__soz .ak-bubble { max-width: 200px; } }
 @media (prefers-reduced-motion: reduce) { .ates { opacity: .8; } }
 
+/* Ramazan: mahya */
+@media (max-height: 640px) { .kandil-yak i { width: 96px !important; height: 96px !important; font-size: 54px !important; } }
+body:is([data-ekran="mahya"], [data-ekran="aksam"]) .backdrop { background: linear-gradient(#0a1038, #2b3486 60%, #54407f); } body:is([data-ekran="mahya"], [data-ekran="aksam"]) .backdrop::before { display: none; } body:is([data-ekran="mahya"], [data-ekran="aksam"]) .backdrop::after { display: none; }
+body:is([data-ekran="mahya"], [data-ekran="aksam"]) :is(#bar-baslik, .foot, .mahya-not) { color: #e6eaff; }
+.mahya-kart { border-radius: 26px; overflow: hidden; border: 3px solid #ffd35c; box-shadow: 0 8px 0 #0006; background: #0a1038; } .mahya { display: block; width: 100%; height: auto; }
+.mahya-alt { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 18px 12px; background: #141b4d; color: #fff; font: 700 18px/1.2 var(--font-display); } .mahya-alt span { color: #ffd35c; white-space: nowrap; }
+.kandiller circle { fill: #59639f; } .kandiller circle[fill] { fill: url(#mhale); } .kandiller.bekler circle { fill: #b9c1f2; animation: parilti 1.5s ease-in-out infinite !important; animation-delay: 0s !important; }
+.kandiller.yanik circle:not([fill]) { fill: #ffe08a; animation: titrek 2.8s ease-in-out infinite; } .kandiller.yeni circle:not([fill]) { animation: yan .5s cubic-bezier(.2, 1.6, .4, 1) both; transform-box: fill-box; transform-origin: center; }
+@keyframes titrek { 50% { opacity: .72; } } @keyframes parilti { 50% { opacity: .35; } } @keyframes yan { from { transform: scale(0); fill: #fff; } 60% { transform: scale(1.8); fill: #fff; } }
+.mahya-haftalar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; } .mahya-haftalar button { min-height: 44px; border: 0; border-radius: 16px; background: #ffffff24; color: #fff; font: 700 15px/1 var(--font-display); } .mahya-haftalar [aria-pressed="true"] { background: #ffd35c; color: #3a2400; }
+.aksamlar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .aksam { display: flex; align-items: center; gap: 10px; min-height: 66px; padding: 8px 10px; border: 2.5px solid #ffffff38; border-radius: 20px; background: #1b2464; color: #fff; text-align: left; } .aksam:last-child { grid-column: 1 / -1; }
+.aksam i { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: #0c1240; color: #97a1dd; font: 800 26px/1 var(--font-display); } .aksam span { display: grid; gap: 2px; min-width: 0; } .aksam small { font: 700 12.5px/1.2 var(--font-body); color: #c3cbf5; } .aksam b { font: 700 17px/1.15 var(--font-display); }
+.aksam.yandi i { background: #ffd35c; color: #4a2c00; box-shadow: 0 0 18px #ffd35c80; } .aksam.bugun { border-color: #ffd35c; } .aksam:disabled b { color: #aab3e2; }
+.aksam-yol { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; } .aksam-yol span { display: grid; gap: 5px; text-align: center; font: 700 13px/1 var(--font-body); color: #b7c0ee; } .aksam-yol i { height: 8px; border-radius: 4px; background: #ffffff2e; } .aksam-yol .on i { background: #ffd35c; } .aksam-yol .now { color: #fff; } .aksam-yol .now i { background: #fff; }
+.kandil-yak { display: grid; justify-items: center; gap: 12px; margin: 6px auto 0; border: 0; background: none; color: #fff; font: 700 20px/1 var(--font-display); } .kandil-yak i { display: grid; place-items: center; width: 132px; height: 132px; border-radius: 50%; background: radial-gradient(circle at 40% 32%, #fff3c4, #ffc02e 55%, #d98a06); color: #4a2c00; font: 800 76px/1 var(--font-display); box-shadow: 0 9px 0 #9a5f04, 0 0 60px #ffd35c70; animation: ak-pulse 1.5s infinite; }
+.rz-sure { font: 800 54px/1 var(--font-display); color: var(--c); font-variant-numeric: tabular-nums; }
+.ritim { display: flex; gap: 8px; justify-content: center; align-items: center; min-height: 96px; } .ritim i { border-radius: 50%; background: color-mix(in srgb, var(--c) 24%, var(--surface-200)); transition: transform .1s, background .1s; } .ritim .dum { width: 38px; height: 38px; } .ritim .tek { width: 24px; height: 24px; } .ritim .es { width: 10px; height: 4px; border-radius: 2px; } .ritim .vur { background: var(--c); transform: scale(1.35); }
+.ritim-soz { margin: 0; font: 700 19px/1.3 var(--font-display); text-align: center; }
+.olay--mahya { background: linear-gradient(#27307c, #131a52); color: #ffe08a; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .float, .confetti, .flash { display: none; }
@@ -996,21 +1015,22 @@ body:is([data-ekran="toren"], [data-ekran="belge"], [data-ekran="kusfinal"], [da
 <div id="sheet-root"></div>
 <input type="file" id="yedek-dosya" accept="application/json,.json" hidden>
 
-<script src="icerik.js?v=20261222-2019"></script>
-<script src="icerik-kuslar.js?v=20261222-2019"></script>
-<script src="kuslar.js?v=20261222-2019"></script>
-<script src="kalp.js?v=20261222-2019"></script>
-<script src="kainat.js?v=20261222-2019"></script>
-<script src="akis.js?v=20261222-2019"></script>
-<script src="resim.js?v=20261222-2019"></script>
-<script src="sahne.js?v=20261222-2019"></script>
+<script src="icerik.js?v=20261222-2124"></script>
+<script src="icerik-kuslar.js?v=20261222-2124"></script>
+<script src="kuslar.js?v=20261222-2124"></script>
+<script src="kalp.js?v=20261222-2124"></script>
+<script src="kainat.js?v=20261222-2124"></script>
+<script src="ramazan.js?v=20261222-2124"></script>
+<script src="akis.js?v=20261222-2124"></script>
+<script src="resim.js?v=20261222-2124"></script>
+<script src="sahne.js?v=20261222-2124"></script>
 <script>
 /* ---- Sürüm ve hata koruması ----
    Telefon yeni sayfayla eski önbellekteki bir dosyayı birlikte yüklerse oyun sessizce takılabilir.
    Sürümler uyuşmazsa önbellek temizlenip sayfa bir kez yeniden yüklenir. Bir düğme hata verirse uyarı çıkar. */
-const OYUN_SURUM = "20261222-2019";
+const OYUN_SURUM = "20261222-2124";
 (() => {
-  const uyumlu = typeof ICERIK_SURUM !== "undefined" && ICERIK_SURUM === OYUN_SURUM && typeof KUSLAR_SURUM !== "undefined" && KUSLAR_SURUM === OYUN_SURUM && typeof KALP_SURUM !== "undefined" && KALP_SURUM === OYUN_SURUM && typeof KAINAT_SURUM !== "undefined" && KAINAT_SURUM === OYUN_SURUM && typeof AKIS_SURUM !== "undefined" && AKIS_SURUM === OYUN_SURUM && typeof SAHNE_SURUM !== "undefined" && SAHNE_SURUM === OYUN_SURUM && typeof RESIMLER !== "undefined";
+  const uyumlu = typeof ICERIK_SURUM !== "undefined" && ICERIK_SURUM === OYUN_SURUM && typeof KUSLAR_SURUM !== "undefined" && KUSLAR_SURUM === OYUN_SURUM && typeof KALP_SURUM !== "undefined" && KALP_SURUM === OYUN_SURUM && typeof KAINAT_SURUM !== "undefined" && KAINAT_SURUM === OYUN_SURUM && typeof RAMAZAN_SURUM !== "undefined" && RAMAZAN_SURUM === OYUN_SURUM && typeof AKIS_SURUM !== "undefined" && AKIS_SURUM === OYUN_SURUM && typeof SAHNE_SURUM !== "undefined" && SAHNE_SURUM === OYUN_SURUM && typeof RESIMLER !== "undefined";
   if (uyumlu) return;
   let denendi = false;
   try { denendi = sessionStorage.getItem("ailecek:onarim") === OYUN_SURUM; sessionStorage.setItem("ailecek:onarim", OYUN_SURUM); } catch (e) {}
@@ -1377,6 +1397,7 @@ function allSpeechLines() {
   add("kuslar", S2.lines());
   add("kalp", S3.lines());
   add("kainat", KK.lines());
+  add("ramazan", RZ.lines());
   add("genel", AKIS.lines());
   add("kart", PANDOMIM.concat(SESLER).map(x => `${x.w}. ${x.info}`), HAYVANLAR.map(x => `Hepimiz ${x.w} olduk! ${x.m}`), allCards().map(c => `${c.w}. ${c.info}`));
   [0, 1, 2, 3].forEach(l => BILGI[l].forEach(x => add("bilgi", x.q, x.o.map(optText), x.info)));
@@ -1483,7 +1504,7 @@ function screenHome() {
       <div class="ana__alt">
         ${week || (oz && !oz.cuma) ? `<div class="olaylar">
           ${week ? `<button class="olay ${day >= 7 ? "olay--acil" : ""}" data-act="${day >= 7 ? "cer-intro" : "week"}">${day >= 7 ? "🥁 Açılış Töreni zamanı!" : `💌 İyilik Haftası · ${day}. gün`}</button>` : ""}
-          ${oz && !oz.cuma ? `<button class="olay" data-act="ozel-gun">${oz.e} ${esc(oz.ad)}</button>` : ""}</div>` : ""}
+          ${RZ.olay()}${oz && !oz.cuma && !(oz.ramazan && RZ.acik()) ? `<button class="olay" data-act="ozel-gun">${oz.e} ${esc(oz.ad)}</button>` : ""}</div>` : ""}
         <div class="ana__oyna">
           <button class="oyna" data-act="${yarim ? "devam" : "basla"}"><span class="oyna__ico">${t.ico}</span><span class="oyna__yazi"><b>${yarim ? "Devam et" : "Oyna"}</b><small>${yarim ? `${t.name} · ${yarim.asama === "derin" ? "sohbet" : `${yarim.i + 1}. tur`}` : t.name}</small></span></button>
           <button class="hizli-btn" data-act="hizli"><span>⚡</span><small>Hızlı oyun</small></button>
@@ -2889,6 +2910,7 @@ function screenKaynaklar() {
     ${blok("Kalp Bahçesi", "Her köşe gecesinin Derinlik Anı'nda okunur. Sezon İmam Gazâlî'nin İhyâu Ulûmi'd-Dîn ve Kimyâ-yı Saâdet eserlerinden esinlenmiştir; Gazâlî'den alıntı yapılmamış, fikirler sadeleştirilerek anlatılmıştır.", [...KALP_KOSELER.flatMap(k => { const x = KALP_ICERIK[k.id]; return [nas("Ayet", x.ayet.text, x.ayet.ref, `${k.ot} ➜ ${k.cicek}`), nas("Hadis", x.hadis.text, x.hadis.ref)]; }), nas("Ayet", KALP_FINAL_AYET.text, KALP_FINAL_AYET.ref, "Final: Kalb-i selîm"), nas("Hadis", KALP_FINAL_HADIS.text, KALP_FINAL_HADIS.ref), nas("Ayet", KALP_FINAL_DUA.text, KALP_FINAL_DUA.ref)])}
     ${blok("Hikmetli Hikâye", "Hikâyeler özgün temsil ya da kaynağı belli olmayan halk hikâyesidir; Gazâlî'ye veya hadise dayandırılmaz. Hikmet bölümünde geçen hadislerin kaynakları:", HIKMETLI.filter(x => x.r).map(x => `<div><b>${esc(x.ad)}</b><p class="small" style="margin:2px 0 0;font-weight:600">${esc(x.c)} (${esc(x.r)})</p></div>`))}
     ${blok("Kâinat Kitabı", "Haftalık etkinlik. Her sayfada bir ayet okunur; ayetler bilimin kanıtı olarak değil, tefekküre çağrı olarak sunulur. Mealler Diyanet mealinden sadeleştirilmiştir.", [...KAINAT_SAYFALAR.map(x => nas("Ayet", x.ayet.text, x.ayet.ref, x.ad)), nas("Ayet", KAINAT_FINAL_AYET.text, KAINAT_FINAL_AYET.ref, "Final: Kâinat Kitabımız")])}
+    ${blok("Ramazan: Mahya", "Her iftar akşamında bir ayet ya da hadis okunur.", RAMAZAN_AKSAMLAR.map(x => nas(x.nas.tur === "hadis" ? "Hadis" : "Ayet", x.nas.text, x.nas.ref, `${x.gun}. akşam: ${x.ad}`)))}
     ${blok("Hazine Kartları", "Kartların arkasında kaynağıyla verilen bilgiler.", kartlar)}`);
   try { history.replaceState(null, "", "#kaynaklar"); } catch (e) {}
 }
@@ -3075,6 +3097,7 @@ const actions = {
   ...S2.actions,
   ...S3.actions,
   ...KK.actions,
+  ...RZ.actions,
   ...AKIS.actions,
   ...SAHNE.actions, "ozel-gun": ozelGunSayfasi,
   "gece-basla": () => { AKIS.uyanik(); screenTurn(); },
@@ -3127,10 +3150,11 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { if (docume
 renderStats();
 if (location.hash === "#kaynaklar") screenKaynaklar();
 else if (location.hash === "#ailemiz") screenAilemiz();
+else if (location.hash === "#ramazan") RZ.onizleme();
 else if (!store.get("tanitim", false) && !store.get("family", null)) screenTour(0); else screenHome();
 AKIS.cubuk();
 SAHNE.izle(); SAHNE.onYukle();
-addEventListener("hashchange", () => { if (location.hash === "#kaynaklar") screenKaynaklar(); });
+addEventListener("hashchange", () => { if (location.hash === "#kaynaklar") screenKaynaklar(); else if (location.hash === "#ramazan") RZ.onizleme(); });
 /* Görsel listesi geldiğinde ana sayfa hâlâ açıksa görsellerle yeniden çiz */
 gorselReady.then(() => { if (Object.keys(GORSEL).length && !G && document.querySelector(".dunya")) screenHome(); });
 </script>

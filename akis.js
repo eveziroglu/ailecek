@@ -5,7 +5,7 @@
    - Her ekran render'dan önce AKIS.yer("ad", arg) çağırır; ad YERLER tablosunda olmalıdır.
    - Alt adımlar (kart çevirme, tören adımı…) yer çağırmaz; geri tuşu bir üst ekrana döner.
    - Oyun sırasında geri tuşu geceyi silmez: önce Mola açılır, ikinci basışta gece saklanıp ana sayfaya dönülür. */
-const AKIS_SURUM = "20261222-2019";
+const AKIS_SURUM = "20261222-2124";
 
 /* Oyunların kısa anlatımı: ilk karşılaşmada çarktan sonra, sonra Mola'da ve Hızlı Oyun'da */
 const NASIL = {
@@ -66,7 +66,9 @@ const AKIS = (() => {
     bahce: { t: "Kalp Bahçesi", ac: () => S3.actions["k3-bahce"]() },
     bahcebakim: { t: "Bahçe bakımı", ac: () => S3.actions["k3-bahce"]() },
     kitap: { t: "Kâinat Kitabı", ac: () => KK.kitap() },
-    kitapsayfa: { t: "Kâinat Kitabı", ac: () => KK.kitap() }
+    kitapsayfa: { t: "Kâinat Kitabı", ac: () => KK.kitap() },
+    mahya: { t: "Mahyamız", ac: () => RZ.yol() },
+    aksam: { t: "İftar sonrası", ac: a => RZ.ac(a) }
   };
   let yigin = [{ ad: "ana" }], yon = "";
   const tepe = () => yigin[yigin.length - 1];
