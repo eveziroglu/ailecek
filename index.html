@@ -18,7 +18,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Ailecek">
-<link rel="stylesheet" href="yazi/yazi.css?v=20261222-1853">
+<link rel="stylesheet" href="yazi/yazi.css?v=20261222-2019">
 <style>
 /* Ailecek tasarım sistemi: tasarim/project/ altındaki tokens.json ve bundle.css'ten üretilir (python3 tasarim/esitle.py). Elle düzenlemeyin. */
 /* @tokenlar:başla */
@@ -323,8 +323,7 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 /* Uygulama çubuğu */
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 56px; }
 .brand { display: flex; align-items: center; gap: 8px; border: 0; background: none; padding: 0; font: 700 28px/1 var(--font-display); color: var(--cini); }
-.brand .word span { color: var(--kandil); }
-.brand svg { width: 38px; height: 38px; flex: none; }
+.brand img { display: block; height: 46px; width: auto; }
 .bar-right { display: flex; align-items: center; gap: 8px; }
 .stat { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: var(--radius-pill); background: var(--surface-200); box-shadow: 0 3px 0 var(--line); font: 700 17px/1 var(--font-display); font-variant-numeric: tabular-nums; border: 0; }
 .stat.bump { animation: bump .5s; }
@@ -335,7 +334,7 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 @media (max-width: 360px) {
   .bar { gap: 6px; }
   .brand { font-size: 23px; gap: 6px; }
-  .brand svg { width: 30px; height: 30px; }
+  .brand img { height: 40px; }
   .bar-right { gap: 5px; }
   .stat { height: 36px; padding: 0 8px; gap: 4px; font-size: 15px; }
   .icon-btn { width: 38px; height: 38px; }
@@ -813,8 +812,7 @@ body[data-mod="oyun"] .tur-yol { height: 14px; border-radius: 7px; background: #
 .dunya { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: linear-gradient(var(--g1), var(--g2) 38%, var(--g3) 62%); animation: none !important; }
 .dunya svg { position: absolute; inset: 0 0 68px; width: 100%; height: calc(100% - 68px); overflow: visible; }
 body[data-ekran="ana"] .bar { position: relative; z-index: 3; }
-body[data-ekran="ana"] .brand { filter: drop-shadow(0 2px 6px #0005); color: #fff; } body[data-ekran="ana"] .brand .word span { color: #ffd35c; }
-body[data-ekran="ana"] .brand svg { background: #fff; border-radius: 14px; padding: 2px; }
+body[data-ekran="ana"] .brand { filter: drop-shadow(0 3px 6px #0004); } body[data-ekran="ana"] .brand img { height: 56px; }
 body[data-ekran="ana"] .foot { display: none; }
 body[data-ekran="ana"] { padding-bottom: 0; overflow: hidden; }
 .ana { position: relative; z-index: 2; height: calc(100dvh - 80px - 78px - env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 10px; pointer-events: none; animation: none !important; }
@@ -879,7 +877,7 @@ body[data-mod="oyun"] main, body[data-mod="oyun"] #app { position: relative; z-i
 html.buyuk .ana { height: calc(100dvh / 1.14 - 80px - 78px - env(safe-area-inset-bottom, 0px)); } html.buyuk .ana__soz .ak-bubble { font-size: 16px; line-height: 21px; }
 /* ---- Resimli harita ---- */
 body:is([data-ekran="harita"], [data-ekran="kuslar"]) .backdrop { background: #0c1240; } body:is([data-ekran="harita"], [data-ekran="kuslar"]) .backdrop::after { display: none; }
-body:is([data-ekran="harita"], [data-ekran="kuslar"]) :is(.brand, #bar-baslik) { color: #fff; } body[data-ekran="harita"] .brand .word span { color: #ffd35c; } body[data-ekran="harita"] .brand svg { background: #fff; border-radius: 14px; padding: 2px; }
+body:is([data-ekran="harita"], [data-ekran="kuslar"]) #bar-baslik { color: #fff; }
 body:is([data-ekran="harita"], [data-ekran="kuslar"]) .foot { display: none; }
 .harita { position: relative; width: 100vw; margin-left: calc(50% - 50vw); margin-top: -8px; animation: none !important; }
 .harita::before { content: ""; display: block; padding-top: calc(var(--oran) * min(100vw, 560px)); }
@@ -978,9 +976,7 @@ body:is([data-ekran="toren"], [data-ekran="belge"], [data-ekran="kusfinal"], [da
 
 <div class="shell ak">
   <header class="bar">
-    <button class="brand" data-act="home" aria-label="Ailecek ana sayfa">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="14" width="36" height="36" rx="6" fill="var(--cini)"/><rect x="14" y="14" width="36" height="36" rx="6" fill="var(--cini)" transform="rotate(45 32 32)"/><path d="M32 21 L43 30 V43 H21 V30 Z" fill="var(--surface-200)"/><path d="M32 40.5 C27 37 24.5 34.6 24.5 32.2 C24.5 30.3 26 29 27.8 29 C29.4 29 30.8 30 32 31.6 C33.2 30 34.6 29 36.2 29 C38 29 39.5 30.3 39.5 32.2 C39.5 34.6 37 37 32 40.5Z" fill="var(--kandil)"/></svg>
-      <span class="word">Aile<span>cek</span></span>
+    <button class="brand" data-act="home" aria-label="Ailecek ana sayfa"><img src="ikon/logo.svg" alt="" width="118" height="42" draggable="false">
     </button>
     <button class="geri" data-act="geri" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <span class="bar-baslik" id="bar-baslik"></span>
@@ -1000,19 +996,19 @@ body:is([data-ekran="toren"], [data-ekran="belge"], [data-ekran="kusfinal"], [da
 <div id="sheet-root"></div>
 <input type="file" id="yedek-dosya" accept="application/json,.json" hidden>
 
-<script src="icerik.js?v=20261222-1853"></script>
-<script src="icerik-kuslar.js?v=20261222-1853"></script>
-<script src="kuslar.js?v=20261222-1853"></script>
-<script src="kalp.js?v=20261222-1853"></script>
-<script src="kainat.js?v=20261222-1853"></script>
-<script src="akis.js?v=20261222-1853"></script>
-<script src="resim.js?v=20261222-1853"></script>
-<script src="sahne.js?v=20261222-1853"></script>
+<script src="icerik.js?v=20261222-2019"></script>
+<script src="icerik-kuslar.js?v=20261222-2019"></script>
+<script src="kuslar.js?v=20261222-2019"></script>
+<script src="kalp.js?v=20261222-2019"></script>
+<script src="kainat.js?v=20261222-2019"></script>
+<script src="akis.js?v=20261222-2019"></script>
+<script src="resim.js?v=20261222-2019"></script>
+<script src="sahne.js?v=20261222-2019"></script>
 <script>
 /* ---- Sürüm ve hata koruması ----
    Telefon yeni sayfayla eski önbellekteki bir dosyayı birlikte yüklerse oyun sessizce takılabilir.
    Sürümler uyuşmazsa önbellek temizlenip sayfa bir kez yeniden yüklenir. Bir düğme hata verirse uyarı çıkar. */
-const OYUN_SURUM = "20261222-1853";
+const OYUN_SURUM = "20261222-2019";
 (() => {
   const uyumlu = typeof ICERIK_SURUM !== "undefined" && ICERIK_SURUM === OYUN_SURUM && typeof KUSLAR_SURUM !== "undefined" && KUSLAR_SURUM === OYUN_SURUM && typeof KALP_SURUM !== "undefined" && KALP_SURUM === OYUN_SURUM && typeof KAINAT_SURUM !== "undefined" && KAINAT_SURUM === OYUN_SURUM && typeof AKIS_SURUM !== "undefined" && AKIS_SURUM === OYUN_SURUM && typeof SAHNE_SURUM !== "undefined" && SAHNE_SURUM === OYUN_SURUM && typeof RESIMLER !== "undefined";
   if (uyumlu) return;

@@ -1,10 +1,10 @@
 /* Ailecek çevrimdışı çalışma.
    Uygulama dosyaları ilk açılışta önbelleğe alınır; görseller, ses paketleri ve yazı tipleri
    kullanıldıkça eklenir. Yeni sürüm yayınlanınca SURUM değişir ve eski önbellek silinir. */
-const SURUM = "ailecek-20261222-1853";
-const KABUK = ["./", "index.html", "icerik.js?v=20261222-1853", "icerik-kuslar.js?v=20261222-1853", "kuslar.js?v=20261222-1853", "kalp.js?v=20261222-1853", "kainat.js?v=20261222-1853", "akis.js?v=20261222-1853", "resim.js?v=20261222-1853", "sahne.js?v=20261222-1853", "manifest.webmanifest",
-  "ikon/ikon-192.png", "ikon/ikon-512.png", "ikon/apple-touch-icon.png", "gorsel/gorsel.json", "ses/ses.json",
-  "yazi/yazi.css?v=20261222-1853", "yazi/baloo2-latin-4a324d.woff2", "yazi/baloo2-latin-ext-0d1ee7.woff2", "yazi/figtree-latin-dab710.woff2", "yazi/figtree-latin-ext-c15953.woff2",
+const SURUM = "ailecek-20261222-2019";
+const KABUK = ["./", "index.html", "icerik.js?v=20261222-2019", "icerik-kuslar.js?v=20261222-2019", "kuslar.js?v=20261222-2019", "kalp.js?v=20261222-2019", "kainat.js?v=20261222-2019", "akis.js?v=20261222-2019", "resim.js?v=20261222-2019", "sahne.js?v=20261222-2019", "manifest.webmanifest",
+  "ikon/logo.svg", "ikon/ikon-192.png", "ikon/ikon-512.png", "ikon/apple-touch-icon.png", "gorsel/gorsel.json", "ses/ses.json",
+  "yazi/yazi.css?v=20261222-2019", "yazi/baloo2-latin-4a324d.woff2", "yazi/baloo2-latin-ext-0d1ee7.woff2", "yazi/figtree-latin-dab710.woff2", "yazi/figtree-latin-ext-c15953.woff2",
   "hakkinda.html", "gizlilik.html"];
 
 /* Üç boyutlu simgeler sürümden sürüme değişmez; ayrı durur ki her güncellemede yeniden inmesin.

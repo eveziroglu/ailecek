@@ -5,7 +5,7 @@
    - Her ekran render'dan önce AKIS.yer("ad", arg) çağırır; ad YERLER tablosunda olmalıdır.
    - Alt adımlar (kart çevirme, tören adımı…) yer çağırmaz; geri tuşu bir üst ekrana döner.
    - Oyun sırasında geri tuşu geceyi silmez: önce Mola açılır, ikinci basışta gece saklanıp ana sayfaya dönülür. */
-const AKIS_SURUM = "20261222-1853";
+const AKIS_SURUM = "20261222-2019";
 
 /* Oyunların kısa anlatımı: ilk karşılaşmada çarktan sonra, sonra Mola'da ve Hızlı Oyun'da */
 const NASIL = {
