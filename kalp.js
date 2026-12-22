@@ -1,5 +1,5 @@
 /* Sürüm etiketi: node surum.mjs ile güncellenir; index.html ile aynı olmalı. */
-const KALP_SURUM = "20261123-1922";
+const KALP_SURUM = "20261222-1853";
 /* ============ ÜÇÜNCÜ SEZON: KALP BAHÇESİ ============
    İlham: İmam Gazâlî, İhyâu Ulûmi'd-Dîn (Mühlikât ve Münciyât bölümleri) ve Kimyâ-yı Saâdet.
    Kalp bir bahçedir: her köşede bir yabani ot (kalp hastalığı) biter, aile onun yerine bir çiçek (ilacı) diker.
@@ -307,7 +307,7 @@ const S3 = (() => {
 
   /* ---------- Bahçe ekranı ---------- */
   function bahce() {
-    closeSheet(); G = null; checkBadges();
+    closeSheet(); G = null; checkBadges(); AKIS.yer("bahce");
     const b = bekleyen(), n = acikSay();
     const kartlar = KALP_KOSELER.map((k, i) => {
       const open = koseOpen(k.id), a = asama(k.id), d = durum(k.id);
@@ -340,7 +340,7 @@ const S3 = (() => {
 
   /* ---------- Bakım sohbeti ve çiçeğin açması ---------- */
   function bakim(id, sonra = "") {
-    closeSheet(); G = null;
+    closeSheet(); G = null; AKIS.yer("bahcebakim");
     const c = kose(id), x = ic(id), gun = Math.floor((Date.now() - durum(id).ekildi) / DAY);
     render(`
       <section class="ak-card ak-card--game center" style="--c:var(${x.color})">
@@ -380,7 +380,7 @@ const S3 = (() => {
 
   /* ---------- Final: Kalb-i selîm ---------- */
   function final(step, m = 0) {
-    closeSheet(); G = null;
+    closeSheet(); G = null; AKIS.yer("bahcebakim");
     if (acikSay() < 7 && !P.freeAll) { const b = bekleyen(); if (b) return bakim(b.id); toast("🔒", "Final", "Önce yedi köşede çiçek açsın"); return bahce(); }
     const next = (lbl, s, mm = 0) => `<button class="ak-btn ak-btn--kandil ak-btn--lg" data-act="k3-final" data-arg="${s}:${mm}">${lbl}</button>`;
     const cicekler = `<div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;font-size:38px">${KALP_KOSELER.map(k => `<span style="animation:hover 2.4s ease-in-out ${Math.random() * -2}s infinite;display:inline-block">${k.cicekE}</span>`).join("")}</div>`;
@@ -435,5 +435,7 @@ const S3 = (() => {
     "k3-final": a => { const [s, m] = a.split(":"); final(+s, +m); }
   };
 
-  return { isKose, koseOf, kaynak, theme, pool, intro, label, reward, slides, planla, homeCard, homeRow, certButton, badgeValue, lines, actions, unlocked, st };
+  const siradakiGece = () => { const k = unlocked() && siradaki(); return k ? "k-" + k.id : null; };
+
+  return { siradakiGece, isKose, koseOf, kaynak, theme, pool, intro, label, reward, slides, planla, homeCard, homeRow, certButton, badgeValue, lines, actions, unlocked, st };
 })();

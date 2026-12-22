@@ -1,5 +1,5 @@
 /* Sürüm etiketi: node surum.mjs ile güncellenir; index.html ile aynı olmalı. */
-const KAINAT_SURUM = "20261123-1922";
+const KAINAT_SURUM = "20261222-1853";
 /* ============ HAFTALIK ETKİNLİK: KÂİNAT KİTABI ============
    Aile her hafta doğadan bir "sayfa" okur: üç gözlem görevi, oyun gecesinde Kâinat Anı, sonra sayfa ailenin kitabına girer.
    İlkeler: Kâinat Allah'ı temsil etmez, O'nun eseridir; Allah hiçbir şeye benzemez (Şûrâ, 11).
@@ -189,7 +189,6 @@ const KK = (() => {
       <input id="kk-not" class="ak-input" maxlength="140" placeholder="Örneğin: Üç arı saydık, hepsi mor çiçeğe kondu" value="${esc(a.not || "")}">
       <div class="btn-row" style="justify-content:flex-start">
         <button class="ak-btn ak-btn--kandil" data-act="kk-an" data-arg="0">Kâinat Anı${yapilan ? ` · ${yapilan}/3` : ""}</button>
-        <button class="ak-btn ak-btn--night" data-act="kk-kitap">Kitabı aç</button>
       </div>
       <p class="small muted bold" style="margin:0">Kâinat Anı bir sonraki oyun gecesinde kendiliğinden gelir.</p>
     </section>`;
@@ -213,10 +212,11 @@ const KK = (() => {
 
   /* ---------- Kitap ekranı ---------- */
   function kitap() {
-    closeSheet(); G = null; checkBadges();
+    closeSheet(); G = null; checkBadges(); AKIS.yer("kitap");
     const a = aktif(), n = okunanSay();
     render(`
       ${guide(n ? KAINAT_SOZ.kitap : KAINAT_SOZ.davet)}
+      ${a ? homeCard() : ""}
       <section class="ak-card" style="gap:12px">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="ak-label">Kâinat Kitabımız · ${n}/12 sayfa</span><span class="small bold muted">${family.map(p => p.av).join("")}</span></div>
         <div class="kk-grid">${KAINAT_SAYFALAR.map((x, i) => { const r = st().sayfalar[x.id], bu = a && a.id === x.id;
@@ -228,12 +228,12 @@ const KK = (() => {
           <button class="kk-sayfa kk-sayfa--final ${n === 12 ? "" : "is-locked"}" data-act="kk-final" data-arg="0"><span class="kk-sayfa__ico">${n === 12 ? "📗" : "🔒"}</span><b>Kâinat Kitabımız</b><small>${st().finalDone ? "Tamamlandı" : "Final"}</small></button>
         </div>
         <p class="small muted bold" style="margin:0">Bir sayfaya dokunun: okunduysa notunuzu görürsünüz, okunmadıysa o hafta onu açarsınız.</p>
-      </section>
-      <button class="ak-btn ak-btn--night" data-act="home">Ana sayfa</button>`, n ? KAINAT_SOZ.kitap : KAINAT_SOZ.davet);
+      </section>`, n ? KAINAT_SOZ.kitap : KAINAT_SOZ.davet);
   }
   function sayfaTik(id) {
     const r = st().sayfalar[id], x = sayfa(id); if (!x) return;
     if (r) {
+      AKIS.yer("kitapsayfa");
       render(`<section class="ak-card ak-card--game center" style="--c:var(${x.color})">
         <header class="ak-card__head"><span class="ak-card__title"><span class="ak-card__ico">${x.e}</span>${esc(x.ad)}</span></header>
         <span class="ak-stamp">📮 ${tarih(r.t)}</span>
@@ -253,7 +253,7 @@ const KK = (() => {
     const x = sayfa(id); if (!x) return kitap();
     const a = aktif();
     if (!a || a.id !== id) st().aktif = { id, basla: Date.now(), gorev: [false, false, false], not: "" };
-    saveP(); sfx.flip(); closeSheet();
+    saveP(); sfx.flip(); closeSheet(); AKIS.yer("kitapsayfa");
     const line = { text: `${x.giris} ${KAINAT_SOZ.acilis}`, ai: [x.giris, KAINAT_SOZ.acilis] };
     render(`<section class="ak-card ak-card--game ${onFor(x.color)}" style="--c:var(${x.color})">
       <header class="ak-card__head"><span class="ak-card__title"><span class="ak-card__ico">🔭</span>Kâinat Kitabı</span></header>
@@ -307,7 +307,7 @@ const KK = (() => {
       later(() => { confetti(24); sfx.win(); }, 150);
     }
     if (gece) render(card("kainat", `<div class="stack center" style="width:100%">${inner}</div>`), sayObj);
-    else { closeSheet(); render(`<section class="ak-card ak-card--game center ${onFor(x.color)}" style="--c:var(${x.color})"><header class="ak-card__head"><span class="ak-card__title"><span class="ak-card__ico">🔭</span>Kâinat Anı</span></header>${inner}</section>`, sayObj); }
+    else { closeSheet(); AKIS.yer("kitapsayfa"); render(`<section class="ak-card ak-card--game center ${onFor(x.color)}" style="--c:var(${x.color})"><header class="ak-card__head"><span class="ak-card__title"><span class="ak-card__ico">🔭</span>Kâinat Anı</span></header>${inner}</section>`, sayObj); }
   }
   const ileriFinal = () => `<button class="ak-btn ak-btn--kandil ak-btn--lg" data-act="kk-final" data-arg="0">📗 Final: Kâinat Kitabımız</button>`;
   function kapat(a) {
@@ -319,7 +319,7 @@ const KK = (() => {
 
   /* ---------- Final ---------- */
   function final(step) {
-    closeSheet(); G = null;
+    closeSheet(); G = null; AKIS.yer("kitapsayfa");
     if (okunanSay() < 12 && !P.freeAll) { toast("🔒", "Kâinat Kitabı", "Önce on iki sayfayı okuyun"); return kitap(); }
     const next = (lbl, s) => `<button class="ak-btn ak-btn--kandil ak-btn--lg" data-act="kk-final" data-arg="${s}">${lbl}</button>`;
     const simgeler = `<div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;font-size:32px">${KAINAT_SAYFALAR.map(x => `<span style="animation:hover 2.4s ease-in-out ${Math.random() * -2}s infinite;display:inline-block">${x.e}</span>`).join("")}</div>`;

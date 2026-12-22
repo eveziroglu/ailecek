@@ -70,6 +70,11 @@
   "text": "Telefonu sırası gelene verin, diğerleri bakmasın!"
  },
  {
+  "key": "d2ec0308",
+  "pack": "genel",
+  "text": "Kâinat Anı! Bu hafta Kâinat Kitabı'ndan bir sayfa okuduk. Herkes ne gördüğünü anlatsın."
+ },
+ {
   "key": "3ecce4ff",
   "pack": "genel",
   "text": "Herkes ayağa kalksın! Hayvan gibi yürüyeceğiz. Ben DUR deyince heykel olun!"
@@ -83,6 +88,21 @@
   "key": "bbcdb217",
   "pack": "genel",
   "text": "Hızlı tur! Otuz saniyede hep birlikte bağırarak sayacağız!"
+ },
+ {
+  "key": "54a915a0",
+  "pack": "genel",
+  "text": "Kıssa sıralama! Olaylar karışık geldi. Hep birlikte doğru sıraya dizeceğiz!"
+ },
+ {
+  "key": "0711cb79",
+  "pack": "genel",
+  "text": "Hangisi farklı? Dört şeyden biri gruba uymuyor. Hep birlikte bulacağız!"
+ },
+ {
+  "key": "c8020d12",
+  "pack": "genel",
+  "text": "Kalp doktoru zamanı! Kalp bir bahçedir; bazen içinde yabani otlar biter. Hep birlikte otu bulup ilacını söyleyeceğiz!"
  },
  {
   "key": "80b7ff7a",
@@ -130,9 +150,49 @@
   "text": "Hayvan Yürüyüşü! Hayvan gibi yürü, DUR deyince don!"
  },
  {
+  "key": "bf37c462",
+  "pack": "genel",
+  "text": "Bilmece! Bilmecem bilmece, bil bakalım ne?"
+ },
+ {
+  "key": "ea61a439",
+  "pack": "genel",
+  "text": "Kıssa Sıralama! Olayları doğru sıraya dizin!"
+ },
+ {
+  "key": "99a7609a",
+  "pack": "genel",
+  "text": "Hangisi Farklı?! Gruba uymayanı bulun!"
+ },
+ {
+  "key": "af45879b",
+  "pack": "genel",
+  "text": "Kalp Doktoru! Kalpte hangi ot bitti? İlacını bulalım!"
+ },
+ {
+  "key": "7301ef0f",
+  "pack": "genel",
+  "text": "Hikmetli Hikâye! Dinle, düşün, hikmeti bul!"
+ },
+ {
+  "key": "ec44836f",
+  "pack": "genel",
+  "text": "Aile Kartı! Ailemizin kendi sorusu!"
+ },
+ {
   "key": "60c7613b",
   "pack": "genel",
   "text": "Bahane Avcısı! Bahaneni canlandır, ailen seni ikna etsin!"
+ },
+ {
+  "key": "1751119e",
+  "pack": "genel",
+  "text": "Hayret!! Doğru mu, şaka mı?"
+ },
+ {
+  "key": "b0a54067",
+  "pack": "genel",
+  "text": "Kâinat Anı! Bu hafta neler gördük?"
  },
  {
   "key": "c77ff26d",
@@ -230,6 +290,16 @@
   "text": "Hocamız kazandı!"
  },
  {
+  "key": "5299b0e0",
+  "pack": "genel",
+  "text": "Aile kartı!"
+ },
+ {
+  "key": "03ca3270",
+  "pack": "genel",
+  "text": "Ne güzel! Aile anıları en güzel hazinemiz."
+ },
+ {
   "key": "bf03a3f6",
   "pack": "genel",
   "text": "Bu gece bahçemize fidanlar diktik! Şimdi telefonu bırakıp biraz sohbet edelim."
@@ -238,6 +308,1906 @@
   "key": "03d4a10f",
   "pack": "genel",
   "text": "Maşallah, ne güzel bir geceydi!"
+ },
+ {
+  "key": "bfa6f017",
+  "pack": "genel",
+  "text": "Selâmün aleyküm! Ben Hüdhüd. Telefonu masanın ortasına koyun. Ben soruları sesli okurum, siz de ekrana değil birbirinize bakarsınız."
+ },
+ {
+  "key": "da122917",
+  "pack": "genel",
+  "text": "Çark pandomim, ses taklidi, bilgi sorusu gibi kısa bir oyun seçer. Herkes yaşına göre oynar. Rekabet yok, aile tek takımdır. Gecenin başında süreyi seçin: Kısa, Tam ya da yatmadan önce Sakin."
+ },
+ {
+  "key": "d19da0b1",
+  "pack": "genel",
+  "text": "Herkes bir zarf açar ve bir hafta boyunca gizlice birine iyilik yapar. Yedinci gün Açılış Töreni'nde kim kime iyilik yapmış, birlikte tahmin edersiniz."
+ },
+ {
+  "key": "803f4bfd",
+  "pack": "genel",
+  "text": "Her gece haritada bir durak açılır. Yedi durak bitince iki yeni sezon açılır: Kuşların Yolculuğu'nda Kaf Dağı'na uçarız, Kalp Bahçesi'nde kalbimizdeki otları söküp çiçek ekeriz."
+ },
+ {
+  "key": "bb34bbc5",
+  "pack": "genel",
+  "text": "Bugün seni en çok ne sevindirdi?"
+ },
+ {
+  "key": "6afa1542",
+  "pack": "genel",
+  "text": "Bugün kime teşekkür etmek istersin?"
+ },
+ {
+  "key": "498c126c",
+  "pack": "genel",
+  "text": "Bugün birine nasıl yardım ettin?"
+ },
+ {
+  "key": "9cd95f38",
+  "pack": "genel",
+  "text": "Bugün zor gelen bir şey oldu mu? Nasıl sabrettin?"
+ },
+ {
+  "key": "fe7e91cf",
+  "pack": "genel",
+  "text": "Bugün hangi nimeti fark ettin?"
+ },
+ {
+  "key": "4fa3eebc",
+  "pack": "genel",
+  "text": "Bir süper gücün olsa onu hangi iyilik için kullanırdın?"
+ },
+ {
+  "key": "1f33dc9b",
+  "pack": "genel",
+  "text": "Sırayla, sofradaki herkesin bir güzel huyunu söyleyelim."
+ },
+ {
+  "key": "26575dd9",
+  "pack": "genel",
+  "text": "Bugün bir hata yaptın mı? Ondan ne öğrendin?"
+ },
+ {
+  "key": "5ec27d26",
+  "pack": "genel",
+  "text": "Hangi peygamber kıssasını en çok seviyorsun, neden?"
+ },
+ {
+  "key": "1b75c299",
+  "pack": "genel",
+  "text": "Bu hafta ailece hangi iyiliği yapabiliriz?"
+ },
+ {
+  "key": "8d871256",
+  "pack": "genel",
+  "text": "Büyüyünce nasıl biri olmak istersin?"
+ },
+ {
+  "key": "f05ceae3",
+  "pack": "genel",
+  "text": "Bugün kimi güldürdün?"
+ },
+ {
+  "key": "3deaf78c",
+  "pack": "genel",
+  "text": "Evimizde en çok hangi nimete şükretmeliyiz?"
+ },
+ {
+  "key": "09ceb735",
+  "pack": "genel",
+  "text": "Dünyada bir şeyi güzelleştirebilseydin ne olurdu?"
+ },
+ {
+  "key": "287be1bb",
+  "pack": "genel",
+  "text": "Bugün birine güzel bir söz söyledin mi?"
+ },
+ {
+  "key": "35b7c434",
+  "pack": "genel",
+  "text": "Hangi duayı ezbere biliyorsun? Birlikte okuyalım mı?"
+ },
+ {
+  "key": "ebee02e1",
+  "pack": "genel",
+  "text": "Bugün öğrendiğin yeni bir şey var mı?"
+ },
+ {
+  "key": "5843340d",
+  "pack": "genel",
+  "text": "Kardeşin ya da bir arkadaşın için ne dua edersin?"
+ },
+ {
+  "key": "96c69522",
+  "pack": "genel",
+  "text": "Sence iyi bir arkadaş nasıl olur?"
+ },
+ {
+  "key": "3e1b4971",
+  "pack": "genel",
+  "text": "En sevdiğin hayvan hangisi? Allah onu nasıl yaratmış, en ilginç yanı ne?"
+ },
+ {
+  "key": "b3c812a5",
+  "pack": "genel",
+  "text": "Komşularımız için ne yapabiliriz?"
+ },
+ {
+  "key": "22ca1da6",
+  "pack": "genel",
+  "text": "Ailemizin en güzel anısı hangisi?"
+ },
+ {
+  "key": "3c2d6d9c",
+  "pack": "genel",
+  "text": "Bugün kimden özür dilemek istersin?"
+ },
+ {
+  "key": "ce2f2f04",
+  "pack": "genel",
+  "text": "Bir gün boyunca anne ya da baba sen olsan ne yapardın?"
+ },
+ {
+  "key": "21aa54a6",
+  "pack": "genel",
+  "text": "Bugün yaptığın en güzel şey neydi?"
+ },
+ {
+  "key": "6a222010",
+  "pack": "genel",
+  "text": "Yaşlılara nasıl yardım edebiliriz?"
+ },
+ {
+  "key": "c82802af",
+  "pack": "genel",
+  "text": "Bugün ne için Elhamdülillah dedin?"
+ },
+ {
+  "key": "1b46d5ec",
+  "pack": "genel",
+  "text": "Seni en çok ne sakinleştirir?"
+ },
+ {
+  "key": "6ab8c65e",
+  "pack": "genel",
+  "text": "Kimse görmeden yapabileceğin bir iyilik düşün; ama kime yapacağını söyleme!"
+ },
+ {
+  "key": "7d21ed3f",
+  "pack": "genel",
+  "text": "Peygamberimizin hangi güzel ahlakını örnek almak istersin?"
+ },
+ {
+  "key": "814d68f6",
+  "pack": "genel",
+  "text": "Bugün doğayı korumak için ne yaptın?"
+ },
+ {
+  "key": "f8a0dc54",
+  "pack": "genel",
+  "text": "Başkası için bir dilek dileyebilsen ne dilerdin?"
+ },
+ {
+  "key": "0abdae15",
+  "pack": "genel",
+  "text": "Bu hafta sana en çok kim yardım etti?"
+ },
+ {
+  "key": "98cc7892",
+  "pack": "genel",
+  "text": "Bugün kızdığın bir an oldu mu? Nasıl sakinleştin?"
+ },
+ {
+  "key": "bdaf91db",
+  "pack": "genel",
+  "text": "Hangi söz seni çok mutlu eder?"
+ },
+ {
+  "key": "c0330d85",
+  "pack": "genel",
+  "text": "Yarın kimi sevindirmek istersin?"
+ },
+ {
+  "key": "48267199",
+  "pack": "genel",
+  "text": "Bugün okulda ya da işte en ilginç şey neydi?"
+ },
+ {
+  "key": "e5c10697",
+  "pack": "genel",
+  "text": "Bu akşam yatmadan önce kimin için dua edeceksin?"
+ },
+ {
+  "key": "f25419d9",
+  "pack": "genel",
+  "text": "Sence Allah'ın en çok sevdiği iyiliklerden biri hangisi?"
+ },
+ {
+  "key": "7138c513",
+  "pack": "genel",
+  "text": "Bugün kendini en çok ne zaman güçlü hissettin?"
+ },
+ {
+  "key": "2dd588f9",
+  "pack": "genel",
+  "text": "Bugün oruç tutarken en zor an hangisiydi?"
+ },
+ {
+  "key": "38ed08da",
+  "pack": "genel",
+  "text": "İftar sofrasında kime teşekkür edelim?"
+ },
+ {
+  "key": "bd0bd7ba",
+  "pack": "genel",
+  "text": "Bugün kime iftarlık bir ikram götürebiliriz?"
+ },
+ {
+  "key": "fbd82bd5",
+  "pack": "genel",
+  "text": "Ramazan'da hangi kötü alışkanlığı bırakmak istersin?"
+ },
+ {
+  "key": "db9974a0",
+  "pack": "genel",
+  "text": "Orucun bize öğrettiği en güzel şey ne?"
+ },
+ {
+  "key": "c1d7e427",
+  "pack": "genel",
+  "text": "Bu Ramazan ailece hangi sureyi ezberleyelim?"
+ },
+ {
+  "key": "e064d02c",
+  "pack": "genel",
+  "text": "Aç olan insanları düşününce ne hissediyorsun?"
+ },
+ {
+  "key": "3ed58962",
+  "pack": "genel",
+  "text": "Sahurda kalkmak zor mu? Seni ne kolaylaştırıyor?"
+ },
+ {
+  "key": "e2da34bc",
+  "pack": "genel",
+  "text": "Bugün sabrettiğin bir an oldu mu?"
+ },
+ {
+  "key": "40be1950",
+  "pack": "genel",
+  "text": "Ramazan'ın en sevdiğin yanı ne?"
+ },
+ {
+  "key": "00719911",
+  "pack": "genel",
+  "text": "Görüşleriniz oyunu daha güzel yapacak. Birkaç dakika yeter!"
+ },
+ {
+  "key": "3976297b",
+  "pack": "oyunlar",
+  "text": "Bilmecem bilmece!"
+ },
+ {
+  "key": "9d3b14a2",
+  "pack": "oyunlar",
+  "text": "İpucu:"
+ },
+ {
+  "key": "5fb2b956",
+  "pack": "oyunlar",
+  "text": "Cevap:"
+ },
+ {
+  "key": "35c0204b",
+  "pack": "oyunlar",
+  "text": "Maşallah! Bilmeceyi bildiniz."
+ },
+ {
+  "key": "b7be2306",
+  "pack": "oyunlar",
+  "text": "Olsun! Bir dahaki bilmeceyi bileceğinize eminim."
+ },
+ {
+  "key": "75b6ca1f",
+  "pack": "oyunlar",
+  "text": "Çiçekten çiçeğe konarım, vız vız ederim; tatlı tatlı bal yaparım."
+ },
+ {
+  "key": "0ecf2c56",
+  "pack": "oyunlar",
+  "text": "Kur'an'da benim adımı taşıyan bir sure var."
+ },
+ {
+  "key": "4ef947b1",
+  "pack": "oyunlar",
+  "text": "Arı"
+ },
+ {
+  "key": "35b56998",
+  "pack": "oyunlar",
+  "text": "Nahl, yani Arı Suresi'nde arının balından insanlara şifa olduğu anlatılır."
+ },
+ {
+  "key": "4ed3e09d",
+  "pack": "oyunlar",
+  "text": "Küçücüğüm ama çok çalışkanım; yazın kışlık yiyeceğimi yuvama taşırım."
+ },
+ {
+  "key": "42a9ee21",
+  "pack": "oyunlar",
+  "text": "Hazreti Süleyman'ın ordusunu görünce arkadaşlarımı uyardım."
+ },
+ {
+  "key": "9531f3d6",
+  "pack": "oyunlar",
+  "text": "Karınca"
+ },
+ {
+  "key": "7b225686",
+  "pack": "oyunlar",
+  "text": "Neml, yani Karınca Suresi'nde anlatılır."
+ },
+ {
+  "key": "2179698a",
+  "pack": "oyunlar",
+  "text": "Gün doğmadan uyanırım, ü-ü-ürü-üü diye herkesi kaldırırım."
+ },
+ {
+  "key": "464c2182",
+  "pack": "oyunlar",
+  "text": "Sabahları ilk ben öterim."
+ },
+ {
+  "key": "53ffbcab",
+  "pack": "oyunlar",
+  "text": "Horoz"
+ },
+ {
+  "key": "762708a5",
+  "pack": "oyunlar",
+  "text": "Uzun hortumum, kocaman kulaklarım var; ağır ağır yürürüm."
+ },
+ {
+  "key": "296f3994",
+  "pack": "oyunlar",
+  "text": "Fil"
+ },
+ {
+  "key": "bf568c7c",
+  "pack": "oyunlar",
+  "text": "Fil Suresi'nde Kâbe'nin nasıl korunduğu anlatılır."
+ },
+ {
+  "key": "89079a9c",
+  "pack": "oyunlar",
+  "text": "Gökten damla damla inerim; çiçekler beni görünce sevinir."
+ },
+ {
+  "key": "3c9aeae0",
+  "pack": "oyunlar",
+  "text": "Gelmeden önce bulutlar toplanır."
+ },
+ {
+  "key": "b708920c",
+  "pack": "oyunlar",
+  "text": "Yağmur"
+ },
+ {
+  "key": "ed84e4e5",
+  "pack": "oyunlar",
+  "text": "Gündüz gökyüzündeyim, sıcacığım, parlarım; ben batınca akşam olur."
+ },
+ {
+  "key": "317ec568",
+  "pack": "oyunlar",
+  "text": "Bana çıplak gözle bakılmaz."
+ },
+ {
+  "key": "521dc820",
+  "pack": "oyunlar",
+  "text": "Güneş"
+ },
+ {
+  "key": "80725505",
+  "pack": "oyunlar",
+  "text": "Evimi sırtımda taşırım, yavaş yavaş yürürüm, hiç acele etmem."
+ },
+ {
+  "key": "4aa03765",
+  "pack": "oyunlar",
+  "text": "Korkunca başımı kabuğuma saklarım."
+ },
+ {
+  "key": "cdf18442",
+  "pack": "oyunlar",
+  "text": "Kaplumbağa"
+ },
+ {
+  "key": "c303ef4b",
+  "pack": "oyunlar",
+  "text": "Kanatlarım rengârenk, çiçekten çiçeğe uçarım; önce tırtıldım, şimdi süslüyüm."
+ },
+ {
+  "key": "0a4415f5",
+  "pack": "oyunlar",
+  "text": "Kozamdan çıktım."
+ },
+ {
+  "key": "c75e9a4c",
+  "pack": "oyunlar",
+  "text": "Kelebek"
+ },
+ {
+  "key": "b96dfda7",
+  "pack": "oyunlar",
+  "text": "Sen gülersen ben de gülerim, el sallarsan ben de sallarım; ama hiç konuşmam."
+ },
+ {
+  "key": "b05f00e6",
+  "pack": "oyunlar",
+  "text": "Sabah saçını tararken bana bakarsın."
+ },
+ {
+  "key": "538fd276",
+  "pack": "oyunlar",
+  "text": "Ayna"
+ },
+ {
+  "key": "206372ac",
+  "pack": "oyunlar",
+  "text": "Abdest alırken beni kullanırsın, susayınca beni içersin; israf edilmeyi hiç sevmem."
+ },
+ {
+  "key": "c06b2c16",
+  "pack": "oyunlar",
+  "text": "Musluktan akarım."
+ },
+ {
+  "key": "4c0271f5",
+  "pack": "oyunlar",
+  "text": "Su"
+ },
+ {
+  "key": "aba7f75a",
+  "pack": "oyunlar",
+  "text": "Otuz üç tanem var, bir ipe dizilmişiz; parmaklar bizi çeker, dil Allah'ı anar."
+ },
+ {
+  "key": "246623ed",
+  "pack": "oyunlar",
+  "text": "Namazdan sonra elinde tutarsın."
+ },
+ {
+  "key": "71dff9c8",
+  "pack": "oyunlar",
+  "text": "Tespih"
+ },
+ {
+  "key": "282a4919",
+  "pack": "oyunlar",
+  "text": "Yere serilirim, üzerimde namaz kılınır; yönüm hep Kâbe'ye döner."
+ },
+ {
+  "key": "5c0c4ad6",
+  "pack": "oyunlar",
+  "text": "Desenli bir halıya benzerim."
+ },
+ {
+  "key": "20ed81f9",
+  "pack": "oyunlar",
+  "text": "Seccade"
+ },
+ {
+  "key": "3d99ebc4",
+  "pack": "oyunlar",
+  "text": "Ağaçtan gelirim, dişleri temizlerim; Peygamberimiz beni çok severdi."
+ },
+ {
+  "key": "9544937c",
+  "pack": "oyunlar",
+  "text": "Diş fırçasının dedesiyim."
+ },
+ {
+  "key": "57f048e6",
+  "pack": "oyunlar",
+  "text": "Misvak"
+ },
+ {
+  "key": "f1cfe741",
+  "pack": "oyunlar",
+  "text": "Misvak kullanmak sünnettir."
+ },
+ {
+  "key": "df00f27f",
+  "pack": "oyunlar",
+  "text": "Akşam ezanı okununca sofraya ilk ben gelirim; tatlıyım, çekirdeğim var."
+ },
+ {
+  "key": "ce5c1c21",
+  "pack": "oyunlar",
+  "text": "Orucunu benimle açarsın."
+ },
+ {
+  "key": "c3e92246",
+  "pack": "oyunlar",
+  "text": "Hurma"
+ },
+ {
+  "key": "a4771702",
+  "pack": "oyunlar",
+  "text": "Peygamberimiz orucunu genellikle hurma ile açardı."
+ },
+ {
+  "key": "e35dcc8d",
+  "pack": "oyunlar",
+  "text": "Herkes uyurken kalkarız, ezan okunmadan yeriz; bu yemekte bereket var."
+ },
+ {
+  "key": "e658e698",
+  "pack": "oyunlar",
+  "text": "Ramazan'da imsaktan önce yenir."
+ },
+ {
+  "key": "613663d0",
+  "pack": "oyunlar",
+  "text": "Sahur"
+ },
+ {
+  "key": "6c5ffda0",
+  "pack": "oyunlar",
+  "text": "Peygamberimiz Sahur yapın, çünkü sahurda bereket vardır buyurdu."
+ },
+ {
+  "key": "eb7a1be1",
+  "pack": "oyunlar",
+  "text": "İncecik bir yay gibi doğarım, büyüyüp yuvarlak olurum; beni görünce Ramazan'ın geldiğini anlarsın."
+ },
+ {
+  "key": "c211293e",
+  "pack": "oyunlar",
+  "text": "Geceleri gökyüzündeyim."
+ },
+ {
+  "key": "2a3b49a0",
+  "pack": "oyunlar",
+  "text": "Hilal (Ay)"
+ },
+ {
+  "key": "a4637317",
+  "pack": "oyunlar",
+  "text": "Ağzım yok ama konuşurum, dilim yok ama anlatırım; beni okudukça bilgin artar."
+ },
+ {
+  "key": "c9d226c7",
+  "pack": "oyunlar",
+  "text": "Sayfalarım var."
+ },
+ {
+  "key": "7d8a69f6",
+  "pack": "oyunlar",
+  "text": "Kitap"
+ },
+ {
+  "key": "2b595af2",
+  "pack": "oyunlar",
+  "text": "Kırmızı kabuğumun içinde yüzlerce yakut gibi tanem var; birini düşürme, hepsi bereket."
+ },
+ {
+  "key": "879a6c82",
+  "pack": "oyunlar",
+  "text": "Ailecek'teki ağaçta beni toplarsın."
+ },
+ {
+  "key": "761b1246",
+  "pack": "oyunlar",
+  "text": "Nar"
+ },
+ {
+  "key": "c6641f2e",
+  "pack": "oyunlar",
+  "text": "Kapıdan girerken söylenirim, birine rastlayınca söylenirim; söyleyene de duyana da esenlik getiririm."
+ },
+ {
+  "key": "3f343f8e",
+  "pack": "oyunlar",
+  "text": "Cevabım Aleyküm selamdır."
+ },
+ {
+  "key": "be6f4dc9",
+  "pack": "oyunlar",
+  "text": "Selam"
+ },
+ {
+  "key": "6a82e0fe",
+  "pack": "oyunlar",
+  "text": "Yemeğe, işe, derse başlarken söylersin; söyleyince bereket gelir."
+ },
+ {
+  "key": "03c83ce0",
+  "pack": "oyunlar",
+  "text": "Bismillah diye başlarım."
+ },
+ {
+  "key": "f0805c00",
+  "pack": "oyunlar",
+  "text": "Besmele"
+ },
+ {
+  "key": "f76e2cd1",
+  "pack": "oyunlar",
+  "text": "İpek gibi ağımı örerim, köşelerde beklerim; Kur'an'da adımı taşıyan bir sure var."
+ },
+ {
+  "key": "8e08c976",
+  "pack": "oyunlar",
+  "text": "Sekiz bacağım var."
+ },
+ {
+  "key": "b8874097",
+  "pack": "oyunlar",
+  "text": "Örümcek"
+ },
+ {
+  "key": "b2b8b10d",
+  "pack": "oyunlar",
+  "text": "Ankebût, yani Örümcek Suresi."
+ },
+ {
+  "key": "dd0159d0",
+  "pack": "oyunlar",
+  "text": "Çölde günlerce susuz yürürüm, sırtımda hörgücüm, yükleri taşırım."
+ },
+ {
+  "key": "64638e68",
+  "pack": "oyunlar",
+  "text": "Çölün gemisi derler bana."
+ },
+ {
+  "key": "1be9a1bb",
+  "pack": "oyunlar",
+  "text": "Deve"
+ },
+ {
+  "key": "614a0286",
+  "pack": "oyunlar",
+  "text": "Yüzüm var ağzım yok, kollarım var elim yok; durmadan yürürüm ama yerimden kımıldamam."
+ },
+ {
+  "key": "876fcbef",
+  "pack": "oyunlar",
+  "text": "Namaz vakitlerine bakarken bana da bakarsın."
+ },
+ {
+  "key": "3c4308f4",
+  "pack": "oyunlar",
+  "text": "Saat"
+ },
+ {
+  "key": "9edc36e2",
+  "pack": "oyunlar",
+  "text": "Toprağa gömülürüm ama ölmem; su içer, filiz verir, ağaç olurum."
+ },
+ {
+  "key": "cf878feb",
+  "pack": "oyunlar",
+  "text": "Küçücük bir tanecikten başlarım."
+ },
+ {
+  "key": "f74cf0ca",
+  "pack": "oyunlar",
+  "text": "Tohum"
+ },
+ {
+  "key": "534d1888",
+  "pack": "oyunlar",
+  "text": "Kapı çalınır, sofra kurulur; ben gelince ev şenlenir, giderken bereket bırakırım."
+ },
+ {
+  "key": "6dd7bf1a",
+  "pack": "oyunlar",
+  "text": "Bana ikram edilir."
+ },
+ {
+  "key": "a07b1cf0",
+  "pack": "oyunlar",
+  "text": "Misafir"
+ },
+ {
+  "key": "1cc7b394",
+  "pack": "oyunlar",
+  "text": "Peygamberimiz misafire ikram etmeyi öğütledi."
+ },
+ {
+  "key": "bcb117c8",
+  "pack": "oyunlar",
+  "text": "Ne kadar çok verirsen o kadar çoğalırım, ne kadar saklarsan o kadar azalırım."
+ },
+ {
+  "key": "ef83969d",
+  "pack": "oyunlar",
+  "text": "Kalpten kalbe geçerim."
+ },
+ {
+  "key": "da439a39",
+  "pack": "oyunlar",
+  "text": "Sevgi"
+ },
+ {
+  "key": "e55c614b",
+  "pack": "oyunlar",
+  "text": "Söylemesi bazen zordur, ama söyleyince içini rahatlatırım; yalanın tam tersiyim."
+ },
+ {
+  "key": "f5f07f97",
+  "pack": "oyunlar",
+  "text": "Beni söyleyene güvenilir."
+ },
+ {
+  "key": "4de0a534",
+  "pack": "oyunlar",
+  "text": "Doğruluk"
+ },
+ {
+  "key": "d69c2bf2",
+  "pack": "oyunlar",
+  "text": "Peygamberimiz Doğruluk iyiliğe götürür buyurdu."
+ },
+ {
+  "key": "36ee1bd7",
+  "pack": "oyunlar",
+  "text": "Gizlice yapılırım, kimse bilmez; sağ elin verdiğini sol el görmez."
+ },
+ {
+  "key": "855231ce",
+  "pack": "oyunlar",
+  "text": "Ailecek'te bir haftalık oyunum var."
+ },
+ {
+  "key": "4a870525",
+  "pack": "oyunlar",
+  "text": "Gizli iyilik"
+ },
+ {
+  "key": "cfcafd60",
+  "pack": "oyunlar",
+  "text": "Sana bırakılırım, sende kalırım ama senin değilim; beni korursan güvenilir olursun."
+ },
+ {
+  "key": "f7a4e7d8",
+  "pack": "oyunlar",
+  "text": "Sahibine geri verilirim."
+ },
+ {
+  "key": "4bc5d805",
+  "pack": "oyunlar",
+  "text": "Emanet"
+ },
+ {
+  "key": "c02b2afa",
+  "pack": "oyunlar",
+  "text": "Kızınca beni hatırla; beklersen, sakin kalırsan sonunda kazanan hep ben olurum."
+ },
+ {
+  "key": "f553af4a",
+  "pack": "oyunlar",
+  "text": "Ağacım acı, meyvem tatlıdır."
+ },
+ {
+  "key": "a5485246",
+  "pack": "oyunlar",
+  "text": "Sabır"
+ },
+ {
+  "key": "58263db5",
+  "pack": "oyunlar",
+  "text": "Nimeti görünce kalpten gelirim, dilde Elhamdülillah olurum."
+ },
+ {
+  "key": "6860501d",
+  "pack": "oyunlar",
+  "text": "Teşekkürün en güzeliyim."
+ },
+ {
+  "key": "87b0392e",
+  "pack": "oyunlar",
+  "text": "Şükür"
+ },
+ {
+  "key": "3ae86f6a",
+  "pack": "oyunlar",
+  "text": "Paylaştıkça azalmam, aksine çoğalırım; okudukça, sordukça büyürüm."
+ },
+ {
+  "key": "e1da722c",
+  "pack": "oyunlar",
+  "text": "Okulda, kitapta, sohbette kazanılırım."
+ },
+ {
+  "key": "e30085d9",
+  "pack": "oyunlar",
+  "text": "İlim (bilgi)"
+ },
+ {
+  "key": "a8cae7bb",
+  "pack": "oyunlar",
+  "text": "Sabah dört ayakla, öğlen iki ayakla, akşam üç ayakla yürür."
+ },
+ {
+  "key": "d749c3d5",
+  "pack": "oyunlar",
+  "text": "Sabah bebek, öğlen yetişkin, akşam bastonlu bir dede."
+ },
+ {
+  "key": "146272c7",
+  "pack": "oyunlar",
+  "text": "İnsan"
+ },
+ {
+  "key": "7c8a606d",
+  "pack": "oyunlar",
+  "text": "Gece belirir, gündüz kaybolurum; on biri bir rüyada saygıyla eğildi."
+ },
+ {
+  "key": "11097c02",
+  "pack": "oyunlar",
+  "text": "Hazreti Yusuf'un rüyasını hatırla."
+ },
+ {
+  "key": "d707fd98",
+  "pack": "oyunlar",
+  "text": "Yıldız"
+ },
+ {
+  "key": "a1a2004c",
+  "pack": "oyunlar",
+  "text": "Kardeşine gülümsersen ben olurum, yoldaki taşı kaldırırsan yine ben olurum."
+ },
+ {
+  "key": "5018b0f5",
+  "pack": "oyunlar",
+  "text": "Sadece parayla verilmem."
+ },
+ {
+  "key": "3ea9888e",
+  "pack": "oyunlar",
+  "text": "Sadaka"
+ },
+ {
+  "key": "62129e02",
+  "pack": "oyunlar",
+  "text": "Peygamberimiz kardeşine gülümsemenin de sadaka olduğunu söyledi."
+ },
+ {
+  "key": "46af7b3e",
+  "pack": "oyunlar",
+  "text": "Hep birlikte uçarız, gökyüzüne V harfi çizeriz; öndeki yorulunca arkaya geçer, birbirimize destek oluruz."
+ },
+ {
+  "key": "4f9c1a0d",
+  "pack": "oyunlar",
+  "text": "Kuşların Yolculuğu'nun Tevhid Vadisi'nde de vardık."
+ },
+ {
+  "key": "20084478",
+  "pack": "oyunlar",
+  "text": "Yaban kazları"
+ },
+ {
+  "key": "0c51a993",
+  "pack": "oyunlar",
+  "text": "Olayları doğru sıraya dizin!"
+ },
+ {
+  "key": "f24cf258",
+  "pack": "oyunlar",
+  "text": "Maşallah! Hepsi doğru sırada. Ailece iki fidan kazandınız."
+ },
+ {
+  "key": "750b148c",
+  "pack": "oyunlar",
+  "text": "Olsun! Doğru sıra şöyle:"
+ },
+ {
+  "key": "d1002d1e",
+  "pack": "oyunlar",
+  "text": "Ellerimizi yıkarız"
+ },
+ {
+  "key": "9933742e",
+  "pack": "oyunlar",
+  "text": "Bismillah deriz"
+ },
+ {
+  "key": "8247e432",
+  "pack": "oyunlar",
+  "text": "Sağ elimizle yeriz"
+ },
+ {
+  "key": "d2215ff8",
+  "pack": "oyunlar",
+  "text": "Elhamdülillah deriz"
+ },
+ {
+  "key": "f81b9642",
+  "pack": "oyunlar",
+  "text": "Uyanınca dua ederiz"
+ },
+ {
+  "key": "df6df787",
+  "pack": "oyunlar",
+  "text": "Abdest alırız"
+ },
+ {
+  "key": "4dcbb553",
+  "pack": "oyunlar",
+  "text": "Sabah namazını kılarız"
+ },
+ {
+  "key": "2bd8e455",
+  "pack": "oyunlar",
+  "text": "Tohumu toprağa ekeriz"
+ },
+ {
+  "key": "1e49e5d7",
+  "pack": "oyunlar",
+  "text": "Sularız, filiz çıkar"
+ },
+ {
+  "key": "3e45ffd8",
+  "pack": "oyunlar",
+  "text": "Fidan büyür"
+ },
+ {
+  "key": "1fbdb25b",
+  "pack": "oyunlar",
+  "text": "Ağaç meyve verir"
+ },
+ {
+  "key": "e2d67b19",
+  "pack": "oyunlar",
+  "text": "Hazreti Nuh, Allah'ın emriyle gemiyi yaptı"
+ },
+ {
+  "key": "6ad54441",
+  "pack": "oyunlar",
+  "text": "Hayvanlar çift çift gemiye bindi"
+ },
+ {
+  "key": "84f688c1",
+  "pack": "oyunlar",
+  "text": "Tufan başladı, sular yükseldi"
+ },
+ {
+  "key": "a4e59b7b",
+  "pack": "oyunlar",
+  "text": "Gemi Cûdî Dağı'na oturdu"
+ },
+ {
+  "key": "51f210a0",
+  "pack": "oyunlar",
+  "text": "Ebrehe ordusu ve filleriyle Kâbe'ye yürüdü"
+ },
+ {
+  "key": "d3838e3a",
+  "pack": "oyunlar",
+  "text": "Allah kuş sürüleri gönderdi"
+ },
+ {
+  "key": "85386e8b",
+  "pack": "oyunlar",
+  "text": "Kuşlar ordunun üzerine taş attı"
+ },
+ {
+  "key": "1340d6d5",
+  "pack": "oyunlar",
+  "text": "Ordu yenildi, Kâbe korundu"
+ },
+ {
+  "key": "ee88a3af",
+  "pack": "oyunlar",
+  "text": "Annesi onu bir sandığa koyup nehre bıraktı"
+ },
+ {
+  "key": "5a05c798",
+  "pack": "oyunlar",
+  "text": "Sandık Firavun'un sarayına ulaştı"
+ },
+ {
+  "key": "0d3b20d9",
+  "pack": "oyunlar",
+  "text": "Bebek başka sütannelerin sütünü emmedi"
+ },
+ {
+  "key": "7db87749",
+  "pack": "oyunlar",
+  "text": "Allah onu annesine geri kavuşturdu"
+ },
+ {
+  "key": "2eb51213",
+  "pack": "oyunlar",
+  "text": "Hazreti Yunus bir gemiye bindi"
+ },
+ {
+  "key": "91382b44",
+  "pack": "oyunlar",
+  "text": "Büyük bir balık onu yuttu"
+ },
+ {
+  "key": "c6908945",
+  "pack": "oyunlar",
+  "text": "Balığın karnında Allah'a dua etti"
+ },
+ {
+  "key": "a07e9312",
+  "pack": "oyunlar",
+  "text": "Balık onu sahile bıraktı"
+ },
+ {
+  "key": "276b3167",
+  "pack": "oyunlar",
+  "text": "Hazreti Yusuf rüyasında yıldızları gördü"
+ },
+ {
+  "key": "856f6e23",
+  "pack": "oyunlar",
+  "text": "Kardeşleri onu kuyuya attı"
+ },
+ {
+  "key": "84ee3289",
+  "pack": "oyunlar",
+  "text": "Bir kervan onu kuyudan çıkardı"
+ },
+ {
+  "key": "74ba0155",
+  "pack": "oyunlar",
+  "text": "Mısır'da kardeşleriyle yeniden buluştu"
+ },
+ {
+  "key": "c5d1b179",
+  "pack": "oyunlar",
+  "text": "Hazreti İbrahim kavmine tek Allah'a inanmayı anlattı"
+ },
+ {
+  "key": "ae13d963",
+  "pack": "oyunlar",
+  "text": "Kavmi onu ateşe attı"
+ },
+ {
+  "key": "f152f790",
+  "pack": "oyunlar",
+  "text": "Allah'ın emriyle ateş serin ve esenlik oldu"
+ },
+ {
+  "key": "1b4a9b53",
+  "pack": "oyunlar",
+  "text": "Peygamberimiz ve Hazreti Ebû Bekir Mekke'den yola çıktı"
+ },
+ {
+  "key": "067da474",
+  "pack": "oyunlar",
+  "text": "Sevr Mağarası'nda saklandılar"
+ },
+ {
+  "key": "fdf22a01",
+  "pack": "oyunlar",
+  "text": "Yollarına devam edip Medine'ye vardılar"
+ },
+ {
+  "key": "5e7f6a4c",
+  "pack": "oyunlar",
+  "text": "Medine'de Mescid-i Nebevî yapıldı"
+ },
+ {
+  "key": "ce0af99a",
+  "pack": "oyunlar",
+  "text": "Hangisi diğerlerinden farklı?"
+ },
+ {
+  "key": "9d519832",
+  "pack": "oyunlar",
+  "text": "Maşallah, buldunuz!"
+ },
+ {
+  "key": "681cec03",
+  "pack": "oyunlar",
+  "text": "Olsun!"
+ },
+ {
+  "key": "48cc5342",
+  "pack": "oyunlar",
+  "text": "Ev"
+ },
+ {
+  "key": "c0102739",
+  "pack": "oyunlar",
+  "text": "Kar"
+ },
+ {
+  "key": "99cead47",
+  "pack": "oyunlar",
+  "text": "Dolu"
+ },
+ {
+  "key": "f41d8731",
+  "pack": "oyunlar",
+  "text": "Yağmur, kar ve dolu gökten yağar; ev yağmaz."
+ },
+ {
+  "key": "16f6b09e",
+  "pack": "oyunlar",
+  "text": "Elma"
+ },
+ {
+  "key": "53d55eef",
+  "pack": "oyunlar",
+  "text": "Ay"
+ },
+ {
+  "key": "1dffe8d5",
+  "pack": "oyunlar",
+  "text": "Ay, yıldız ve güneş gökyüzündedir; elma ağaçta yetişir."
+ },
+ {
+  "key": "9a9943d8",
+  "pack": "oyunlar",
+  "text": "Balık"
+ },
+ {
+  "key": "cbb0a90a",
+  "pack": "oyunlar",
+  "text": "Kartal"
+ },
+ {
+  "key": "b63f804d",
+  "pack": "oyunlar",
+  "text": "Hüdhüd"
+ },
+ {
+  "key": "90e2a392",
+  "pack": "oyunlar",
+  "text": "Horoz, kartal ve hüdhüd kanatlı kuşlardır; balığın kanadı yoktur, yüzgeci vardır."
+ },
+ {
+  "key": "099b73dc",
+  "pack": "oyunlar",
+  "text": "Top"
+ },
+ {
+  "key": "048dd338",
+  "pack": "oyunlar",
+  "text": "Abdest suyu"
+ },
+ {
+  "key": "131b5e3f",
+  "pack": "oyunlar",
+  "text": "Cami"
+ },
+ {
+  "key": "858806c2",
+  "pack": "oyunlar",
+  "text": "Tespih, abdest suyu ve cami ibadetle ilgilidir; top oyun içindir."
+ },
+ {
+  "key": "01d1c323",
+  "pack": "oyunlar",
+  "text": "Penguen"
+ },
+ {
+  "key": "f84abf12",
+  "pack": "oyunlar",
+  "text": "Karınca (Neml), arı (Nahl) ve örümcek (Ankebût) Kur'an'da birer surenin adıdır; penguenin adıyla bir sure yoktur."
+ },
+ {
+  "key": "97aafff9",
+  "pack": "oyunlar",
+  "text": "Pikniğe gitmek"
+ },
+ {
+  "key": "2fb4d457",
+  "pack": "oyunlar",
+  "text": "Namaz kılmak"
+ },
+ {
+  "key": "cbbceb4c",
+  "pack": "oyunlar",
+  "text": "Oruç tutmak"
+ },
+ {
+  "key": "05bc6e21",
+  "pack": "oyunlar",
+  "text": "Zekât vermek"
+ },
+ {
+  "key": "21efd38b",
+  "pack": "oyunlar",
+  "text": "Namaz, oruç ve zekât İslam'ın şartlarındandır; piknik güzel bir aile etkinliğidir ama ibadet değildir."
+ },
+ {
+  "key": "6a4d9719",
+  "pack": "oyunlar",
+  "text": "Günaydın"
+ },
+ {
+  "key": "06a548fa",
+  "pack": "oyunlar",
+  "text": "Bismillah"
+ },
+ {
+  "key": "70d2e824",
+  "pack": "oyunlar",
+  "text": "Elhamdülillah"
+ },
+ {
+  "key": "1248bbde",
+  "pack": "oyunlar",
+  "text": "Maşallah"
+ },
+ {
+  "key": "396a22af",
+  "pack": "oyunlar",
+  "text": "Bismillah, Elhamdülillah ve Maşallah, Allah'ı anan güzel sözlerdir; Günaydın bir selamlaşma sözüdür."
+ },
+ {
+  "key": "773f012f",
+  "pack": "oyunlar",
+  "text": "Tevrat"
+ },
+ {
+  "key": "289bda9d",
+  "pack": "oyunlar",
+  "text": "Fâtiha"
+ },
+ {
+  "key": "2dbc6f28",
+  "pack": "oyunlar",
+  "text": "İhlâs"
+ },
+ {
+  "key": "92128371",
+  "pack": "oyunlar",
+  "text": "Kevser"
+ },
+ {
+  "key": "8192eb01",
+  "pack": "oyunlar",
+  "text": "Fâtiha, İhlâs ve Kevser Kur'an'daki surelerdir; Tevrat, Hazreti Musa'ya indirilen kitaptır."
+ },
+ {
+  "key": "fef4c907",
+  "pack": "oyunlar",
+  "text": "Hazreti Bilâl"
+ },
+ {
+  "key": "65fb1544",
+  "pack": "oyunlar",
+  "text": "Hazreti Musa"
+ },
+ {
+  "key": "3d2fea2d",
+  "pack": "oyunlar",
+  "text": "Hazreti Nuh"
+ },
+ {
+  "key": "7ec13426",
+  "pack": "oyunlar",
+  "text": "Hazreti İsa"
+ },
+ {
+  "key": "ce1382d6",
+  "pack": "oyunlar",
+  "text": "Hazreti Musa, Hazreti Nuh ve Hazreti İsa peygamberdir; Hazreti Bilâl ise ilk ezanı okuyan sahabidir."
+ },
+ {
+  "key": "246f9d40",
+  "pack": "oyunlar",
+  "text": "Paris"
+ },
+ {
+  "key": "b82005c8",
+  "pack": "oyunlar",
+  "text": "Mekke"
+ },
+ {
+  "key": "11fcd4ed",
+  "pack": "oyunlar",
+  "text": "Medine"
+ },
+ {
+  "key": "10e4be72",
+  "pack": "oyunlar",
+  "text": "Kudüs"
+ },
+ {
+  "key": "978321db",
+  "pack": "oyunlar",
+  "text": "Mekke'de Kâbe, Medine'de Mescid-i Nebevî, Kudüs'te Mescid-i Aksâ vardır; bu üç mescid müslümanlar için özeldir. Paris'te böyle bir mescid yoktur."
+ },
+ {
+  "key": "863de024",
+  "pack": "oyunlar",
+  "text": "Dinozor"
+ },
+ {
+  "key": "ac9416cb",
+  "pack": "oyunlar",
+  "text": "İnek"
+ },
+ {
+  "key": "a3f5ccb4",
+  "pack": "oyunlar",
+  "text": "Fil, deve ve inek Kur'an'da adı geçen hayvanlardır; dinozor geçmez."
+ },
+ {
+  "key": "e310ab76",
+  "pack": "kalp",
+  "text": "Kalp doktoru!"
+ },
+ {
+  "key": "e1c175c4",
+  "pack": "kalp",
+  "text": "Bu kalpte hangi ot bitti?"
+ },
+ {
+  "key": "4eafbedb",
+  "pack": "kalp",
+  "text": "Doğru teşhis!"
+ },
+ {
+  "key": "117d403d",
+  "pack": "kalp",
+  "text": "Bu sefer başka bir ot."
+ },
+ {
+  "key": "f5b76318",
+  "pack": "kalp",
+  "text": "Herkes bir öneri söylesin: Bu durumda ne yapılabilir?"
+ },
+ {
+  "key": "ced667ec",
+  "pack": "kalp",
+  "text": "Kalp doktorunun reçetesi:"
+ },
+ {
+  "key": "641c8c09",
+  "pack": "kalp",
+  "text": "Diken, Kibir"
+ },
+ {
+  "key": "55872a74",
+  "pack": "kalp",
+  "text": "Pıtrak, Kırıcı söz"
+ },
+ {
+  "key": "374dd6e8",
+  "pack": "kalp",
+  "text": "Isırgan, Öfke"
+ },
+ {
+  "key": "6b6e3cc5",
+  "pack": "kalp",
+  "text": "Sarmaşık, Haset"
+ },
+ {
+  "key": "5572792b",
+  "pack": "kalp",
+  "text": "Kuru dal, Cimrilik"
+ },
+ {
+  "key": "4e06e71d",
+  "pack": "kalp",
+  "text": "Ayrık otu, Hırs"
+ },
+ {
+  "key": "8e4c5ed7",
+  "pack": "kalp",
+  "text": "Yapma çiçek, Gösteriş"
+ },
+ {
+  "key": "8bd84cb0",
+  "pack": "kalp",
+  "text": "Oyunda kazanınca Ben herkesten iyiyim, siz hiç bilmiyorsunuz! dedi."
+ },
+ {
+  "key": "a044e16a",
+  "pack": "kalp",
+  "text": "Kazanınca Güzel oynadınız demek ve kaybedeni sevindirmek."
+ },
+ {
+  "key": "d762ed7e",
+  "pack": "kalp",
+  "text": "Takım oyununda kendinden küçükleri seçmedi, Onlar oyunu bilmez dedi."
+ },
+ {
+  "key": "79b37067",
+  "pack": "kalp",
+  "text": "Küçükleri de oyuna almak, onlara oyunu sabırla öğretmek."
+ },
+ {
+  "key": "fe40cf2e",
+  "pack": "kalp",
+  "text": "Sınıfta bir arkadaşının yanlış cevabına herkesle birlikte güldü."
+ },
+ {
+  "key": "ea5f2972",
+  "pack": "kalp",
+  "text": "Herkesin hata yapabileceğini hatırlamak ve arkadaşına destek olmak."
+ },
+ {
+  "key": "1bd5abb6",
+  "pack": "kalp",
+  "text": "Toplantıda başkalarını dinlemeden Doğrusu benim dediğim dedi."
+ },
+ {
+  "key": "5ab1af29",
+  "pack": "kalp",
+  "text": "Önce dinlemek ve Haklı olabilirsin diyebilmek."
+ },
+ {
+  "key": "f82d012d",
+  "pack": "kalp",
+  "text": "Kardeşinin çizdiği resme Bu ne biçim çizim! dedi."
+ },
+ {
+  "key": "f740fd3d",
+  "pack": "kalp",
+  "text": "Resmin güzel bir yerini bulup söylemek: Renklerini çok sevdim!"
+ },
+ {
+  "key": "9090e48d",
+  "pack": "kalp",
+  "text": "Arkadaşları, o gün okula gelmeyen bir çocuk hakkında gülerek konuştu; o da katıldı."
+ },
+ {
+  "key": "93376e09",
+  "pack": "kalp",
+  "text": "Konuyu değiştirmek ya da o arkadaşın güzel bir huyunu söylemek."
+ },
+ {
+  "key": "755f7220",
+  "pack": "kalp",
+  "text": "Vazoyu kendisi kırdı ama Kedi kırdı dedi."
+ },
+ {
+  "key": "228a4cde",
+  "pack": "kalp",
+  "text": "Doğruyu söylemek. Doğru söyleyenin kalbi rahat eder."
+ },
+ {
+  "key": "45dadeed",
+  "pack": "kalp",
+  "text": "Akşam yemeğinde işteki bir arkadaşını çekiştirdi."
+ },
+ {
+  "key": "c8e2fada",
+  "pack": "kalp",
+  "text": "Arkadaşını iyilikle anmak ya da hiç söz etmemek."
+ },
+ {
+  "key": "1d3a2985",
+  "pack": "kalp",
+  "text": "Oyunu kaybedince kartları etrafa dağıttı."
+ },
+ {
+  "key": "acfa78e4",
+  "pack": "kalp",
+  "text": "Durmak, derin nefes almak ve Bir dahaki sefere demek."
+ },
+ {
+  "key": "e02b0bec",
+  "pack": "kalp",
+  "text": "Kardeşi lego kulesini yanlışlıkla yıkınca ona vurdu."
+ },
+ {
+  "key": "1b4beb47",
+  "pack": "kalp",
+  "text": "Önce durup nefes almak, sonra Üzüldüm, birlikte yeniden yapalım demek."
+ },
+ {
+  "key": "997af46e",
+  "pack": "kalp",
+  "text": "Ödevi zor gelince defterini fırlattı."
+ },
+ {
+  "key": "1f2b202a",
+  "pack": "kalp",
+  "text": "Biraz ara vermek, sakinleşince yardım istemek."
+ },
+ {
+  "key": "c7772c5e",
+  "pack": "kalp",
+  "text": "Trafikte öndeki araç yavaş gidince korna çalıp bağırdı."
+ },
+ {
+  "key": "95924886",
+  "pack": "kalp",
+  "text": "Eûzü billâh demek, derin nefes almak ve sabırla beklemek."
+ },
+ {
+  "key": "4476af76",
+  "pack": "kalp",
+  "text": "Kardeşi doğum gününde hediye alınca Bana neden yok? deyip hediyeyi elinden aldı."
+ },
+ {
+  "key": "78836c42",
+  "pack": "kalp",
+  "text": "Kardeşine Güle güle kullan demek ve onun sevincine ortak olmak."
+ },
+ {
+  "key": "c9446bfe",
+  "pack": "kalp",
+  "text": "Arkadaşı resim yarışmasında birinci olunca Zaten kopya çekti dedi."
+ },
+ {
+  "key": "714fe2a1",
+  "pack": "kalp",
+  "text": "Tebrik ederim, Allah daha nice başarılar versin demek."
+ },
+ {
+  "key": "e4cb5b72",
+  "pack": "kalp",
+  "text": "Öğretmen bir arkadaşını övünce bütün gün onunla konuşmadı."
+ },
+ {
+  "key": "26b64708",
+  "pack": "kalp",
+  "text": "Arkadaşını tebrik etmek ve Ben de onun gibi çalışayım diye imrenmek."
+ },
+ {
+  "key": "1687ff6a",
+  "pack": "kalp",
+  "text": "Arkadaşının terfi haberine sevinmiş gibi yaptı ama içi çok sıkıldı."
+ },
+ {
+  "key": "1fd0d2ec",
+  "pack": "kalp",
+  "text": "Onun için içten dua etmek. Kardeşine dua eden, kalbindeki sarmaşığı söker."
+ },
+ {
+  "key": "4678313f",
+  "pack": "kalp",
+  "text": "Çikolatasını kimse görmesin diye odasında saklayarak yedi."
+ },
+ {
+  "key": "f4b4d694",
+  "pack": "kalp",
+  "text": "Çikolatasını bölüp kardeşine ikram etmek."
+ },
+ {
+  "key": "5737770e",
+  "pack": "kalp",
+  "text": "Misafir çocuk oyuncağıyla oynamak isteyince Hepsi benim! dedi."
+ },
+ {
+  "key": "7d7ae65c",
+  "pack": "kalp",
+  "text": "Bir oyuncağını seçip misafire vermek, birlikte oynamak."
+ },
+ {
+  "key": "7ae2bbd1",
+  "pack": "kalp",
+  "text": "Arkadaşı kalemini unutmuş. Onun üç kalemi var ama hiçbirini vermedi."
+ },
+ {
+  "key": "4ef601bb",
+  "pack": "kalp",
+  "text": "Kalemlerinden birini seve seve vermek."
+ },
+ {
+  "key": "8961d659",
+  "pack": "kalp",
+  "text": "Çocuğunun Benimle oynar mısın? sorusuna telefondan başını kaldırmadan Sonra dedi."
+ },
+ {
+  "key": "7d515b4e",
+  "pack": "kalp",
+  "text": "Telefonu bırakıp vaktini çocuğuyla paylaşmak. Vakit de bir ikramdır."
+ },
+ {
+  "key": "de5d74de",
+  "pack": "kalp",
+  "text": "Bayramda üç hediye aldı ama dördüncüyü alamadığı için surat astı."
+ },
+ {
+  "key": "d45c62f5",
+  "pack": "kalp",
+  "text": "Elindeki hediyeler için Elhamdülillah demek."
+ },
+ {
+  "key": "94cd27bf",
+  "pack": "kalp",
+  "text": "Markette her raftan bir şey istedi, alınmayınca ağladı."
+ },
+ {
+  "key": "f5fb53f1",
+  "pack": "kalp",
+  "text": "Bende zaten var diyebilmek ve ihtiyacı olanı seçmek."
+ },
+ {
+  "key": "8912bba5",
+  "pack": "kalp",
+  "text": "Arkadaşının tableti daha yeni diye kendi tabletini hiç beğenmemeye başladı."
+ },
+ {
+  "key": "f08952cc",
+  "pack": "kalp",
+  "text": "Kendi tabletinin çalıştığına şükretmek; bakılacaksa daha azı olana bakmak."
+ },
+ {
+  "key": "4aff8f6d",
+  "pack": "kalp",
+  "text": "Dolabı kıyafetle dolu olduğu hâlde Giyecek hiçbir şeyim yok deyip indirim sitelerinde saatler geçirdi."
+ },
+ {
+  "key": "eafcbe62",
+  "pack": "kalp",
+  "text": "Elindekilere şükretmek ve Buna gerçekten ihtiyacım var mı? diye sormak."
+ },
+ {
+  "key": "fae7555f",
+  "pack": "kalp",
+  "text": "Annesi bakarken odasını topladı, annesi gidince bıraktı."
+ },
+ {
+  "key": "2e6c9c0a",
+  "pack": "kalp",
+  "text": "Kimse bakmasa da yapmak; çünkü Allah her zaman görür."
+ },
+ {
+  "key": "a668a242",
+  "pack": "kalp",
+  "text": "Gizli bir iyilik yaptı, sonra herkese tek tek anlattı."
+ },
+ {
+  "key": "efb3b154",
+  "pack": "kalp",
+  "text": "İyiliği yapıp kimseye söylememek; yasemin gibi sessizce açmak."
+ },
+ {
+  "key": "c9a58d8b",
+  "pack": "kalp",
+  "text": "Öğretmen bakarken yerdeki çöpleri topladı, öğretmen çıkınca bıraktı."
+ },
+ {
+  "key": "5559305c",
+  "pack": "kalp",
+  "text": "İyiliği öğretmen görsün diye değil, Allah rızası için yapmak."
+ },
+ {
+  "key": "b4ccd6f3",
+  "pack": "kalp",
+  "text": "Yardım kampanyasına bağış yaptı, fotoğrafını çekip hemen paylaştı."
+ },
+ {
+  "key": "07044011",
+  "pack": "kalp",
+  "text": "Niyetini yoklamak: başkalarını teşvik için mi, övülmek için mi? Mümkünse iyiliği gizli yapmak."
+ },
+ {
+  "key": "569aff0f",
+  "pack": "kalp",
+  "text": "Hikmetli hikâye!"
+ },
+ {
+  "key": "4ab205a1",
+  "pack": "kalp",
+  "text": "İki başak"
+ },
+ {
+  "key": "8ca7d92f",
+  "pack": "kalp",
+  "text": "Bir tarlada iki başak yan yana büyüdü. Biri başını hep dik tutardı: Bakın, en uzun benim! Öteki başını yavaş yavaş eğiyordu. Hasat zamanı çiftçi geldi; eğilen başağı eline aldı ve gülümsedi. İçi dolu dolu buğdaydı. Dik duran başağın içi ise bomboştu."
+ },
+ {
+  "key": "6faef9c0",
+  "pack": "kalp",
+  "text": "Sence dolu başak neden eğiliyor?"
+ },
+ {
+  "key": "5ae4cd7b",
+  "pack": "kalp",
+  "text": "İnsanın bildiği ve sahip olduğu şeyler arttıkça daha alçakgönüllü olur. Allah için tevazu göstereni Allah yüceltir."
+ },
+ {
+  "key": "e5b45c0f",
+  "pack": "kalp",
+  "text": "Rüzgârdaki tüyler"
+ },
+ {
+  "key": "c8b55904",
+  "pack": "kalp",
+  "text": "Bir köyde biri, komşusu hakkında doğru olmayan bir söz yaymış. Sonra pişman olmuş ve köyün yaşlısına gidip Nasıl düzeltebilirim? diye sormuş. Yaşlı adam ona bir tüy yastık vermiş: Tepeye çık, yastığı aç, tüyleri rüzgâra bırak. O da öyle yapmış. Ertesi gün yaşlı adam Şimdi git, o tüylerin hepsini topla demiş. Ama tüyler her yere dağıldı! Söz de öyledir. Bir kez ağızdan çıktı mı, her yere dağılır."
+ },
+ {
+  "key": "7b2e4182",
+  "pack": "kalp",
+  "text": "Söylenen bir söz neden rüzgârdaki tüylere benziyor? Peki güzel bir söz dağılırsa ne olur?"
+ },
+ {
+  "key": "31d5dcb3",
+  "pack": "kalp",
+  "text": "Konuşmadan önce düşünelim: Doğru mu? Güzel mi? Faydalı mı? Peygamberimiz Allah'a ve ahiret gününe iman eden ya hayır söylesin ya da sussun buyurmuştur."
+ },
+ {
+  "key": "ff008d41",
+  "pack": "kalp",
+  "text": "Taşan süt"
+ },
+ {
+  "key": "badfbee6",
+  "pack": "kalp",
+  "text": "Ocakta bir tencere süt ısınıyordu. Önce sessizdi. Sonra yavaş yavaş köpürmeye başladı; köpük yükseldi, yükseldi. ve taştı! Ocağın üstü yandı, mutfak kokuyla doldu, temizlemek saatler sürdü. Anneanne gülümsedi: Süt taşmadan önce ocağın altını kısmak gerekir. Köpürdüğünü görür görmez."
+ },
+ {
+  "key": "dbfc4a44",
+  "pack": "kalp",
+  "text": "Öfkemiz köpürmeye başlayınca ocağın altını kısmak için ne yapabiliriz?"
+ },
+ {
+  "key": "b34b6fe5",
+  "pack": "kalp",
+  "text": "Durmak, nefes almak, oturmak ve Eûzü billâh demek öfkeyi söndürür. Peygamberimiz gerçek güçlünün, öfkelendiğinde kendine hâkim olan kişi olduğunu bildirmiştir."
+ },
+ {
+  "key": "8dec50c1",
+  "pack": "kalp",
+  "text": "Papatya tarlası"
+ },
+ {
+  "key": "e5a0f9a7",
+  "pack": "kalp",
+  "text": "Bir tarlada tek bir papatya açtı. Çok güzeldi ama yalnızdı. Ertesi gün yanında bir papatya daha açtı. İlk papatya üzülmedi, sevindi: Hoş geldin! Sonra bir tane daha, bir tane daha. Bir hafta sonra bütün tarla bembeyaz oldu. Arılar uzaklardan geldi, kelebekler tarlayı doldurdu."
+ },
+ {
+  "key": "1cdfb7cd",
+  "pack": "kalp",
+  "text": "Yanındakinin de çiçek açması papatyadan bir şey eksiltti mi? Kardeşinin sevinci senden bir şey eksiltir mi?"
+ },
+ {
+  "key": "2616f2d3",
+  "pack": "kalp",
+  "text": "Kardeşimizin sevincine sevinmek kalbi genişletir. Peygamberimiz, kişi kendisi için istediğini kardeşi için de istemedikçe tam iman etmiş olmayacağını bildirmiştir."
+ },
+ {
+  "key": "78a6f00d",
+  "pack": "kalp",
+  "text": "Nar ağacı"
+ },
+ {
+  "key": "48853420",
+  "pack": "kalp",
+  "text": "Bir bahçede yaşlı bir nar ağacı vardı. Her sonbahar dalları kıpkırmızı narlarla dolardı. Narlarını kuşlara, yoldan geçenlere, komşu çocuklarına verirdi. Yanındaki kuru dal bir gün sordu: Hepsini dağıtıyorsun, sana ne kalıyor? Nar ağacı gülümsedi: Verdikçe dallarıma kuşlar konuyor, gölgemde çocuklar oynuyor. Hiç yalnız kalmıyorum."
+ },
+ {
+  "key": "f5a92c50",
+  "pack": "kalp",
+  "text": "Nar ağacı narlarını verince neyi kazandı? Sen bir şeyini paylaştığında neler kazanırsın?"
+ },
+ {
+  "key": "7a74f05c",
+  "pack": "kalp",
+  "text": "Paylaşmak insanı fakirleştirmez, Allah bereket verir. Peygamberimiz Sadaka malı eksiltmez buyurmuştur."
+ },
+ {
+  "key": "09dbbf65",
+  "pack": "kalp",
+  "text": "Kavanozdaki el"
+ },
+ {
+  "key": "b084e00c",
+  "pack": "kalp",
+  "text": "Küçük bir çocuk, elini dar ağızlı bir fındık kavanozuna soktu ve avucunu fındıkla doldurdu. Ama elini çıkarmaya çalışınca çıkaramadı; dolu yumruk kavanozun ağzından geçmiyordu. Ağlamaya başladı. Dedesi yanına geldi: Avucundakilerin yarısını bırak, elin rahatça çıkar. Yarım avuç fındık da sana yeter. Çocuk biraz bıraktı ve eli kolayca çıktı."
+ },
+ {
+  "key": "340317e5",
+  "pack": "kalp",
+  "text": "Çocuk neden elini çıkaramadı? Biz de bazen hepsini isteyince neyi kaçırırız?"
+ },
+ {
+  "key": "b80cdb83",
+  "pack": "kalp",
+  "text": "Elimizdekiyle yetinmek kalbi rahatlatır. Peygamberimiz, asıl zenginliğin gönül zenginliği olduğunu bildirmiştir."
+ },
+ {
+  "key": "772e461a",
+  "pack": "kalp",
+  "text": "Gece açan yasemin"
+ },
+ {
+  "key": "67b7dc7d",
+  "pack": "kalp",
+  "text": "Pazarda iki çiçek satılıyordu. Biri parlak, yaldızlı bir yapma çiçekti; gelen geçen Ne kadar parlak! diyordu. Diğeri küçük bir saksıda, beyaz, süssüz bir yasemindi; kimse ona bakmıyordu. Bir aile yasemini alıp bahçesine dikti. O gece, herkes uyurken, karanlıkta yasemin açtı. Kimse görmedi. Ama sabah olunca bütün sokak mis gibi kokuyordu. Yapma çiçek ise vitrinde parlamaya devam etti; tek bir arı bile ona konmadı."
+ },
+ {
+  "key": "6357b4e9",
+  "pack": "kalp",
+  "text": "Arılar neden yapma çiçeğe konmadı? Yasemin kimse görmezken açtı, kokusu yine de neden her yere yayıldı?"
+ },
+ {
+  "key": "118730c1",
+  "pack": "kalp",
+  "text": "İyiliğin değeri niyetindedir. Allah için yapılan iyilik, kimse görmese de güzelliğini yayar. Peygamberimiz Ameller niyetlere göredir buyurmuştur."
+ },
+ {
+  "key": "4a519e86",
+  "pack": "kalp",
+  "text": "Mum mumu yakar"
+ },
+ {
+  "key": "70b7be49",
+  "pack": "kalp",
+  "text": "Karanlık bir odada bir mum yanıyordu. Yanına sönük bir mum getirdiler. Yanan mum düşündü: Onu yakarsam benim ışığım azalır mı? Yine de alevini ona uzattı. Sönük mum tutuştu. Yanan mumun ışığı hiç azalmadı; oda ise iki kat aydınlandı. Sonra ikinci mum üçüncüyü yaktı, üçüncü dördüncüyü. Bir süre sonra oda gündüz gibi oldu."
+ },
+ {
+  "key": "3ad98529",
+  "pack": "kalp",
+  "text": "Mum ışığını paylaşınca ne kaybetti? Biz neleri böyle paylaşabiliriz?"
+ },
+ {
+  "key": "cced568f",
+  "pack": "kalp",
+  "text": "Bilgi, sevgi ve iyilik paylaştıkça azalmaz, çoğalır."
+ },
+ {
+  "key": "3649223e",
+  "pack": "kalp",
+  "text": "Çatlak testi"
+ },
+ {
+  "key": "901ab2bf",
+  "pack": "kalp",
+  "text": "Bir sucunun iki testisi vardı. Biri sağlamdı, öteki çatlak. Çatlak testi her gün yolda suyunun yarısını döküyor ve çok utanıyordu: Ben hiçbir işe yaramıyorum. Bir gün sucu ona yolun kenarını gösterdi. Çatlak testinin geçtiği tarafta rengârenk çiçekler açmıştı! Senin döktüğün suyla buraya tohum ektim. Her gün sen onları suladın."
+ },
+ {
+  "key": "a3b6c6ab",
+  "pack": "kalp",
+  "text": "Çatlak testi kendini neden işe yaramaz sandı? Senin eksik sandığın bir yanın nasıl bir güzelliğe dönüşebilir?"
+ },
+ {
+  "key": "d74574f6",
+  "pack": "kalp",
+  "text": "Herkesin bir eksiği vardır ve Allah her birimize başka bir güzellik vermiştir. Ne kendimizi ne de başkalarını küçük görürüz."
+ },
+ {
+  "key": "228b1ec8",
+  "pack": "kalp",
+  "text": "Yaşlı adamın fidanı"
+ },
+ {
+  "key": "978f0498",
+  "pack": "kalp",
+  "text": "Yaşlı bir adam bahçesine ceviz fidanı dikiyordu. Yoldan geçen biri güldü: Ceviz ağacı yıllar sonra meyve verir. Sen o günleri göremezsin ki! Yaşlı adam gülümsedi: Bizden öncekiler dikti, biz yedik. Şimdi biz dikelim, bizden sonrakiler yesin."
+ },
+ {
+  "key": "4ecd35b6",
+  "pack": "kalp",
+  "text": "Yaşlı adam meyvesini yiyemeyecekse neden fidan dikti?"
+ },
+ {
+  "key": "997288da",
+  "pack": "kalp",
+  "text": "İyilik yalnızca bugün için yapılmaz. Peygamberimiz, bir müslümanın diktiği ağaçtan insanlar ve hayvanlar yedikçe bunun ona sadaka olacağını bildirmiştir."
+ },
+ {
+  "key": "a9a69239",
+  "pack": "kalp",
+  "text": "Su damlası ve kaya"
+ },
+ {
+  "key": "6d3d96c6",
+  "pack": "kalp",
+  "text": "Dağda kocaman bir kaya vardı. Üstüne her gün tek bir su damlası düşüyordu: tıp. tıp. Kaya güldü: Minicik bir damla bana ne yapabilir? Damla cevap vermedi, düşmeye devam etti. Günler, aylar, yıllar geçti. Bir sabah kaya baktı ki üstünde küçük bir çukur açılmış! Damla güçlü olduğu için değil, hiç vazgeçmediği için kayayı oymuştu."
+ },
+ {
+  "key": "997b9355",
+  "pack": "kalp",
+  "text": "Damla kayayı nasıl oydu? Sen hangi işi her gün biraz biraz yaparak başarabilirsin?"
+ },
+ {
+  "key": "2aaa0980",
+  "pack": "kalp",
+  "text": "Az ama devamlı yapılan iyilik çok değerlidir. Peygamberimiz, Allah'a en sevimli amelin az da olsa devamlı olanı olduğunu bildirmiştir."
  },
  {
   "key": "0206db0e",
@@ -250,9 +2220,9 @@
   "text": "Eğer şükrederseniz, elbette size (nimetimi) artırırım."
  },
  {
-  "key": "8385c783",
+  "key": "fae0a3b1",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: İnsanlara teşekkür etmeyen, Allah'a şükretmiş olmaz."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: İnsanlara teşekkür etmeyen, Allah'a şükretmiş olmaz."
  },
  {
   "key": "0fbfada2",
@@ -275,9 +2245,9 @@
   "text": "Ey iman edenler! Sabır ve namazla Allah'tan yardım isteyin. Şüphesiz Allah sabredenlerle beraberdir."
  },
  {
-  "key": "88df5a48",
+  "key": "247fe696",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: Pehlivan, güreşte rakibini yenen değildir. Asıl pehlivan, öfkelendiği zaman kendine hâkim olandır."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Pehlivan, güreşte rakibini yenen değildir. Asıl pehlivan, öfkelendiği zaman kendine hâkim olandır."
  },
  {
   "key": "b6f723e7",
@@ -300,9 +2270,9 @@
   "text": "Biz seni ancak âlemlere rahmet olarak gönderdik."
  },
  {
-  "key": "38302888",
+  "key": "003449da",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: Merhamet etmeyene merhamet olunmaz."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Merhamet etmeyene merhamet olunmaz."
  },
  {
   "key": "7b4fd543",
@@ -325,9 +2295,9 @@
   "text": "Ey iman edenler! Allah'a karşı gelmekten sakının ve doğrularla beraber olun."
  },
  {
-  "key": "4b6d4f54",
+  "key": "19fed826",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: Doğruluk iyiliğe, iyilik de cennete götürür."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Doğruluk iyiliğe, iyilik de cennete götürür."
  },
  {
   "key": "7de5f36c",
@@ -350,9 +2320,9 @@
   "text": "Sevdiğiniz şeylerden (Allah yolunda) harcamadıkça iyiliğe asla erişemezsiniz."
  },
  {
-  "key": "5ce74855",
+  "key": "088146a3",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: Sizden biriniz, kendisi için istediğini kardeşi için de istemedikçe (gerçek anlamda) iman etmiş olmaz."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Sizden biriniz, kendisi için istediğini kardeşi için de istemedikçe (gerçek anlamda) iman etmiş olmaz."
  },
  {
   "key": "3ea69d04",
@@ -375,9 +2345,9 @@
   "text": "Rabbin, yalnız kendisine kulluk etmenizi ve anne babaya iyilik etmenizi emretti. Onlara öf bile deme, onları azarlama; onlara güzel söz söyle."
  },
  {
-  "key": "d1bf607b",
+  "key": "3faefd81",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: Allah'ın rızası anne babanın rızasındadır."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Allah'ın rızası anne babanın rızasındadır."
  },
  {
   "key": "f8961218",
@@ -400,9 +2370,9 @@
   "text": "Şüphesiz Allah çok tövbe edenleri sever, temizlenenleri sever."
  },
  {
-  "key": "fc80ea63",
+  "key": "b12e09b5",
   "pack": "tema",
-  "text": "Peygamberimiz buyurdu: Temizlik imanın yarısıdır."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Temizlik imanın yarısıdır."
  },
  {
   "key": "3e1785a8",
@@ -415,9 +2385,9 @@
   "text": "Bu hafta her akşam 5 dakikalık ailece toparlanma yarışı yapın ve bitince hep birlikte Elhamdülillah deyin."
  },
  {
-  "key": "b74d99b1",
+  "key": "989d814a",
   "pack": "gizli",
-  "text": "Şimdi herkes gizli bir dost alacak. Bir hafta boyunca ona kimseye belli etmeden iyilik yapacaksınız!"
+  "text": "Şimdi herkes gizli bir dost alacak. Bir hafta boyunca ona kimseye belli etmeden iyilik yapacaksınız! Bu iyilikleri Allah rızası için yapıyoruz."
  },
  {
   "key": "5350999c",
@@ -453,6 +2423,16 @@
   "key": "0dd33dd4",
   "pack": "gizli",
   "text": "Tebrikler dedektif! Doğru bildin!"
+ },
+ {
+  "key": "f365b038",
+  "pack": "gizli",
+  "text": "Bu iyilik yeni haftada yapılacak."
+ },
+ {
+  "key": "5ac03f56",
+  "pack": "gizli",
+  "text": "Tören bitti! Yeni haftada birlikte deneriz."
  },
  {
   "key": "a50938b8",
@@ -520,14 +2500,14 @@
   "text": "Yeni bir rozet kazandınız!"
  },
  {
-  "key": "99b620b3",
+  "key": "9c88776f",
   "pack": "genel",
-  "text": "Yeni bir Kıssa Kartı albüme eklendi!"
+  "text": "Yeni bir Hazine Kartı albüme eklendi!"
  },
  {
-  "key": "b5b10fde",
+  "key": "c90dbfb0",
   "pack": "genel",
-  "text": "Kıssa Kartları albümümüz. Her kart bir kıssa anlatıyor!"
+  "text": "Hazine Kartları albümümüz. Her kartın arkasında Kur'an'dan ya da sünnetten bir bilgi saklı!"
  },
  {
   "key": "3a44c558",
@@ -610,19 +2590,19 @@
   "text": "Başardınız! Yola çıkan nice kuştan siz buraya kadar geldiniz."
  },
  {
-  "key": "79251da0",
+  "key": "de7bb294",
   "pack": "kuslar",
-  "text": "Hep bir güzelliği aradık. Acaba nerede?"
+  "text": "Bu yolculukta neyi aradık? Allah'ın sevdiği güzel ahlakı."
  },
  {
-  "key": "80569455",
+  "key": "bc4c87b5",
   "pack": "kuslar",
-  "text": "Şu göle bakın. Ne görüyorsunuz?"
+  "text": "Şu berrak göle bakın. Yolculuğa başladığımız günü hatırlıyor musunuz?"
  },
  {
-  "key": "9593dbd3",
+  "key": "2d732d8d",
   "pack": "kuslar",
-  "text": "Göle sırayla bakalım. Herkes kendi yansımasını görsün."
+  "text": "Göle sırayla bakalım: yol boyunca nasıl değiştiğimizi görelim."
  },
  {
   "key": "01863108",
@@ -635,9 +2615,9 @@
   "text": "Bahaneni yendin!"
  },
  {
-  "key": "b972b91f",
+  "key": "04c41ba7",
   "pack": "kuslar",
-  "text": "Aradığımız güzellik uzaklarda değildi. Yol boyunca birbirimize yaptığımız iyiliklerde büyüdü. Kalpleriniz artık daha geniş, kanatlarınız daha güçlü."
+  "text": "Allah'ın sevdiği güzel ahlak, yol boyunca birbirimize yaptığımız iyiliklerde büyüdü. Kalpleriniz artık daha geniş, kanatlarınız daha güçlü. Asıl karşılığı ise Allah katındadır."
  },
  {
   "key": "a57001db",
@@ -670,9 +2650,9 @@
   "text": "Papağan!"
  },
  {
-  "key": "e4a39f3a",
+  "key": "0f250658",
   "pack": "kuslar",
-  "text": "Ölümsüzlük suyunu arar, sonsuza dek yaşamak ister."
+  "text": "Eğlencenin hiç bitmemesini ister, sonsuza dek oynamak ister."
  },
  {
   "key": "9322eedf",
@@ -680,9 +2660,9 @@
   "text": "Tavus!"
  },
  {
-  "key": "2823b516",
+  "key": "1e9c5c34",
   "pack": "kuslar",
-  "text": "Cennetteki eski yerine dönmekten başka bir şey düşünmez."
+  "text": "Güzelliğine hayrandır; tüyleri kirlenir diye yola çıkmaz."
  },
  {
   "key": "22632635",
@@ -730,9 +2710,9 @@
   "text": "Hüma!"
  },
  {
-  "key": "922c9299",
+  "key": "dfbdb3d7",
   "pack": "kuslar",
-  "text": "Gölgesinin düştüğü kişinin padişah olduğunu söyler, şöhretine güvenir."
+  "text": "Herkesin kendisine hayran olmasını ister, şöhretine güvenir."
  },
  {
   "key": "42c2bf1e",
@@ -830,9 +2810,9 @@
   "text": "Aşk Vadisi'ne geldik. Burada kuşlar sevdikleri için emek verir, yorulsalar bile vazgeçmez. Sevgi, yolun kanatlarıdır. Bugün kimi sevindireceksiniz?"
  },
  {
-  "key": "8bfdc442",
+  "key": "c8019e90",
   "pack": "kuslar",
-  "text": "Peygamberimiz buyurdu: Birbirinizi sevmedikçe iman etmiş olmazsınız."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Birbirinizi sevmedikçe iman etmiş olmazsınız."
  },
  {
   "key": "1ffad349",
@@ -850,14 +2830,14 @@
   "text": "İstiğna Vadisi'ndeyiz. Burada kuşlar azla yetinmeyi öğrenir. Kimseyi kıskanmayan kalp, en zengin kalptir."
  },
  {
-  "key": "cb57f078",
+  "key": "84efb896",
   "pack": "kuslar",
-  "text": "Peygamberimiz buyurdu: Zenginlik mal çokluğu değil, gönül zenginliğidir."
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Zenginlik mal çokluğu değil, gönül zenginliğidir."
  },
  {
-  "key": "5734a643",
+  "key": "c6d8c5c1",
   "pack": "kuslar",
-  "text": "Tevhid Vadisi! Burada bütün kuşlar tek bir sürü gibi uçar. Birlikte olunca yol kısalır, yük hafifler. Kanat kanada verin!"
+  "text": "Tevhid Vadisi! Tevhid, Allah'ın bir olduğuna inanmaktır; O'na inanan kalpler de birbirine kenetlenir. Burada bütün kuşlar tek bir sürü gibi uçar. Birlikte olunca yol kısalır, yük hafifler. Kanat kanada verin!"
  },
  {
   "key": "ff7f4a61",
@@ -1300,6 +3280,1456 @@
   "text": "Kazanmak güzeldir, ama birlikte oynamak daha güzeldir."
  },
  {
+  "key": "8314131b",
+  "pack": "kalp",
+  "text": "Hüdhüd bu kez bahçıvan! Kalbimiz bir bahçe gibidir: bakılmazsa yabani otlar biter, bakılırsa çiçekler açar. Hadi, kalp bahçemize birlikte bakalım."
+ },
+ {
+  "key": "7c33ac51",
+  "pack": "kalp",
+  "text": "İşte kalp bahçemiz! Yedi köşesi var. Her köşede bir yabani ot bitmiş. Otu tanıyacak, yerine bir çiçek ekeceğiz."
+ },
+ {
+  "key": "695a6712",
+  "pack": "kalp",
+  "text": "Bu köşeye sırası gelince gideceğiz. Önce açık olan köşeye bakalım."
+ },
+ {
+  "key": "b445f87d",
+  "pack": "kalp",
+  "text": "Tohumu ekiyoruz! Bu hafta hangi bakım görevini yapacağız? Birini seçin."
+ },
+ {
+  "key": "8d8375bb",
+  "pack": "kalp",
+  "text": "Güzel seçim! Bir hafta boyunca bu görevle çiçeğimizi sulayacağız."
+ },
+ {
+  "key": "fc3a694e",
+  "pack": "kalp",
+  "text": "Bakım sohbeti zamanı! Herkes bu haftadan bir an anlatsın."
+ },
+ {
+  "key": "407ed8fc",
+  "pack": "kalp",
+  "text": "Maşallah! Çiçeğimiz açtı. Ot söküldü, yerine güzel bir haslet büyüdü."
+ },
+ {
+  "key": "c76c7445",
+  "pack": "kalp",
+  "text": "Bazı tohumlar geç filizlenir. Bahçıvan sabırlıdır; bir hafta daha sulayalım. Ot geri büyümez, çiçek bizi bekler."
+ },
+ {
+  "key": "7ddac2b5",
+  "pack": "kalp",
+  "text": "Önce bir büyük cevaplasın. Cevaplar yazılmaz; kimse yorum yapmaz. Dinleyenler yalnızca Allah kolaylık versin desin."
+ },
+ {
+  "key": "26342ee7",
+  "pack": "kalp",
+  "text": "Bahçenin yedi köşesinde de çiçek açtı! Gelin, bahçemizi birlikte dolaşalım."
+ },
+ {
+  "key": "af5ff4c4",
+  "pack": "kalp",
+  "text": "Havuzun suyu ayna gibi parlıyor. Büyüklerimiz kalbi bir aynaya benzetir: kötü huylar aynayı bulandırır; iyilik, dua ve Allah'ı anmak onu parlatır. Parlak ayna güzeli gösterir."
+ },
+ {
+  "key": "92542a25",
+  "pack": "kalp",
+  "text": "Şimdi sırayla havuza bakalım. Söyleyin bakalım: bu kalpte en çok hangi çiçek açtı?"
+ },
+ {
+  "key": "d834a19a",
+  "pack": "kalp",
+  "text": "Bahçıvanın işi bitmez. Otlar yine biter, biz de yine bakarız. Asıl güzellik, kalbimizi Allah'ın sevdiği şekilde tutmaya çalışmaktır. Asıl karşılığı ise Allah katındadır."
+ },
+ {
+  "key": "e5fafbe4",
+  "pack": "kalp",
+  "text": "Kalp Bahçesi belgeniz hazır! Allah kalplerimizi güzelliklerle doldursun."
+ },
+ {
+  "key": "88fd6f98",
+  "pack": "kalp",
+  "text": "Bahçenizi istediğiniz zaman ziyaret edebilir, bir köşeyi yeniden sulayabilirsiniz. Allah hepinizden razı olsun!"
+ },
+ {
+  "key": "e041bbe2",
+  "pack": "kalp",
+  "text": "O gün ne mal fayda verir ne de evlat. Ancak Allah'a selîm bir kalple gelen (kurtulur)."
+ },
+ {
+  "key": "0ea68a58",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Dikkat edin! Bedende bir et parçası vardır. O düzgün olursa bütün beden düzgün olur; o bozulursa bütün beden bozulur. Dikkat edin, o kalptir."
+ },
+ {
+  "key": "5fe40d19",
+  "pack": "kalp",
+  "text": "Rabbimiz! Bizi doğru yola ilettikten sonra kalplerimizi kaydırma. Bize katından rahmet bağışla."
+ },
+ {
+  "key": "3a96b2b3",
+  "pack": "kalp",
+  "text": "Her köşede, o hafta yaptığımız bakım görevi bir çiçeğe dönüştü."
+ },
+ {
+  "key": "5ea9e2c9",
+  "pack": "kalp",
+  "text": "Bahçemizin bu köşesinde bir diken bitmiş. Bakın, ne kadar dik duruyor! Kimseyi yanına yaklaştırmıyor."
+ },
+ {
+  "key": "347f3a88",
+  "pack": "kalp",
+  "text": "Ormanda bir kuş vardı. Herkesten hızlı uçtuğunu düşünürdü. Yavaş uçan kuşları beklemez, onlarla oyun oynamazdı. Ben sizden iyiyim derdi. Bir gün kanadı incindi. Ona yemek getiren, yuvasını ısıtan kimdi dersiniz? Hep yavaş diye beğenmediği kuşlar."
+ },
+ {
+  "key": "a8f3bc0a",
+  "pack": "kalp",
+  "text": "Bu dikenin adı kibir: kendini başkalarından üstün görmek. Kalbimizde diken bittiğinde insanlar bize yaklaşamaz. Ama bu otun da bir ilacı var: menekşe, yani tevazu."
+ },
+ {
+  "key": "2dc7455a",
+  "pack": "kalp",
+  "text": "İnsanlara yüz çevirme, yeryüzünde böbürlenerek yürüme. Allah kendini beğenip övünen hiç kimseyi sevmez."
+ },
+ {
+  "key": "dd50e69b",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Allah için tevazu göstereni Allah yüceltir."
+ },
+ {
+  "key": "d7863167",
+  "pack": "kalp",
+  "text": "Bugün birine yol verdin mi, sıranı verdin mi, birine yardım ettin mi? Menekşen biraz büyüdü mü?"
+ },
+ {
+  "key": "d9860096",
+  "pack": "kalp",
+  "text": "Allah'ım, kalplerimizi tevazu ile süsle. Bize verdiğin her güzelliğin senden olduğunu unutturma."
+ },
+ {
+  "key": "2af57340",
+  "pack": "kalp",
+  "text": "Diken köşesine bir bakalım. Ne görüyorum! Dikenin yerinde küçük bir menekşe açmış. Yere yakın ama kokusu bütün bahçeye yayılmış. Haydi anlatın: bu hafta menekşeyi kim, nasıl suladı?"
+ },
+ {
+  "key": "c05cb29c",
+  "pack": "kalp",
+  "text": "Maçta en çok golü sen attın. Takım arkadaşların Sen olmasan kaybederdik diyor. Ne dersin?"
+ },
+ {
+  "key": "86e7ced6",
+  "pack": "kalp",
+  "text": "Hep birlikte kazandık demek tevazudur. Allah için tevazu göstereni Allah yüceltir."
+ },
+ {
+  "key": "b37a1702",
+  "pack": "kalp",
+  "text": "Sınıfa yeni gelen bir öğrenci Türkçeyi iyi konuşamıyor. Bazıları onunla dalga geçiyor. Ne yaparsın?"
+ },
+ {
+  "key": "65594e0b",
+  "pack": "kalp",
+  "text": "Kimseyi küçük görmemek ve yeni arkadaşa yardım etmek kalpteki dikeni söker."
+ },
+ {
+  "key": "4689b968",
+  "pack": "kalp",
+  "text": "Kapıdan çıkarken arkandan dedeniz geliyor. Ne yaparsın?"
+ },
+ {
+  "key": "a5414e5d",
+  "pack": "kalp",
+  "text": "Büyüğe kapıyı açıp yol vermek küçük ama çok güzel bir tevazu işaretidir."
+ },
+ {
+  "key": "c943f06c",
+  "pack": "kalp",
+  "text": "Evde birine yapabileceğimiz yardımları sayın!"
+ },
+ {
+  "key": "6f9045fe",
+  "pack": "kalp",
+  "text": "Ailemizde herkesin bizden iyi yaptığı bir şeyi sayın!"
+ },
+ {
+  "key": "31ef0080",
+  "pack": "kalp",
+  "text": "Bu köşede pıtraklar bitmiş. Pıtrak küçük, dikenli bir toptur; çorabınıza, kazağınıza yapışır, çıkarılması çok zordur."
+ },
+ {
+  "key": "d58d30c2",
+  "pack": "kalp",
+  "text": "Bir gün küçük bir tavşan, arkadaşı sincap için O hep beceriksiz zaten dedi. Söz ağzından çıktı ve ormanda dolaşmaya başladı. Kirpiye, kuşa, kurbağaya yapıştı. Sonunda sincabın kulağına geldi. Tavşan çok pişman oldu ama sözünü geri toplayamadı."
+ },
+ {
+  "key": "aa9ade6c",
+  "pack": "kalp",
+  "text": "Bu otun adı dilin âfetleri: yalan söylemek, kırıcı konuşmak, alay etmek ve bir arkadaşımızın arkasından hoşlanmayacağı şekilde konuşmak. Pıtrağın ilacı ise gül: güzel söz."
+ },
+ {
+  "key": "6e77a8d3",
+  "pack": "kalp",
+  "text": "Ey iman edenler! Allah'a saygısızlıktan sakının ve doğru söz söyleyin."
+ },
+ {
+  "key": "923136cd",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Allah'a ve ahiret gününe iman eden ya hayır söylesin ya da sussun."
+ },
+ {
+  "key": "b28fe2e1",
+  "pack": "kalp",
+  "text": "Bugün kimin kalbini güzel bir sözle sevindirdin? Ağzından bir pıtrak kaçtı mı?"
+ },
+ {
+  "key": "14fb3d34",
+  "pack": "kalp",
+  "text": "Allah'ım, dilimizi doğru ve güzel sözle süsle. Sözlerimizle kimsenin kalbini kırmayalım."
+ },
+ {
+  "key": "296b0ca3",
+  "pack": "kalp",
+  "text": "Pıtrak köşesine bakalım. Pıtrakların yerinde bir gül açmış! Güzel söz de gül gibidir, kokusu kalpte kalır. Bu hafta size söylenen en güzel söz hangisiydi?"
+ },
+ {
+  "key": "72212af3",
+  "pack": "kalp",
+  "text": "Arkadaşların, o gün okula gelmeyen bir çocuk hakkında gülerek konuşuyor. Ne yaparsın?"
+ },
+ {
+  "key": "b6b30075",
+  "pack": "kalp",
+  "text": "Konuyu değiştirmek ya da o arkadaşın güzel bir huyunu söylemek, pıtrağı daha yapışmadan söker."
+ },
+ {
+  "key": "26b6081c",
+  "pack": "kalp",
+  "text": "Vazoyu yanlışlıkla kırdın, kimse görmedi. Annen Kim kırdı? diye soruyor. Ne dersin?"
+ },
+ {
+  "key": "f6414092",
+  "pack": "kalp",
+  "text": "Doğruyu söylemek cesaret ister. Doğru söyleyenin kalbi rahat eder."
+ },
+ {
+  "key": "40f000b3",
+  "pack": "kalp",
+  "text": "Kardeşin çok heyecanla bir resim yaptı ama pek güzel olmamış. Ne söylersin?"
+ },
+ {
+  "key": "a67957e5",
+  "pack": "kalp",
+  "text": "Resmin güzel bir yerini bulup söylemek hem doğrudur hem de kalbi sevindirir."
+ },
+ {
+  "key": "630f2bd1",
+  "pack": "kalp",
+  "text": "Birini sevindiren güzel sözleri sayın!"
+ },
+ {
+  "key": "03b203db",
+  "pack": "kalp",
+  "text": "Teşekkür etmenin farklı yollarını sayın!"
+ },
+ {
+  "key": "b37dd825",
+  "pack": "kalp",
+  "text": "Dikkat, bu köşede ısırgan bitmiş! Isırgana dokunanın eli yanar, kızarır. Ama ısırganın kendisi de kimseyle oynayamaz."
+ },
+ {
+  "key": "937aeafc",
+  "pack": "kalp",
+  "text": "Bir yuvada iki yavru kuş vardı. Biri yanlışlıkla ötekinin tüyüne bastı. Öteki hemen öfkelendi, kanatlarını çırptı, bağırdı, yuvanın dallarını döktü. Öfkesi geçince baktı: yuva dağılmış, kardeşi ağlıyordu. Oysa her şey küçük bir tüy yüzünden başlamıştı."
+ },
+ {
+  "key": "a35cfe96",
+  "pack": "kalp",
+  "text": "Bu otun adı öfke. Kızmak hepimizin başına gelir; önemli olan, öfkenin bizi yönetmesine izin vermemek. Isırganın ilacı lavanta: sakin ve yumuşak olmak, yani sabır."
+ },
+ {
+  "key": "067ba803",
+  "pack": "kalp",
+  "text": ".öfkelerini yutarlar ve insanları affederler. Allah iyilik yapanları sever."
+ },
+ {
+  "key": "3a10abde",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Güçlü kişi güreşte yenen değil, öfkelendiğinde kendine hâkim olan kimsedir."
+ },
+ {
+  "key": "65efae74",
+  "pack": "kalp",
+  "text": "Bugün kızdığın bir an oldu mu? Ocağın altını kısabildin mi?"
+ },
+ {
+  "key": "d698a14b",
+  "pack": "kalp",
+  "text": "Allah'ım, bize sabır ve yumuşaklık ver. Kızdığımızda affetmeyi kolaylaştır."
+ },
+ {
+  "key": "e428c690",
+  "pack": "kalp",
+  "text": "Isırgan köşesinde ne var bakalım. Mor mor lavantalar! Kokusu insanı sakinleştiriyor. Bu hafta kim öfkesini tam zamanında dizginledi? Anlatın bakalım."
+ },
+ {
+  "key": "723463fe",
+  "pack": "kalp",
+  "text": "Kardeşin, saatlerce yaptığın lego kuleni yanlışlıkla yıktı. Ne yaparsın?"
+ },
+ {
+  "key": "958b10d9",
+  "pack": "kalp",
+  "text": "Önce durup nefes almak, sonra Üzüldüm ama birlikte yeniden yapalım demek. Güçlü kişi öfkelendiğinde kendine hâkim olandır."
+ },
+ {
+  "key": "4a5ffae2",
+  "pack": "kalp",
+  "text": "Oyunda üst üste kaybediyorsun ve arkadaşın gülüyor. Ne yaparsın?"
+ },
+ {
+  "key": "e11265a6",
+  "pack": "kalp",
+  "text": "Sakin kalıp Bir dahaki sefere demek ısırganı büyütmez, lavantayı sular."
+ },
+ {
+  "key": "65e7bec3",
+  "pack": "kalp",
+  "text": "Annen tam oyunun en heyecanlı yerinde Yemek hazır diyor. Ne yaparsın?"
+ },
+ {
+  "key": "23e03499",
+  "pack": "kalp",
+  "text": "Söylenmeden oyunu bırakıp sofraya gelmek hem sabır hem de anne babaya iyiliktir."
+ },
+ {
+  "key": "e6611e34",
+  "pack": "kalp",
+  "text": "Sakinleşmek için yapabileceğimiz şeyleri sayın!"
+ },
+ {
+  "key": "f6215de2",
+  "pack": "kalp",
+  "text": "Bizi gülümseten şeyleri sayın!"
+ },
+ {
+  "key": "1729ab7d",
+  "pack": "kalp",
+  "text": "Bu köşede bir sarmaşık büyümüş. Sarmaşık yanındaki bitkiye dolanır, onun üstüne çıkmak ister. Sonunda ne yanındaki bitki güneş görebilir ne de sarmaşık çiçek açabilir."
+ },
+ {
+  "key": "0a0918a2",
+  "pack": "kalp",
+  "text": "Yan yana iki bahçe vardı. Bir bahar sabahı birinci bahçede güller açtı. İkinci bahçenin sahibi bunu görünce içi sıkıldı: Neden onun gülleri açtı da benimkiler açmadı? Bütün gününü komşu bahçeye bakarak geçirdi, kendi bahçesini sulamayı unuttu. Gözü komşu bahçede olan, kendi bahçesini unutur."
+ },
+ {
+  "key": "1cceee3a",
+  "pack": "kalp",
+  "text": "Bu otun adı haset: başkasındaki güzelliği görünce üzülmek, hatta onda olmasın istemek. Sarmaşığın ilacı papatya: kardeşinin sevincine sevinmek ve onun için dua etmek."
+ },
+ {
+  "key": "4b3435eb",
+  "pack": "kalp",
+  "text": "Allah'ın kiminizi kiminize üstün kıldığı şeyleri arzulamayın. Allah'tan O'nun lütfunu isteyin."
+ },
+ {
+  "key": "8b5bbeda",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Sizden biriniz, kendisi için istediğini kardeşi için de istemedikçe (tam) iman etmiş olmaz."
+ },
+ {
+  "key": "07fc347a",
+  "pack": "kalp",
+  "text": "Bugün kimin sevincine ortak oldun? Kim için dua ettin?"
+ },
+ {
+  "key": "224e6e38",
+  "pack": "kalp",
+  "text": "Allah'ım, kardeşlerimizin sevincine sevinen, onlar için dua eden bir kalp ver. Kalbimizde kimseye karşı kırgınlık bırakma."
+ },
+ {
+  "key": "ca9e2c71",
+  "pack": "kalp",
+  "text": "Sarmaşık köşesine bakalım. Sarmaşık gitmiş, yerine küme küme papatyalar açmış! Bu hafta kimin sevincine ortak oldunuz? Sizin için kim dua etti, biliyor musunuz?"
+ },
+ {
+  "key": "f16187e9",
+  "pack": "kalp",
+  "text": "Kardeşine doğum gününde, senin de çok istediğin bir oyuncak hediye edildi. Ne yaparsın?"
+ },
+ {
+  "key": "842ab8b9",
+  "pack": "kalp",
+  "text": "Güle güle kullan demek ve onun sevincine ortak olmak. Kişi kendisi için istediğini kardeşi için de istemelidir."
+ },
+ {
+  "key": "12068778",
+  "pack": "kalp",
+  "text": "Arkadaşın resim yarışmasında birinci oldu, sen derece alamadın. Ona ne söylersin?"
+ },
+ {
+  "key": "b8d7949b",
+  "pack": "kalp",
+  "text": "Tebrik ederim! demek ve Ben de onun gibi çalışayım diye imrenmek güzeldir."
+ },
+ {
+  "key": "fc9c608b",
+  "pack": "kalp",
+  "text": "Öğretmen sınıfta herkesin önünde arkadaşını övdü. İçinden ne geçer, ne yaparsın?"
+ },
+ {
+  "key": "ba4b88a0",
+  "pack": "kalp",
+  "text": "Arkadaşını tebrik etmek ve onun için dua etmek kalbi genişletir."
+ },
+ {
+  "key": "5cb64f3b",
+  "pack": "kalp",
+  "text": "Ailemizdeki herkesin güzel bir yönünü sayın!"
+ },
+ {
+  "key": "fd9272ba",
+  "pack": "kalp",
+  "text": "Birini tebrik ederken söylenebilecek sözleri sayın!"
+ },
+ {
+  "key": "67b1dabc",
+  "pack": "kalp",
+  "text": "Bu köşede yaprak yok, çiçek yok; yalnızca kuru bir dal duruyor. Kuru dal kimseye gölge vermez, meyve vermez. Kuşlar bile üstüne konmaz."
+ },
+ {
+  "key": "ece7cf0d",
+  "pack": "kalp",
+  "text": "Bir sincap kış için çuval çuval fındık topladı. Yuvası tepeleme doldu. Bir gün kapısına üşümüş bir kuş geldi: Bir tane fındık verir misin? Sincap Yok, hepsi benim! dedi ve kapıyı kapattı. Bahar geldiğinde fındıkların yarısı bozulmuştu. Hem bozuldu hem de kimseyi sevindirmedi."
+ },
+ {
+  "key": "722d44e0",
+  "pack": "kalp",
+  "text": "Bu otun adı cimrilik: elindekini kimseyle paylaşmamak. Kuru dalın ilacı nar fidanı: cömertlik."
+ },
+ {
+  "key": "2e88f4bd",
+  "pack": "kalp",
+  "text": "Sevdiğiniz şeylerden (Allah yolunda) harcamadıkça iyiliğe ulaşamazsınız."
+ },
+ {
+  "key": "7b2cee46",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Sadaka malı eksiltmez."
+ },
+ {
+  "key": "565f3042",
+  "pack": "kalp",
+  "text": "Bugün neyini paylaştın: eşyanı, vaktini ya da gülümsemeni?"
+ },
+ {
+  "key": "2f68d82d",
+  "pack": "kalp",
+  "text": "Allah'ım, bize verdiklerini paylaşmayı sevdir. Elimizi açık, kalbimizi geniş eyle."
+ },
+ {
+  "key": "07a4cb26",
+  "pack": "kalp",
+  "text": "Kuru dalın yerinde ne var bakalım. Minik bir nar fidanı filizlenmiş, üstünde ilk çiçekleri! Bu hafta neler paylaştınız?"
+ },
+ {
+  "key": "c1eed37e",
+  "pack": "kalp",
+  "text": "Arkadaşın beslenmesini unutmuş, senin çantanda iki sandviç var. Ne yaparsın?"
+ },
+ {
+  "key": "1118faea",
+  "pack": "kalp",
+  "text": "Birini seve seve vermek. Sadaka malı eksiltmez."
+ },
+ {
+  "key": "064f962f",
+  "pack": "kalp",
+  "text": "Misafirliğe gelen küçük bir çocuk, en sevdiğin oyuncağınla oynamak istiyor. Ne yaparsın?"
+ },
+ {
+  "key": "7ed02c34",
+  "pack": "kalp",
+  "text": "Sevdiğinden paylaşmak gerçek cömertliktir; birlikte oynamak daha da güzeldir."
+ },
+ {
+  "key": "19eea54f",
+  "pack": "kalp",
+  "text": "Dedenin bahçedeki işe yardıma ihtiyacı var, sen de tam çizgi film izliyorsun. Ne yaparsın?"
+ },
+ {
+  "key": "5e41b75d",
+  "pack": "kalp",
+  "text": "Vaktini paylaşmak da cömertliktir. Dedeye yardım etmek kuru dalı nar fidanına çevirir."
+ },
+ {
+  "key": "957c453a",
+  "pack": "kalp",
+  "text": "Bir arkadaşımızla paylaşabileceğimiz şeyleri sayın!"
+ },
+ {
+  "key": "ad7a2cd4",
+  "pack": "kalp",
+  "text": "Para harcamadan yapılabilecek iyilikleri sayın!"
+ },
+ {
+  "key": "bd23bd8c",
+  "pack": "kalp",
+  "text": "Bu köşeyi ayrık otu sarmış. Ayrık otu hiç doymaz: köklerini her yere uzatır, bütün toprağı kendine almak ister. Başka hiçbir bitkiye yer bırakmaz."
+ },
+ {
+  "key": "1fe06cff",
+  "pack": "kalp",
+  "text": "Bir karga parlak bir boncuk buldu, çok sevindi. Sonra bir tane daha istedi. Sonra bir tane daha. Yuvası boncukla doldu ama karga hiç mutlu olamadı, çünkü hep bir sonrakini düşünüyordu. Bir gün yuvası ağırlıktan dalın üstünde eğildi; karga o zaman anladı: elindekilerin tadına hiç varamamıştı."
+ },
+ {
+  "key": "48ee372a",
+  "pack": "kalp",
+  "text": "Bu otun adı hırs: hep daha fazlasını istemek, elindekiyle hiç yetinmemek. Ayrık otunun ilacı kekik: kanaat ve şükür."
+ },
+ {
+  "key": "c1ca7b0d",
+  "pack": "kalp",
+  "text": "Eğer şükrederseniz elbette size (nimetimi) artırırım."
+ },
+ {
+  "key": "b1d76eaf",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Zenginlik malın çokluğu değildir; asıl zenginlik gönül zenginliğidir."
+ },
+ {
+  "key": "99df3fe7",
+  "pack": "kalp",
+  "text": "Bugün hangi üç nimet için elhamdülillah dedin?"
+ },
+ {
+  "key": "eb3c5bbb",
+  "pack": "kalp",
+  "text": "Allah'ım, verdiğin nimetleri gören ve onlara şükreden bir kalp ver. Gönlümüzü zengin eyle."
+ },
+ {
+  "key": "126dce82",
+  "pack": "kalp",
+  "text": "Ayrık otu çekilmiş, yerinde kekikler büyümüş! Kekik, taşların arasında, az bir toprakta bile mis gibi kokar. Bu hafta en çok hangi nimete şükrettiniz?"
+ },
+ {
+  "key": "582725a7",
+  "pack": "kalp",
+  "text": "Arkadaşının tableti seninkinden yeni. Seninki gayet iyi çalışıyor ama sen de yenisini istiyorsun. Ne yaparsın?"
+ },
+ {
+  "key": "4ca3e280",
+  "pack": "kalp",
+  "text": "Kendi tabletinin çalıştığına şükretmek. Asıl zenginlik gönül zenginliğidir."
+ },
+ {
+  "key": "c8cf5385",
+  "pack": "kalp",
+  "text": "Markette her raftan bir şey istemeye başladın, annen Bugün yalnızca bir tane dedi. Ne yaparsın?"
+ },
+ {
+  "key": "eef9a02e",
+  "pack": "kalp",
+  "text": "Bir taneyi seçip Elhamdülillah demek. Az da olsa şükredilen nimet bereketlenir."
+ },
+ {
+  "key": "ba76513e",
+  "pack": "kalp",
+  "text": "Akşam yemeğinde sevmediğin bir yemek var. Ne yaparsın, ne dersin?"
+ },
+ {
+  "key": "682a8ab5",
+  "pack": "kalp",
+  "text": "Peygamberimiz hiçbir yemeği ayıplamazdı; hoşuna giderse yer, gitmezse bırakırdı."
+ },
+ {
+  "key": "7b140974",
+  "pack": "kalp",
+  "text": "Bugün sahip olduğumuz nimetleri sayın!"
+ },
+ {
+  "key": "303b6cce",
+  "pack": "kalp",
+  "text": "Evdeki eski ama hâlâ sevdiğimiz eşyaları sayın!"
+ },
+ {
+  "key": "2fe2a79b",
+  "pack": "kalp",
+  "text": "Bu köşede çok parlak bir çiçek var. Yaldızlı, pırıl pırıl! Ama yaklaşın, koklayın. Hiç kokusu yok. Bu bir yapma çiçek. Arılar da ona hiç konmuyor, çünkü içinde bal yok."
+ },
+ {
+  "key": "b5774f1f",
+  "pack": "kalp",
+  "text": "Bir tavus kuşu, ormandaki yaşlı kaplumbağanın yuvasına su taşıdı. Ama yalnızca herkes bakarken taşıdı; kimse yokken hiç uğramadı. Her seferinde de tüylerini açıp Gördünüz mü ne kadar iyiyim? diye sordu. Bir gün ormanda kimse kalmadığında kaplumbağa susuz kaldı."
+ },
+ {
+  "key": "be3d2075",
+  "pack": "kalp",
+  "text": "Bu otun adı riya: iyiliği Allah için değil, insanlar görsün, övsün diye yapmak. Yapma çiçeğin ilacı yasemin: ihlas, yani iyiliği yalnızca Allah rızası için yapmak."
+ },
+ {
+  "key": "98440ae4",
+  "pack": "kalp",
+  "text": "Biz sizi yalnızca Allah rızası için doyuruyoruz; sizden ne bir karşılık ne de bir teşekkür bekliyoruz."
+ },
+ {
+  "key": "203f229d",
+  "pack": "kalp",
+  "text": "Peygamberimiz sallallahu aleyhi ve sellem buyurdu: Allah sizin suretlerinize ve mallarınıza bakmaz; kalplerinize ve amellerinize bakar."
+ },
+ {
+  "key": "1d42470f",
+  "pack": "kalp",
+  "text": "Bu gece cevapları kimseye söylemiyoruz. Herkes gözlerini kapatsın ve yalnızca kalbinden geçirsin: Bugün yalnızca Allah görsün diye yaptığın bir iyilik oldu mu? Olduysa içinden Elhamdülillah de. Olmadıysa yarın için niyet et."
+ },
+ {
+  "key": "13497dc4",
+  "pack": "kalp",
+  "text": "Allah'ım, yaptığımız her iyiliği yalnızca senin rızan için yapmayı nasip et. Kalbimizi yasemin gibi güzel kokulu eyle."
+ },
+ {
+  "key": "b3c13258",
+  "pack": "kalp",
+  "text": "Yapma çiçek gitmiş. Ama yerinde bir şey göremiyorum. Durun, koklayın! Yasemin bu gece, kimse bakmazken açmış. Bu hafta yaptığınız iyilikleri anlatmayın; yaseminin kokusu yeter. Yalnızca şunu söyleyin: Evde kim bilmediğiniz bir iyilik fark ettiniz?"
+ },
+ {
+  "key": "359081ea",
+  "pack": "kalp",
+  "text": "Öğretmen sınıftan çıktı. Yerde çöpler var ve kimse görmüyor. Ne yaparsın?"
+ },
+ {
+  "key": "f07bcc12",
+  "pack": "kalp",
+  "text": "Kimse görmese de toplamak. Allah kalplerimize ve amellerimize bakar."
+ },
+ {
+  "key": "d0a26d81",
+  "pack": "kalp",
+  "text": "Gizlice kardeşinin yatağını topladın. Annen Kim topladı? diye soruyor. Ne dersin?"
+ },
+ {
+  "key": "893d772e",
+  "pack": "kalp",
+  "text": "Gülümseyip Allah razı olsun ondan demek yeter; yasemin sessizce açar."
+ },
+ {
+  "key": "4f2e61c0",
+  "pack": "kalp",
+  "text": "Bir iyilik yaptın ve kimse teşekkür etmedi. İçinden ne geçer?"
+ },
+ {
+  "key": "33644d89",
+  "pack": "kalp",
+  "text": "Allah için yapılan iyilik teşekkür beklemez. Allah her şeyi görür."
+ },
+ {
+  "key": "2f71fc97",
+  "pack": "kalp",
+  "text": "Kimse görmeden yapılabilecek iyilikleri sayın!"
+ },
+ {
+  "key": "d099e098",
+  "pack": "kalp",
+  "text": "Allah rızası için yapılabilecek güzel işleri sayın!"
+ },
+ {
+  "key": "85d225a3",
+  "pack": "kainat",
+  "text": "Yeni bir kitap açıldı: Kâinat Kitabı! Kur'an okunan bir kitaptır, kâinat da bakılan bir kitap. Her hafta bir sayfasını birlikte okuyalım."
+ },
+ {
+  "key": "ca641530",
+  "pack": "kainat",
+  "text": "İşte Kâinat Kitabımız! On iki sayfası var. Her sayfa bir hafta sürer."
+ },
+ {
+  "key": "b7ed71fd",
+  "pack": "kainat",
+  "text": "Kitabı açmak için tek şey lazım: bakmak! Bu hafta üç görevimiz var."
+ },
+ {
+  "key": "57d66836",
+  "pack": "kainat",
+  "text": "Kâinat Anı! Bu hafta neler gördünüz? Sırayla anlatın."
+ },
+ {
+  "key": "63ce75d3",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz?"
+ },
+ {
+  "key": "d1d2872c",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim."
+ },
+ {
+  "key": "e0b6b519",
+  "pack": "kainat",
+  "text": "Hep birlikte söyleyelim: Sübhânallah! Elhamdülillah!"
+ },
+ {
+  "key": "e7dc44d5",
+  "pack": "kainat",
+  "text": "Sayfa kitabımıza yazıldı. Allah gözümüzü ve kalbimizi O'nun eserlerine açık tutsun."
+ },
+ {
+  "key": "692b7c2c",
+  "pack": "kainat",
+  "text": "Bu hafta ara verelim. Sayfa sizi bekler."
+ },
+ {
+  "key": "95334ee4",
+  "pack": "kainat",
+  "text": "On iki sayfa doldu! Kâinat Kitabımızı baştan sona birlikte çevirelim."
+ },
+ {
+  "key": "e3eabbe1",
+  "pack": "kainat",
+  "text": "Kâinat Kitabınız tamamlandı! Allah bakan gözlerinizi ve düşünen kalplerinizi artırsın."
+ },
+ {
+  "key": "ba7e8bbc",
+  "pack": "kainat",
+  "text": "Kâinat Kitabı bitmez; her gün yeni bir sayfa açılır. Bakmaya devam edelim!"
+ },
+ {
+  "key": "a5d4b148",
+  "pack": "kainat",
+  "text": "Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için işaretler vardır. Onlar ayakta, otururken ve yanları üzerine yatarken Allah'ı anarlar, göklerin ve yerin yaratılışını düşünürler: Rabbimiz! Sen bunu boşuna yaratmadın."
+ },
+ {
+  "key": "d9a3168d",
+  "pack": "kainat",
+  "text": "Doğru mu, şaka mı?"
+ },
+ {
+  "key": "606e6ce3",
+  "pack": "kainat",
+  "text": "Şaka!"
+ },
+ {
+  "key": "df7212c9",
+  "pack": "kainat",
+  "text": "Her sayfada bir şey gördük, bir şey düşündük."
+ },
+ {
+  "key": "ad61cd81",
+  "pack": "kainat",
+  "text": "Bu hafta başımızı kaldırıp gökyüzüne bakıyoruz. Güneş her gün doğuyor, her akşam batıyor. Hiç şaşmadan!"
+ },
+ {
+  "key": "eca651ed",
+  "pack": "kainat",
+  "text": "Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için işaretler vardır."
+ },
+ {
+  "key": "030fa982",
+  "pack": "kainat",
+  "text": "Hep gündüz olsaydı ne olurdu? Hiç uyuyabilir miydik?"
+ },
+ {
+  "key": "376581f3",
+  "pack": "kainat",
+  "text": "Güneşin ışığı bize yaklaşık 8 dakikada ulaşır."
+ },
+ {
+  "key": "84d779af",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Güneşin ışığı bize yaklaşık 8 dakikada ulaşır."
+ },
+ {
+  "key": "4995d64f",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Hep gündüz olsaydı ne olurdu? Hiç uyuyabilir miydik?"
+ },
+ {
+  "key": "44009cf4",
+  "pack": "kainat",
+  "text": "Bu hafta her akşam Ay'a bakacağız. Bazen ince bir hilal, bazen kocaman yuvarlak. Ay bize bir şey anlatıyor!"
+ },
+ {
+  "key": "9e1c81b8",
+  "pack": "kainat",
+  "text": "Güneşi bir ışık, Ay'ı bir nur yapan ve yılların sayısını, hesabı bilesiniz diye ona konaklar belirleyen O'dur."
+ },
+ {
+  "key": "8c5e8dfa",
+  "pack": "kainat",
+  "text": "Allah Ay'ı neden her gece biraz farklı gösteriyor olabilir?"
+ },
+ {
+  "key": "54753870",
+  "pack": "kainat",
+  "text": "Ay bize hep aynı yüzünü gösterir; öbür yüzünü Dünya'dan hiç göremeyiz."
+ },
+ {
+  "key": "48b2f2f4",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Ay bize hep aynı yüzünü gösterir; öbür yüzünü Dünya'dan hiç göremeyiz."
+ },
+ {
+  "key": "fc4f8c1d",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Allah Ay'ı neden her gece biraz farklı gösteriyor olabilir?"
+ },
+ {
+  "key": "ab63a9b2",
+  "pack": "kainat",
+  "text": "Bu hafta yağmuru bekliyoruz! Gökten damla damla düşen su nereden geliyor, nereye gidiyor?"
+ },
+ {
+  "key": "bd8b6987",
+  "pack": "kainat",
+  "text": "Gökten bereketli bir su indirdik de onunla bahçeler ve biçilecek taneler bitirdik."
+ },
+ {
+  "key": "69d3592a",
+  "pack": "kainat",
+  "text": "Bulutlar bu kadar suyu nasıl taşıyor? Hepsi birden yağsaydı ne olurdu?"
+ },
+ {
+  "key": "5d030172",
+  "pack": "kainat",
+  "text": "Orta büyüklükte bir bulut yüzlerce ton su taşıyabilir."
+ },
+ {
+  "key": "e5ee0666",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Orta büyüklükte bir bulut yüzlerce ton su taşıyabilir."
+ },
+ {
+  "key": "d19683d3",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Bulutlar bu kadar suyu nasıl taşıyor? Hepsi birden yağsaydı ne olurdu?"
+ },
+ {
+  "key": "364bbd90",
+  "pack": "kainat",
+  "text": "Bu hafta küçücük bir tohumun içindeki sırrı arıyoruz. Kuru bir taneden yemyeşil bir filiz nasıl çıkıyor?"
+ },
+ {
+  "key": "6ada0e94",
+  "pack": "kainat",
+  "text": "Tohumu ve çekirdeği yaran şüphesiz Allah'tır."
+ },
+ {
+  "key": "db7b6613",
+  "pack": "kainat",
+  "text": "Kuru görünen bir tohumun içinde koca bir bitki nasıl saklı?"
+ },
+ {
+  "key": "3be10d5d",
+  "pack": "kainat",
+  "text": "Tohum nasıl konursa konsun, kökü aşağıya, filizi yukarıya doğru uzanır."
+ },
+ {
+  "key": "4eec7ff1",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Tohum nasıl konursa konsun, kökü aşağıya, filizi yukarıya doğru uzanır."
+ },
+ {
+  "key": "44f66d18",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Kuru görünen bir tohumun içinde koca bir bitki nasıl saklı?"
+ },
+ {
+  "key": "25dec76b",
+  "pack": "kainat",
+  "text": "Bu hafta çiçekten çiçeğe uçan çalışkan bir dostumuzu izliyoruz: bal arısı!"
+ },
+ {
+  "key": "3d2b88bd",
+  "pack": "kainat",
+  "text": "Rabbin bal arısına ilham etti. Onların karnından çeşit renklerde bir içecek çıkar; onda insanlar için şifa vardır."
+ },
+ {
+  "key": "53c64bf5",
+  "pack": "kainat",
+  "text": "Arı balı yalnızca kendisi için mi yapıyor? Allah onu neden böyle yaratmış olabilir?"
+ },
+ {
+  "key": "bcc9b770",
+  "pack": "kainat",
+  "text": "Bir bal arısı bütün ömrü boyunca bir çay kaşığının on ikide biri kadar bal yapar."
+ },
+ {
+  "key": "e97d23d4",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Bir bal arısı bütün ömrü boyunca bir çay kaşığının on ikide biri kadar bal yapar."
+ },
+ {
+  "key": "0ea9cdca",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Arı balı yalnızca kendisi için mi yapıyor? Allah onu neden böyle yaratmış olabilir?"
+ },
+ {
+  "key": "a20ce95d",
+  "pack": "kainat",
+  "text": "Bu hafta yerde, küçük ama çok çalışkan bir orduyu izliyoruz: karıncalar! Kur'an'da onların adını taşıyan bir sure var."
+ },
+ {
+  "key": "2dd3fef5",
+  "pack": "kainat",
+  "text": "Bir karınca: Ey karıncalar! Yuvalarınıza girin; Süleyman ve ordusu farkında olmadan sizi ezmesin, dedi."
+ },
+ {
+  "key": "2605db32",
+  "pack": "kainat",
+  "text": "Karıncalar birbirine yolu nasıl haber veriyor?"
+ },
+ {
+  "key": "ad3d14e6",
+  "pack": "kainat",
+  "text": "Karıncalar kendi ağırlıklarının 10 ila 50 katını taşıyabilir ve yollarını kokuyla işaretler."
+ },
+ {
+  "key": "55cf534a",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Karıncalar kendi ağırlıklarının 10 ila 50 katını taşıyabilir ve yollarını kokuyla işaretler."
+ },
+ {
+  "key": "cdba2557",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Karıncalar birbirine yolu nasıl haber veriyor?"
+ },
+ {
+  "key": "49b75ad5",
+  "pack": "kainat",
+  "text": "Bu hafta gökyüzünün yolcularını izliyoruz. Hüdhüd de bir kuş, biliyorsunuz! Kanatlarıma iyi bakın."
+ },
+ {
+  "key": "21f36d2a",
+  "pack": "kainat",
+  "text": "Başlarının üstünde kanat çırparak ve kanat kapayarak uçan kuşları görmüyorlar mı? Onları Rahmân'dan başkası havada tutmuyor."
+ },
+ {
+  "key": "afc3fcb7",
+  "pack": "kainat",
+  "text": "Kuş havada nasıl düşmüyor?"
+ },
+ {
+  "key": "ed398b65",
+  "pack": "kainat",
+  "text": "Kuşların kemiklerinin çoğu içi boş ve hafiftir."
+ },
+ {
+  "key": "41bb0c79",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Kuşların kemiklerinin çoğu içi boş ve hafiftir."
+ },
+ {
+  "key": "d28eb1da",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Kuş havada nasıl düşmüyor?"
+ },
+ {
+  "key": "aaf0a213",
+  "pack": "kainat",
+  "text": "Bu hafta her gün kullandığımız ama pek fark etmediğimiz bir nimete bakıyoruz: su!"
+ },
+ {
+  "key": "5ea6847f",
+  "pack": "kainat",
+  "text": "Her canlıyı sudan yarattık."
+ },
+ {
+  "key": "50906f13",
+  "pack": "kainat",
+  "text": "Su olmasaydı bugün neyi yapamazdık?"
+ },
+ {
+  "key": "fd038360",
+  "pack": "kainat",
+  "text": "Vücudumuzun yarısından fazlası sudur."
+ },
+ {
+  "key": "3e9691ec",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Vücudumuzun yarısından fazlası sudur."
+ },
+ {
+  "key": "14f1b4ec",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Su olmasaydı bugün neyi yapamazdık?"
+ },
+ {
+  "key": "c634b875",
+  "pack": "kainat",
+  "text": "Bu hafta renklerin peşindeyiz! Allah dünyayı ne kadar çok renkle süslemiş, hiç saydınız mı?"
+ },
+ {
+  "key": "bfdfc8de",
+  "pack": "kainat",
+  "text": "Allah'ın gökten su indirdiğini görmedin mi? Onunla renkleri farklı ürünler çıkardık."
+ },
+ {
+  "key": "04dc95cc",
+  "pack": "kainat",
+  "text": "Dünya siyah beyaz olsaydı ne kaybederdik?"
+ },
+ {
+  "key": "14d23e76",
+  "pack": "kainat",
+  "text": "Gökkuşağı, güneş ışığının yağmur damlalarında kırılmasıyla oluşur; güneş arkamızdayken görünür."
+ },
+ {
+  "key": "76bba22a",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Gökkuşağı, güneş ışığının yağmur damlalarında kırılmasıyla oluşur; güneş arkamızdayken görünür."
+ },
+ {
+  "key": "ac13aad7",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Dünya siyah beyaz olsaydı ne kaybederdik?"
+ },
+ {
+  "key": "a21486f3",
+  "pack": "kainat",
+  "text": "Bu hafta ağaçlara bakıyoruz. Yapraklar sarardı, kızardı, yere düştü. Ağaç uyuyor mu?"
+ },
+ {
+  "key": "bef477fb",
+  "pack": "kainat",
+  "text": "O'nun bilgisi dışında bir yaprak bile düşmez."
+ },
+ {
+  "key": "6b25c4b1",
+  "pack": "kainat",
+  "text": "Ağaç kışın kuru görünüyor. Baharda yeniden nasıl yeşeriyor?"
+ },
+ {
+  "key": "c6cbc5f8",
+  "pack": "kainat",
+  "text": "Yaprağın yeşil rengi klorofilden gelir. Sonbaharda klorofil azalınca, yaprakta saklı duran sarı ve turuncu renkler görünür."
+ },
+ {
+  "key": "1eafa2fc",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Yaprağın yeşil rengi klorofilden gelir. Sonbaharda klorofil azalınca, yaprakta saklı duran sarı ve turuncu renkler görünür."
+ },
+ {
+  "key": "a762ac8a",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Ağaç kışın kuru görünüyor. Baharda yeniden nasıl yeşeriyor?"
+ },
+ {
+  "key": "466af94b",
+  "pack": "kainat",
+  "text": "Bu hafta her gün önümüze gelen bir kitabı okuyoruz: sofra! Tabağımızdaki her lokmanın bir hikâyesi var."
+ },
+ {
+  "key": "a2745028",
+  "pack": "kainat",
+  "text": "Öyleyse insan yediğine bir baksın."
+ },
+ {
+  "key": "6fca293f",
+  "pack": "kainat",
+  "text": "Bir dilim ekmeğin sofraya gelmesi için kaç kişi ve kaç nimet gerekti?"
+ },
+ {
+  "key": "24afd77f",
+  "pack": "kainat",
+  "text": "Elma enine kesilince çekirdek yuvası beş köşeli bir yıldız gibi görünür."
+ },
+ {
+  "key": "3a9e9733",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Elma enine kesilince çekirdek yuvası beş köşeli bir yıldız gibi görünür."
+ },
+ {
+  "key": "27d60fe0",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Bir dilim ekmeğin sofraya gelmesi için kaç kişi ve kaç nimet gerekti?"
+ },
+ {
+  "key": "09f2e08f",
+  "pack": "kainat",
+  "text": "Bu hafta en yakınımızdaki kitabı okuyoruz: kendi bedenimizi! Gözümüz, elimiz, kalbimiz hiç durmadan çalışıyor."
+ },
+ {
+  "key": "0b6ba267",
+  "pack": "kainat",
+  "text": "Biz ona iki göz, bir dil ve iki dudak vermedik mi?"
+ },
+ {
+  "key": "46f40215",
+  "pack": "kainat",
+  "text": "Gözümüz olmasaydı en çok neyi özlerdik?"
+ },
+ {
+  "key": "4627b61f",
+  "pack": "kainat",
+  "text": "Göz bebeği karanlıkta büyür, aydınlıkta küçülür. İnsan dakikada yaklaşık 15-20 kez göz kırpar."
+ },
+ {
+  "key": "babcaa6b",
+  "pack": "kainat",
+  "text": "Biliyor muydunuz? Göz bebeği karanlıkta büyür, aydınlıkta küçülür. İnsan dakikada yaklaşık 15-20 kez göz kırpar."
+ },
+ {
+  "key": "3f4d632a",
+  "pack": "kainat",
+  "text": "Şimdi biraz düşünelim. Gözümüz olmasaydı en çok neyi özlerdik?"
+ },
+ {
+  "key": "3810c711",
+  "pack": "kainat",
+  "text": "Güneş bir yıldızdır."
+ },
+ {
+  "key": "6227735c",
+  "pack": "kainat",
+  "text": "Güneş bize en yakın yıldızdır. Diğer yıldızlar çok uzakta olduğu için küçük görünür."
+ },
+ {
+  "key": "c2819039",
+  "pack": "kainat",
+  "text": "Güneşin ışığı Dünya'ya bir saniyede gelir."
+ },
+ {
+  "key": "49e3cf4e",
+  "pack": "kainat",
+  "text": "Güneşin ışığı bize yaklaşık 8 dakikada gelir."
+ },
+ {
+  "key": "9bd87f93",
+  "pack": "kainat",
+  "text": "Dünya hem kendi etrafında hem de Güneş'in etrafında döner."
+ },
+ {
+  "key": "66899089",
+  "pack": "kainat",
+  "text": "Kendi etrafında dönmesi gece ile gündüzü, Güneş'in etrafında dönmesi yılı getirir."
+ },
+ {
+  "key": "41f23ca7",
+  "pack": "kainat",
+  "text": "Ay kendi ışığıyla parlar."
+ },
+ {
+  "key": "3c36ec55",
+  "pack": "kainat",
+  "text": "Ay, Güneş'in ışığını yansıtır."
+ },
+ {
+  "key": "bd1be850",
+  "pack": "kainat",
+  "text": "Ay bize hep aynı yüzünü gösterir."
+ },
+ {
+  "key": "cedcfeb0",
+  "pack": "kainat",
+  "text": "Ay'ın öbür yüzünü Dünya'dan hiç göremeyiz."
+ },
+ {
+  "key": "c29a9107",
+  "pack": "kainat",
+  "text": "Hicri aylar Ay'ın hilaliyle başlar."
+ },
+ {
+  "key": "3a441bc2",
+  "pack": "kainat",
+  "text": "Ramazan ayı da hilalin görülmesiyle başlar."
+ },
+ {
+  "key": "c9853d4c",
+  "pack": "kainat",
+  "text": "Yağmur damlaları gözyaşı şeklindedir."
+ },
+ {
+  "key": "86177ce4",
+  "pack": "kainat",
+  "text": "Küçük damlalar yuvarlaktır; büyük damlaların altı düşerken yassılaşır."
+ },
+ {
+  "key": "a62fa5f7",
+  "pack": "kainat",
+  "text": "Bulutlar minicik su damlacıklarından oluşur."
+ },
+ {
+  "key": "7e46b400",
+  "pack": "kainat",
+  "text": "Damlacıklar birleşip ağırlaşınca yağmur olarak yere düşer."
+ },
+ {
+  "key": "8ad31356",
+  "pack": "kainat",
+  "text": "Bir bulut yüzlerce ton su taşıyabilir."
+ },
+ {
+  "key": "e0b989d2",
+  "pack": "kainat",
+  "text": "Hafif görünen bir bulutta bile çok su vardır."
+ },
+ {
+  "key": "370aa478",
+  "pack": "kainat",
+  "text": "Tohum nasıl ekilirse ekilsin, kökü aşağıya uzanır."
+ },
+ {
+  "key": "9808b788",
+  "pack": "kainat",
+  "text": "Allah bitkiye yönünü bulma yeteneği vermiş: kök aşağıya, filiz yukarıya."
+ },
+ {
+  "key": "c466f559",
+  "pack": "kainat",
+  "text": "Bitkiler suyu yapraklarıyla topraktan çeker."
+ },
+ {
+  "key": "095feb20",
+  "pack": "kainat",
+  "text": "Bitkiler suyu kökleriyle alır; su gövdeden yapraklara kadar çıkar."
+ },
+ {
+  "key": "04bf6c16",
+  "pack": "kainat",
+  "text": "Bir tohum ekildiği gün filizlenir."
+ },
+ {
+  "key": "70cdf705",
+  "pack": "kainat",
+  "text": "Tohumların çoğu birkaç gün ister. Bahçıvan sabırlıdır."
+ },
+ {
+  "key": "8d29b824",
+  "pack": "kainat",
+  "text": "Arılar dans ederek birbirine çiçeklerin yerini anlatır."
+ },
+ {
+  "key": "5f72f49c",
+  "pack": "kainat",
+  "text": "Kovana dönen arının dansı, çiçeklerin yönünü ve uzaklığını gösterir."
+ },
+ {
+  "key": "bb9ed2ad",
+  "pack": "kainat",
+  "text": "Bir arı ömrü boyunca bir kavanoz bal yapar."
+ },
+ {
+  "key": "17ee7fd8",
+  "pack": "kainat",
+  "text": "Bir arı ömrü boyunca bir çay kaşığının on ikide biri kadar bal yapar. Bir kavanoz bal binlerce arının emeğidir."
+ },
+ {
+  "key": "1c6deddf",
+  "pack": "kainat",
+  "text": "Bal doğru saklanırsa çok uzun süre bozulmaz."
+ },
+ {
+  "key": "a94d553d",
+  "pack": "kainat",
+  "text": "Allah balı bozulmaya karşı dayanıklı yaratmış."
+ },
+ {
+  "key": "90051e27",
+  "pack": "kainat",
+  "text": "Karıncalar kendi ağırlıklarından çok daha ağır yük taşıyabilir."
+ },
+ {
+  "key": "e3120318",
+  "pack": "kainat",
+  "text": "Bir karınca kendi ağırlığının 10 ila 50 katını taşıyabilir."
+ },
+ {
+  "key": "db119ba5",
+  "pack": "kainat",
+  "text": "Karıncalar yollarını kokuyla işaretler."
+ },
+ {
+  "key": "a5ea0ba8",
+  "pack": "kainat",
+  "text": "Arkadan gelen karıncalar bu kokuyu takip ederek yemeği bulur."
+ },
+ {
+  "key": "d33dcf78",
+  "pack": "kainat",
+  "text": "Örümcek bir böcektir."
+ },
+ {
+  "key": "37418b93",
+  "pack": "kainat",
+  "text": "Örümceğin sekiz bacağı vardır; böceklerin ise altı bacağı vardır."
+ },
+ {
+  "key": "9129ef5e",
+  "pack": "kainat",
+  "text": "Kuşların kemiklerinin çoğu içi boştur."
+ },
+ {
+  "key": "6c19d413",
+  "pack": "kainat",
+  "text": "İçi boş kemikler kuşu hafif tutar."
+ },
+ {
+  "key": "666e49b4",
+  "pack": "kainat",
+  "text": "Penguen bir kuştur."
+ },
+ {
+  "key": "a814aaf2",
+  "pack": "kainat",
+  "text": "Penguen uçamaz ama kuştur; kanatlarıyla suda yüzer."
+ },
+ {
+  "key": "47cafd69",
+  "pack": "kainat",
+  "text": "Yarasa bir kuştur."
+ },
+ {
+  "key": "2797d927",
+  "pack": "kainat",
+  "text": "Yarasa uçar ama kuş değildir; yavrusunu emziren bir memelidir."
+ },
+ {
+  "key": "d074a9fb",
+  "pack": "kainat",
+  "text": "Bu yüzden her gün su içmemiz gerekir."
+ },
+ {
+  "key": "d024740a",
+  "pack": "kainat",
+  "text": "Deve hörgücünde su saklar."
+ },
+ {
+  "key": "f845487d",
+  "pack": "kainat",
+  "text": "Hörgüçte yağ saklanır; deve onunla günlerce yemeden yol alabilir."
+ },
+ {
+  "key": "dd25010c",
+  "pack": "kainat",
+  "text": "Buz suyun üstünde yüzer."
+ },
+ {
+  "key": "20e52eaa",
+  "pack": "kainat",
+  "text": "Bu sayede kışın göller üstten donar, balıklar altta yaşamaya devam eder."
+ },
+ {
+  "key": "2c68046f",
+  "pack": "kainat",
+  "text": "Gökkuşağını görmek için Güneş arkamızda olmalıdır."
+ },
+ {
+  "key": "f0b85ded",
+  "pack": "kainat",
+  "text": "Güneş ışığı önümüzdeki yağmur damlalarında kırılır ve renklere ayrılır."
+ },
+ {
+  "key": "e3772f1e",
+  "pack": "kainat",
+  "text": "Flamingolar yumurtadan pembe çıkar."
+ },
+ {
+  "key": "09eaf432",
+  "pack": "kainat",
+  "text": "Yavrular gri-beyaz doğar; yedikleri yiyeceklerdeki renk onları zamanla pembeleştirir."
+ },
+ {
+  "key": "0fe9175f",
+  "pack": "kainat",
+  "text": "Kelebeğin kanatlarındaki renkler minicik pullardan oluşur."
+ },
+ {
+  "key": "2ea6f4c9",
+  "pack": "kainat",
+  "text": "Bu pullar o kadar küçüktür ki toz gibi görünür. Bu yüzden kelebeğin kanadına dokunmayız."
+ },
+ {
+  "key": "1d2de6b1",
+  "pack": "kainat",
+  "text": "Bir ağacın yaşını gövdesindeki halkalardan anlayabiliriz."
+ },
+ {
+  "key": "cd2d5575",
+  "pack": "kainat",
+  "text": "Ağaç her yıl gövdesine yeni bir halka ekler."
+ },
+ {
+  "key": "25b01d8e",
+  "pack": "kainat",
+  "text": "Sarı ve turuncu renk yaprağa sonbaharda sonradan gelir."
+ },
+ {
+  "key": "69d350dc",
+  "pack": "kainat",
+  "text": "Bu renkler yaprakta hep vardır; yeşil renk azalınca görünür hâle gelir."
+ },
+ {
+  "key": "99660a11",
+  "pack": "kainat",
+  "text": "Yapraklar bize oksijen verir."
+ },
+ {
+  "key": "1080317e",
+  "pack": "kainat",
+  "text": "Yapraklar havadaki karbondioksiti alır, soluduğumuz oksijeni verir."
+ },
+ {
+  "key": "558d3c77",
+  "pack": "kainat",
+  "text": "Elma enine kesilince içinde bir yıldız şekli görünür."
+ },
+ {
+  "key": "5c2579fd",
+  "pack": "kainat",
+  "text": "Çekirdek yuvası beş köşeli bir yıldız gibi dizilmiştir."
+ },
+ {
+  "key": "d7ec2fa5",
+  "pack": "kainat",
+  "text": "Muz ağaçta yukarıya doğru kıvrılarak büyür."
+ },
+ {
+  "key": "59e3dd21",
+  "pack": "kainat",
+  "text": "Muzlar önce aşağı sarkar, sonra uçları ışığa doğru yukarı kıvrılır."
+ },
+ {
+  "key": "ee3bf41a",
+  "pack": "kainat",
+  "text": "Yer fıstığı ağaçta yetişir."
+ },
+ {
+  "key": "484aa372",
+  "pack": "kainat",
+  "text": "Yer fıstığı, adı üstünde, toprağın altında büyür."
+ },
+ {
+  "key": "2bffdb2c",
+  "pack": "kainat",
+  "text": "Bebeklerin kemik sayısı yetişkinlerden fazladır."
+ },
+ {
+  "key": "78ea6fb3",
+  "pack": "kainat",
+  "text": "Bebekte 300'e yakın kemik vardır; büyüdükçe bazıları birleşir ve 206 olur."
+ },
+ {
+  "key": "03c525a0",
+  "pack": "kainat",
+  "text": "Kalbimiz bir günde yaklaşık 100 bin kez atar."
+ },
+ {
+  "key": "e4b926c9",
+  "pack": "kainat",
+  "text": "Biz uyurken bile kalbimiz hiç durmadan çalışır."
+ },
+ {
+  "key": "b5f71bbb",
+  "pack": "kainat",
+  "text": "İki insanın parmak izi tıpatıp aynı olabilir."
+ },
+ {
+  "key": "d09bf60c",
+  "pack": "kainat",
+  "text": "Her insanın parmak izi farklıdır; ikizlerin bile."
+ },
+ {
   "key": "35fcb931",
   "pack": "kart",
   "text": "Fil. Fil Suresi: Ebrehe fillerden oluşan ordusuyla Kâbe'yi yıkmaya geldi, ama Allah Kâbe'yi korudu."
@@ -1380,14 +4810,14 @@
   "text": "Hapşırıp Elhamdülillah demek. Hapşıran Elhamdülillah der. Duyan Yerhamükellah (Allah sana rahmet etsin) der. Hapşıran da Yehdînâ ve yehdîkümullah (Allah bize ve size hidayet versin) diye karşılık verir."
  },
  {
-  "key": "2e87d44a",
+  "key": "8e94d28b",
   "pack": "kart",
-  "text": "Susamış kediye su vermek. Peygamberimiz, susamış bir köpeğe kuyudan su çıkarıp içiren adamı Allah'ın bağışladığını anlattı."
+  "text": "Susamış kediye su vermek. Peygamberimiz kediler için Onlar etrafınızda dolaşan canlılardandır buyurdu. Susamış bir köpeğe su veren adamı Allah'ın bağışladığını da anlattı."
  },
  {
-  "key": "833774dd",
+  "key": "c7019134",
   "pack": "kart",
-  "text": "Abdest almak. Abdest, namazın anahtarıdır. Peygamberimiz abdest alırken suyu israf etmezdi."
+  "text": "Abdest almak. Peygamberimiz Namazın anahtarı temizliktir buyurdu. Abdest alırken suyu da israf etmezdi."
  },
  {
   "key": "742be5ef",
@@ -1425,9 +4855,9 @@
   "text": "Kuyudan kova ile su çekmek. Bir kervan, su almak için Hazreti Yusuf'un bulunduğu kuyuya kova sarkıttı ve onu buldu."
  },
  {
-  "key": "b9670519",
+  "key": "2081ec40",
   "pack": "kart",
-  "text": "Yıldızları ve ayı izlemek. Hazreti Yusuf rüyasında on bir yıldızın, güneşin ve ayın kendisine secde ettiğini gördü."
+  "text": "Yıldızları ve ayı izlemek. Hazreti Yusuf rüyasında on bir yıldızın, güneşin ve ayın kendisine saygıyla eğildiğini gördü."
  },
  {
   "key": "3d7cc084",
@@ -1455,9 +4885,9 @@
   "text": "Fidan dikmek. Peygamberimiz, kıyamet kopacağı sırada bile elinde bir fidan olanın onu dikmesini tavsiye etti."
  },
  {
-  "key": "358bc28e",
+  "key": "128711a9",
   "pack": "kart",
-  "text": "Bayramda el öpmek. Bayramlarda büyükleri ziyaret etmek, el öpmek ve küçükleri sevindirmek güzel bir gelenektir."
+  "text": "Bayramda el öpüp şeker almak. Bayramlarda büyükleri ziyaret etmek, el öpmek ve küçükleri sevindirmek güzel bir gelenektir."
  },
  {
   "key": "549d3a09",
@@ -1470,9 +4900,9 @@
   "text": "Horoz. Peygamberimiz Horozun öttüğünü duyunca Allah'tan lütfunu isteyin buyurdu."
  },
  {
-  "key": "7d35e169",
+  "key": "3cec612e",
   "pack": "kart",
-  "text": "Eşek. Lokmân Suresi'nde sesimizi yumuşak tutmamız öğütlenir: Seslerin en çirkini eşeklerin sesidir."
+  "text": "Eşek. Lokmân Suresi'nde, konuşurken sesimizi yumuşak tutmamız öğütlenir."
  },
  {
   "key": "c91c6166",
@@ -1660,16 +5090,6 @@
   "text": "Yemeğe başlarken ne deriz?"
  },
  {
-  "key": "06a548fa",
-  "pack": "bilgi",
-  "text": "Bismillah"
- },
- {
-  "key": "6a4d9719",
-  "pack": "bilgi",
-  "text": "Günaydın"
- },
- {
   "key": "ffa613a1",
   "pack": "bilgi",
   "text": "Hoşça kal"
@@ -1678,11 +5098,6 @@
   "key": "0f569cd4",
   "pack": "bilgi",
   "text": "Yemek bitince ne deriz?"
- },
- {
-  "key": "70d2e824",
-  "pack": "bilgi",
-  "text": "Elhamdülillah"
  },
  {
   "key": "02829fbf",
@@ -1760,14 +5175,14 @@
   "text": "Uçağa bineriz"
  },
  {
-  "key": "2727d6f1",
+  "key": "c4def324",
   "pack": "bilgi",
-  "text": "Hazreti Nuh'un gemisine kimler bindi?"
+  "text": "Hazreti Nuh'un gemisine hangileri bindi?"
  },
  {
-  "key": "add9bbbd",
+  "key": "bb65b2c4",
   "pack": "bilgi",
-  "text": "Hayvanlar"
+  "text": "Hayvanlar ve inananlar"
  },
  {
   "key": "c364731f",
@@ -1785,11 +5200,6 @@
   "text": "Camiye ne için gideriz?"
  },
  {
-  "key": "2fb4d457",
-  "pack": "bilgi",
-  "text": "Namaz kılmak"
- },
- {
   "key": "91205db4",
   "pack": "bilgi",
   "text": "Top oynamak"
@@ -1803,11 +5213,6 @@
   "key": "ecec82ff",
   "pack": "bilgi",
   "text": "Namaz kılmadan önce ne yaparız?"
- },
- {
-  "key": "df6df787",
-  "pack": "bilgi",
-  "text": "Abdest alırız"
  },
  {
   "key": "5738f8ac",
@@ -1925,19 +5330,274 @@
   "text": "Bal yapan hayvan hangisi? Kur'an'da onun adını taşıyan bir sure var!"
  },
  {
-  "key": "4ef947b1",
-  "pack": "bilgi",
-  "text": "Arı"
- },
- {
-  "key": "c75e9a4c",
-  "pack": "bilgi",
-  "text": "Kelebek"
- },
- {
   "key": "30a96f02",
   "pack": "bilgi",
   "text": "Uğur böceği"
+ },
+ {
+  "key": "c1ae80e5",
+  "pack": "bilgi",
+  "text": "Uyumadan önce ne yaparız?"
+ },
+ {
+  "key": "b1359b92",
+  "pack": "bilgi",
+  "text": "Dua ederiz"
+ },
+ {
+  "key": "78a51814",
+  "pack": "bilgi",
+  "text": "Zıplarız"
+ },
+ {
+  "key": "76aa6caa",
+  "pack": "bilgi",
+  "text": "Bağırırız"
+ },
+ {
+  "key": "fe20e80b",
+  "pack": "bilgi",
+  "text": "Biri bize hediye verince ne deriz?"
+ },
+ {
+  "key": "86a164aa",
+  "pack": "bilgi",
+  "text": "Teşekkür ederim"
+ },
+ {
+  "key": "bc9b09d2",
+  "pack": "bilgi",
+  "text": "Bana ne"
+ },
+ {
+  "key": "df50d811",
+  "pack": "bilgi",
+  "text": "Dişlerimizi neyle temizleriz?"
+ },
+ {
+  "key": "fca8307e",
+  "pack": "bilgi",
+  "text": "Misvak ya da diş fırçası"
+ },
+ {
+  "key": "b5735cc4",
+  "pack": "bilgi",
+  "text": "Tarak"
+ },
+ {
+  "key": "9430599e",
+  "pack": "bilgi",
+  "text": "Kaşık"
+ },
+ {
+  "key": "007d18f4",
+  "pack": "bilgi",
+  "text": "Sabah uyanınca ne deriz?"
+ },
+ {
+  "key": "20945bb8",
+  "pack": "bilgi",
+  "text": "Of, yine mi sabah"
+ },
+ {
+  "key": "f9fef2f8",
+  "pack": "bilgi",
+  "text": "Müezzin ezanı nerede okur?"
+ },
+ {
+  "key": "02e6e3ac",
+  "pack": "bilgi",
+  "text": "Camide"
+ },
+ {
+  "key": "26d82536",
+  "pack": "bilgi",
+  "text": "Uçakta"
+ },
+ {
+  "key": "d18728fc",
+  "pack": "bilgi",
+  "text": "Gemide"
+ },
+ {
+  "key": "2c435fd8",
+  "pack": "bilgi",
+  "text": "Su içerken nasıl içeriz?"
+ },
+ {
+  "key": "262a32ae",
+  "pack": "bilgi",
+  "text": "Oturarak, Bismillah diyerek"
+ },
+ {
+  "key": "8619677b",
+  "pack": "bilgi",
+  "text": "Koşarken"
+ },
+ {
+  "key": "1d20a0ce",
+  "pack": "bilgi",
+  "text": "Baş aşağı"
+ },
+ {
+  "key": "f06e3292",
+  "pack": "bilgi",
+  "text": "Hangi elimizle yemek yeriz?"
+ },
+ {
+  "key": "82e4e58d",
+  "pack": "bilgi",
+  "text": "Sağ elimizle"
+ },
+ {
+  "key": "737eb6b1",
+  "pack": "bilgi",
+  "text": "Ayağımızla"
+ },
+ {
+  "key": "48dc67cf",
+  "pack": "bilgi",
+  "text": "Dirseğimizle"
+ },
+ {
+  "key": "4c1faf97",
+  "pack": "bilgi",
+  "text": "Misafir gelince ne yaparız?"
+ },
+ {
+  "key": "93c3cc4d",
+  "pack": "bilgi",
+  "text": "İkram ederiz"
+ },
+ {
+  "key": "201c3675",
+  "pack": "bilgi",
+  "text": "Saklanırız"
+ },
+ {
+  "key": "52427e0d",
+  "pack": "bilgi",
+  "text": "Kapıyı kapatırız"
+ },
+ {
+  "key": "d295d591",
+  "pack": "bilgi",
+  "text": "Annemiz yorulunca ne yaparız?"
+ },
+ {
+  "key": "c24628bc",
+  "pack": "bilgi",
+  "text": "Yardım ederiz"
+ },
+ {
+  "key": "b85454bb",
+  "pack": "bilgi",
+  "text": "Daha çok dağıtırız"
+ },
+ {
+  "key": "187d3f43",
+  "pack": "bilgi",
+  "text": "Ağlarız"
+ },
+ {
+  "key": "fee0f09d",
+  "pack": "bilgi",
+  "text": "Bir şeyi kırınca ne yaparız?"
+ },
+ {
+  "key": "2367cb32",
+  "pack": "bilgi",
+  "text": "Doğruyu söyleriz"
+ },
+ {
+  "key": "6a4d649a",
+  "pack": "bilgi",
+  "text": "Saklarız"
+ },
+ {
+  "key": "e0f57e3c",
+  "pack": "bilgi",
+  "text": "Kardeşimizi suçlarız"
+ },
+ {
+  "key": "08849f89",
+  "pack": "bilgi",
+  "text": "Yuvasına yiyecek taşıyan, Kur'an'da adını taşıyan bir sure olan küçük hayvan hangisi?"
+ },
+ {
+  "key": "32471b42",
+  "pack": "bilgi",
+  "text": "Neml, yani Karınca Suresi."
+ },
+ {
+  "key": "28ea7450",
+  "pack": "bilgi",
+  "text": "Oruçlu biri akşam ezanı okununca ne yapar?"
+ },
+ {
+  "key": "64500e4f",
+  "pack": "bilgi",
+  "text": "İftar yapar"
+ },
+ {
+  "key": "7635ad58",
+  "pack": "bilgi",
+  "text": "Uyur"
+ },
+ {
+  "key": "73df2a86",
+  "pack": "bilgi",
+  "text": "Okula gider"
+ },
+ {
+  "key": "dfc6bbce",
+  "pack": "bilgi",
+  "text": "Kurban Bayramı'nda hangi hayvan kurban edilir?"
+ },
+ {
+  "key": "2bc78871",
+  "pack": "bilgi",
+  "text": "Koyun"
+ },
+ {
+  "key": "207de9bc",
+  "pack": "bilgi",
+  "text": "Tavuk"
+ },
+ {
+  "key": "eaa77608",
+  "pack": "bilgi",
+  "text": "Koyun, keçi, sığır ve deve kurban edilir."
+ },
+ {
+  "key": "30c65080",
+  "pack": "bilgi",
+  "text": "Arkadaşımız düşünce ne yaparız?"
+ },
+ {
+  "key": "1609a384",
+  "pack": "bilgi",
+  "text": "Kalkmasına yardım ederiz"
+ },
+ {
+  "key": "196349fd",
+  "pack": "bilgi",
+  "text": "Bakmayız"
+ },
+ {
+  "key": "70d592e1",
+  "pack": "bilgi",
+  "text": "Ezan okunurken ne yaparız?"
+ },
+ {
+  "key": "cb623fd5",
+  "pack": "bilgi",
+  "text": "Sessizce dinleriz"
+ },
+ {
+  "key": "894ca4ef",
+  "pack": "bilgi",
+  "text": "Müziği açarız"
  },
  {
   "key": "6dbaeeaf",
@@ -1960,19 +5620,9 @@
   "text": "7"
  },
  {
-  "key": "683645e1",
+  "key": "91df7249",
   "pack": "bilgi",
-  "text": "Kur'an-ı Kerim'in ilk suresi hangisidir?"
- },
- {
-  "key": "289bda9d",
-  "pack": "bilgi",
-  "text": "Fâtiha"
- },
- {
-  "key": "2dbc6f28",
-  "pack": "bilgi",
-  "text": "İhlâs"
+  "text": "Mushaf'ın, yani Kur'an-ı Kerim'in ilk sayfasındaki sure hangisidir?"
  },
  {
   "key": "dd1fa9c1",
@@ -1983,21 +5633,6 @@
   "key": "d9e75057",
   "pack": "bilgi",
   "text": "Peygamberimiz hangi şehirde doğdu?"
- },
- {
-  "key": "b82005c8",
-  "pack": "bilgi",
-  "text": "Mekke"
- },
- {
-  "key": "11fcd4ed",
-  "pack": "bilgi",
-  "text": "Medine"
- },
- {
-  "key": "10e4be72",
-  "pack": "bilgi",
-  "text": "Kudüs"
  },
  {
   "key": "baf8032b",
@@ -2125,16 +5760,6 @@
   "text": "Hazreti Âdem"
  },
  {
-  "key": "3d2fea2d",
-  "pack": "bilgi",
-  "text": "Hazreti Nuh"
- },
- {
-  "key": "65fb1544",
-  "pack": "bilgi",
-  "text": "Hazreti Musa"
- },
- {
   "key": "27c22942",
   "pack": "bilgi",
   "text": "Kâbe hangi şehirdedir?"
@@ -2153,11 +5778,6 @@
   "key": "fee69bd3",
   "pack": "bilgi",
   "text": "Kur'an-ı Kerim"
- },
- {
-  "key": "773f012f",
-  "pack": "bilgi",
-  "text": "Tevrat"
  },
  {
   "key": "05543989",
@@ -2223,6 +5843,246 @@
   "key": "c3688ebe",
   "pack": "bilgi",
   "text": "Kaplan"
+ },
+ {
+  "key": "ee6b7c6d",
+  "pack": "bilgi",
+  "text": "Namazda yüzümüzü hangi yöne döneriz?"
+ },
+ {
+  "key": "9a0acebc",
+  "pack": "bilgi",
+  "text": "Kâbe'ye, yani kıbleye"
+ },
+ {
+  "key": "89e2449f",
+  "pack": "bilgi",
+  "text": "Güneşe"
+ },
+ {
+  "key": "d521ece3",
+  "pack": "bilgi",
+  "text": "Pencereye"
+ },
+ {
+  "key": "b07b9470",
+  "pack": "bilgi",
+  "text": "Cuma namazı hangi gün kılınır?"
+ },
+ {
+  "key": "1a3b0a1b",
+  "pack": "bilgi",
+  "text": "Cuma"
+ },
+ {
+  "key": "3c8be130",
+  "pack": "bilgi",
+  "text": "Pazartesi"
+ },
+ {
+  "key": "bc71d6a3",
+  "pack": "bilgi",
+  "text": "Pazar"
+ },
+ {
+  "key": "4f0440c8",
+  "pack": "bilgi",
+  "text": "Ramazan ayında tutulan ibadet hangisidir?"
+ },
+ {
+  "key": "d17220ec",
+  "pack": "bilgi",
+  "text": "Oruç"
+ },
+ {
+  "key": "40498e53",
+  "pack": "bilgi",
+  "text": "Hac"
+ },
+ {
+  "key": "c5ff120e",
+  "pack": "bilgi",
+  "text": "Kurban"
+ },
+ {
+  "key": "94b3db7f",
+  "pack": "bilgi",
+  "text": "Oruç tutacağımız gün, sabah ezanından önce yenen yemeğe ne denir?"
+ },
+ {
+  "key": "2dd5d182",
+  "pack": "bilgi",
+  "text": "İftar"
+ },
+ {
+  "key": "5ce20a1e",
+  "pack": "bilgi",
+  "text": "Kuşluk"
+ },
+ {
+  "key": "64ad835a",
+  "pack": "bilgi",
+  "text": "Kur'an-ı Kerim Peygamberimize hangi melek aracılığıyla indirildi?"
+ },
+ {
+  "key": "826ae6c9",
+  "pack": "bilgi",
+  "text": "Cebrail"
+ },
+ {
+  "key": "4e0dea30",
+  "pack": "bilgi",
+  "text": "İsrafil"
+ },
+ {
+  "key": "91ce874e",
+  "pack": "bilgi",
+  "text": "Mikail"
+ },
+ {
+  "key": "8682b861",
+  "pack": "bilgi",
+  "text": "Hazreti Musa asasını denize vurunca ne oldu?"
+ },
+ {
+  "key": "5b6b6693",
+  "pack": "bilgi",
+  "text": "Deniz yarıldı, yol açıldı"
+ },
+ {
+  "key": "27af1f68",
+  "pack": "bilgi",
+  "text": "Deniz buz tuttu"
+ },
+ {
+  "key": "eba7ed88",
+  "pack": "bilgi",
+  "text": "Yağmur yağdı"
+ },
+ {
+  "key": "e8a6924c",
+  "pack": "bilgi",
+  "text": "Şuarâ Suresi, 63. ayet."
+ },
+ {
+  "key": "d356030b",
+  "pack": "bilgi",
+  "text": "Hazreti Yusuf'un babası kimdir?"
+ },
+ {
+  "key": "a3a4a678",
+  "pack": "bilgi",
+  "text": "Hazreti Yakup"
+ },
+ {
+  "key": "80ad1245",
+  "pack": "bilgi",
+  "text": "Hazreti İbrahim"
+ },
+ {
+  "key": "01bbe406",
+  "pack": "bilgi",
+  "text": "Kâbe'nin etrafında dönerek yapılan ibadete ne denir?"
+ },
+ {
+  "key": "f59bbb1f",
+  "pack": "bilgi",
+  "text": "Tavaf"
+ },
+ {
+  "key": "4e8b4625",
+  "pack": "bilgi",
+  "text": "Secde"
+ },
+ {
+  "key": "7245caa1",
+  "pack": "bilgi",
+  "text": "Rükû"
+ },
+ {
+  "key": "2422007a",
+  "pack": "bilgi",
+  "text": "Namazda alnımızı yere koymaya ne denir?"
+ },
+ {
+  "key": "39c22492",
+  "pack": "bilgi",
+  "text": "Kıyam"
+ },
+ {
+  "key": "2f385438",
+  "pack": "bilgi",
+  "text": "Peygamberimizin adı nedir?"
+ },
+ {
+  "key": "9107cdf0",
+  "pack": "bilgi",
+  "text": "Hazreti Muhammed"
+ },
+ {
+  "key": "f592c729",
+  "pack": "bilgi",
+  "text": "Zekât kime verilir?"
+ },
+ {
+  "key": "c429a296",
+  "pack": "bilgi",
+  "text": "İhtiyacı olanlara"
+ },
+ {
+  "key": "f277029e",
+  "pack": "bilgi",
+  "text": "Zenginlere"
+ },
+ {
+  "key": "314d2d12",
+  "pack": "bilgi",
+  "text": "Hiç kimseye"
+ },
+ {
+  "key": "a243b120",
+  "pack": "bilgi",
+  "text": "İslam'ın şartı kaçtır?"
+ },
+ {
+  "key": "86482ba6",
+  "pack": "bilgi",
+  "text": "İmanın şartı kaçtır?"
+ },
+ {
+  "key": "330ca589",
+  "pack": "bilgi",
+  "text": "6"
+ },
+ {
+  "key": "310ca263",
+  "pack": "bilgi",
+  "text": "4"
+ },
+ {
+  "key": "3c0cb3b4",
+  "pack": "bilgi",
+  "text": "9"
+ },
+ {
+  "key": "2666b253",
+  "pack": "bilgi",
+  "text": "Gücü yeten kişinin ömründe bir kez yapması farz olan ibadet hangisidir?"
+ },
+ {
+  "key": "725eb9f8",
+  "pack": "bilgi",
+  "text": "Namaz"
+ },
+ {
+  "key": "d2dd2d80",
+  "pack": "bilgi",
+  "text": "Kurban Bayramı kaç gün sürer?"
+ },
+ {
+  "key": "340ca71c",
+  "pack": "bilgi",
+  "text": "1"
  },
  {
   "key": "5f6f08e5",
@@ -2300,11 +6160,6 @@
   "text": "Hazreti Süleyman'a Sebe ülkesinden haber getiren kuş hangisidir?"
  },
  {
-  "key": "b63f804d",
-  "pack": "bilgi",
-  "text": "Hüdhüd"
- },
- {
   "key": "7b6fd70b",
   "pack": "bilgi",
   "text": "Güvercin"
@@ -2345,16 +6200,6 @@
   "text": "Kurban kesmek"
  },
  {
-  "key": "05bc6e21",
-  "pack": "bilgi",
-  "text": "Zekât vermek"
- },
- {
-  "key": "cbbceb4c",
-  "pack": "bilgi",
-  "text": "Oruç tutmak"
- },
- {
   "key": "5824bfa6",
   "pack": "bilgi",
   "text": "Hangisi Allah'ın güzel isimlerinden (Esmâ-i Hüsnâ) biridir?"
@@ -2363,11 +6208,6 @@
   "key": "06118f63",
   "pack": "bilgi",
   "text": "er-Rahmân"
- },
- {
-  "key": "92128371",
-  "pack": "bilgi",
-  "text": "Kevser"
  },
  {
   "key": "8a129e71",
@@ -2430,11 +6270,6 @@
   "text": "Ezanı ilk okuyan sahabi kimdir?"
  },
  {
-  "key": "fef4c907",
-  "pack": "bilgi",
-  "text": "Hazreti Bilâl"
- },
- {
   "key": "5721f2fc",
   "pack": "bilgi",
   "text": "Hazreti Ömer"
@@ -2470,6 +6305,296 @@
   "text": "Hac ibadeti hangi şehirde yapılır?"
  },
  {
+  "key": "68a680e6",
+  "pack": "bilgi",
+  "text": "Hicret yolculuğunda yapılan ilk mescid hangisidir?"
+ },
+ {
+  "key": "5d25052c",
+  "pack": "bilgi",
+  "text": "Kuba Mescidi"
+ },
+ {
+  "key": "d24dff0b",
+  "pack": "bilgi",
+  "text": "Mescid-i Aksâ"
+ },
+ {
+  "key": "f6a4c52f",
+  "pack": "bilgi",
+  "text": "Mescid-i Haram"
+ },
+ {
+  "key": "113bfb32",
+  "pack": "bilgi",
+  "text": "Annesinin vefatından sonra Peygamberimizi yanına alan dedesi kimdir?"
+ },
+ {
+  "key": "23f2de72",
+  "pack": "bilgi",
+  "text": "Abdülmuttalib"
+ },
+ {
+  "key": "1c2818aa",
+  "pack": "bilgi",
+  "text": "Ebû Tâlib"
+ },
+ {
+  "key": "4d9b4d51",
+  "pack": "bilgi",
+  "text": "Hazreti Hamza"
+ },
+ {
+  "key": "e3050c60",
+  "pack": "bilgi",
+  "text": "Hazreti Nuh'un gemisi tufandan sonra hangi dağın üzerine oturdu?"
+ },
+ {
+  "key": "ff12fec9",
+  "pack": "bilgi",
+  "text": "Cûdî"
+ },
+ {
+  "key": "c19aa399",
+  "pack": "bilgi",
+  "text": "Uhud"
+ },
+ {
+  "key": "14f6cd2e",
+  "pack": "bilgi",
+  "text": "Tûr"
+ },
+ {
+  "key": "224d98de",
+  "pack": "bilgi",
+  "text": "Hûd Suresi, 44. ayet."
+ },
+ {
+  "key": "a8e6ea7d",
+  "pack": "bilgi",
+  "text": "Hazreti Musa'nın Allah ile konuştuğu dağın adı nedir?"
+ },
+ {
+  "key": "32416d41",
+  "pack": "bilgi",
+  "text": "Tûr Dağı"
+ },
+ {
+  "key": "98ccec80",
+  "pack": "bilgi",
+  "text": "Cûdî Dağı"
+ },
+ {
+  "key": "b53a4b0f",
+  "pack": "bilgi",
+  "text": "Peygamberimiz ve Hazreti Ebû Bekir hicret sırasında hangi mağarada saklandı?"
+ },
+ {
+  "key": "f0a19961",
+  "pack": "bilgi",
+  "text": "Sevr"
+ },
+ {
+  "key": "d8d6553b",
+  "pack": "bilgi",
+  "text": "Hira"
+ },
+ {
+  "key": "4d54630b",
+  "pack": "bilgi",
+  "text": "Kehf"
+ },
+ {
+  "key": "bd1b799c",
+  "pack": "bilgi",
+  "text": "Farz namaz başlamadan hemen önce okunan çağrıya ne denir?"
+ },
+ {
+  "key": "2c071ade",
+  "pack": "bilgi",
+  "text": "Kâmet"
+ },
+ {
+  "key": "268aeba9",
+  "pack": "bilgi",
+  "text": "Ezan"
+ },
+ {
+  "key": "1ad0a07b",
+  "pack": "bilgi",
+  "text": "Hutbe"
+ },
+ {
+  "key": "5193f298",
+  "pack": "bilgi",
+  "text": "Ramazan, hicri takvimin kaçıncı ayıdır?"
+ },
+ {
+  "key": "21febb6e",
+  "pack": "bilgi",
+  "text": "9."
+ },
+ {
+  "key": "21eb33b6",
+  "pack": "bilgi",
+  "text": "1."
+ },
+ {
+  "key": "5d38420c",
+  "pack": "bilgi",
+  "text": "12."
+ },
+ {
+  "key": "d9d112d0",
+  "pack": "bilgi",
+  "text": "Kurban Bayramı hangi ibadetle aynı günlere denk gelir?"
+ },
+ {
+  "key": "38e08e7e",
+  "pack": "bilgi",
+  "text": "Teravih"
+ },
+ {
+  "key": "274ef091",
+  "pack": "bilgi",
+  "text": "Teravih namazı hangi ayda kılınır?"
+ },
+ {
+  "key": "bb732bb3",
+  "pack": "bilgi",
+  "text": "Ramazan"
+ },
+ {
+  "key": "081cefa5",
+  "pack": "bilgi",
+  "text": "Şevval"
+ },
+ {
+  "key": "29a831c6",
+  "pack": "bilgi",
+  "text": "Muharrem"
+ },
+ {
+  "key": "49037547",
+  "pack": "bilgi",
+  "text": "Neml Suresi'ne göre Hazreti Süleyman hangi canlıların sözünü anlardı?"
+ },
+ {
+  "key": "b750f94a",
+  "pack": "bilgi",
+  "text": "Kuşların ve karıncaların"
+ },
+ {
+  "key": "8f07563c",
+  "pack": "bilgi",
+  "text": "Balıkların"
+ },
+ {
+  "key": "21219fac",
+  "pack": "bilgi",
+  "text": "Atların"
+ },
+ {
+  "key": "c20c75bc",
+  "pack": "bilgi",
+  "text": "Neml Suresi, 16-19. ayetler."
+ },
+ {
+  "key": "21d19fd4",
+  "pack": "bilgi",
+  "text": "Kur'an-ı Kerim kaç yılda indirildi?"
+ },
+ {
+  "key": "965ca04e",
+  "pack": "bilgi",
+  "text": "Yaklaşık 23 yılda"
+ },
+ {
+  "key": "dc198576",
+  "pack": "bilgi",
+  "text": "Bir günde"
+ },
+ {
+  "key": "c4537541",
+  "pack": "bilgi",
+  "text": "100 yılda"
+ },
+ {
+  "key": "d18362e8",
+  "pack": "bilgi",
+  "text": "Peygamberimizin Mekke'den Medine'ye göçüne ne denir?"
+ },
+ {
+  "key": "01df44ba",
+  "pack": "bilgi",
+  "text": "Hicret"
+ },
+ {
+  "key": "6e60037f",
+  "pack": "bilgi",
+  "text": "Mirac"
+ },
+ {
+  "key": "366c03e9",
+  "pack": "bilgi",
+  "text": "Hangisi Kur'an'daki bir surenin adı DEĞİLDİR?"
+ },
+ {
+  "key": "8bf01c1b",
+  "pack": "bilgi",
+  "text": "Yâsîn"
+ },
+ {
+  "key": "b2d6d1f1",
+  "pack": "bilgi",
+  "text": "Mülk"
+ },
+ {
+  "key": "e4ccec26",
+  "pack": "bilgi",
+  "text": "Zebur, Hazreti Davud'a indirilen kitaptır."
+ },
+ {
+  "key": "1e706f06",
+  "pack": "bilgi",
+  "text": "Peygamberimize göre bir müslüman kardeşine en fazla ne kadar küs durabilir?"
+ },
+ {
+  "key": "a032a920",
+  "pack": "bilgi",
+  "text": "Üç günden fazla küs durmamalı"
+ },
+ {
+  "key": "7d309214",
+  "pack": "bilgi",
+  "text": "Bir ay"
+ },
+ {
+  "key": "d0883595",
+  "pack": "bilgi",
+  "text": "Hiç barışmasa da olur"
+ },
+ {
+  "key": "50bdd2fd",
+  "pack": "bilgi",
+  "text": "Peygamberimiz bir müslümanın kardeşine üç günden fazla küs durmasının helal olmadığını bildirdi."
+ },
+ {
+  "key": "8fdae758",
+  "pack": "bilgi",
+  "text": "Peygamberimizin gece yolculuğu (İsrâ) hangi surede anlatılır?"
+ },
+ {
+  "key": "bfbd3d90",
+  "pack": "bilgi",
+  "text": "İsrâ"
+ },
+ {
+  "key": "a4b008ed",
+  "pack": "bilgi",
+  "text": "İsrâ Suresi, 1. ayet."
+ },
+ {
   "key": "d574fe58",
   "pack": "bilgi",
   "text": "Hazreti İbrahim, Kâbe'yi hangi oğluyla birlikte inşa etti?"
@@ -2483,11 +6608,6 @@
   "key": "d72fae21",
   "pack": "bilgi",
   "text": "Hazreti İshak"
- },
- {
-  "key": "a3a4a678",
-  "pack": "bilgi",
-  "text": "Hazreti Yakup"
  },
  {
   "key": "6692d773",
@@ -2518,11 +6638,6 @@
   "key": "46f2f77d",
   "pack": "bilgi",
   "text": "Tevbe"
- },
- {
-  "key": "8bf01c1b",
-  "pack": "bilgi",
-  "text": "Yâsîn"
  },
  {
   "key": "2e7f1733",
@@ -2608,11 +6723,6 @@
   "key": "359bc07e",
   "pack": "bilgi",
   "text": "Mağarada uzun yıllar uyuyan gençlerin kıssası hangi surededir?"
- },
- {
-  "key": "4d54630b",
-  "pack": "bilgi",
-  "text": "Kehf"
  },
  {
   "key": "d4180911",
@@ -2725,6 +6835,266 @@
   "text": "es-Sıddîk"
  },
  {
+  "key": "1486ba3c",
+  "pack": "bilgi",
+  "text": "Ashâb-ı Kehf ile birlikte mağarada bekleyen hayvan hangisidir?"
+ },
+ {
+  "key": "14065b60",
+  "pack": "bilgi",
+  "text": "Köpek"
+ },
+ {
+  "key": "56d563a8",
+  "pack": "bilgi",
+  "text": "At"
+ },
+ {
+  "key": "5dea6ea2",
+  "pack": "bilgi",
+  "text": "Kehf Suresi, 18. ayet."
+ },
+ {
+  "key": "fccd849d",
+  "pack": "bilgi",
+  "text": "Hazreti Yusuf hangi ülkede hazinelerden sorumlu oldu?"
+ },
+ {
+  "key": "4175e44b",
+  "pack": "bilgi",
+  "text": "Mısır"
+ },
+ {
+  "key": "13ba2129",
+  "pack": "bilgi",
+  "text": "Yemen"
+ },
+ {
+  "key": "a4c4f2f1",
+  "pack": "bilgi",
+  "text": "Bedir Savaşı hicretin kaçıncı yılında oldu?"
+ },
+ {
+  "key": "a3f2bc21",
+  "pack": "bilgi",
+  "text": "2."
+ },
+ {
+  "key": "a1e16fda",
+  "pack": "bilgi",
+  "text": "5."
+ },
+ {
+  "key": "8401944b",
+  "pack": "bilgi",
+  "text": "8."
+ },
+ {
+  "key": "e66a350b",
+  "pack": "bilgi",
+  "text": "Mekke'nin fethi hicretin kaçıncı yılında oldu?"
+ },
+ {
+  "key": "7f3638fb",
+  "pack": "bilgi",
+  "text": "11."
+ },
+ {
+  "key": "45db713c",
+  "pack": "bilgi",
+  "text": "Ey iman edenler! Oruç size farz kılındı ayeti hangi surededir?"
+ },
+ {
+  "key": "0dd4af82",
+  "pack": "bilgi",
+  "text": "Âl-i İmrân"
+ },
+ {
+  "key": "ecbdee82",
+  "pack": "bilgi",
+  "text": "Mâide"
+ },
+ {
+  "key": "e62ff9c5",
+  "pack": "bilgi",
+  "text": "Bakara Suresi, 183. ayet."
+ },
+ {
+  "key": "b631aebd",
+  "pack": "bilgi",
+  "text": "Lokmân Suresi'nde Lokmân oğluna ilk olarak ne öğüt verir?"
+ },
+ {
+  "key": "38adb4a0",
+  "pack": "bilgi",
+  "text": "Allah'a ortak koşmamasını"
+ },
+ {
+  "key": "e768121c",
+  "pack": "bilgi",
+  "text": "Zengin olmasını"
+ },
+ {
+  "key": "8357a401",
+  "pack": "bilgi",
+  "text": "Ünlü olmasını"
+ },
+ {
+  "key": "495fe766",
+  "pack": "bilgi",
+  "text": "Lokmân Suresi, 13. ayet."
+ },
+ {
+  "key": "1c36d097",
+  "pack": "bilgi",
+  "text": "Peygamberimiz Vedâ Hutbesi'ni nerede okudu?"
+ },
+ {
+  "key": "aa44fafe",
+  "pack": "bilgi",
+  "text": "Arafat'ta"
+ },
+ {
+  "key": "502546db",
+  "pack": "bilgi",
+  "text": "Bedir'de"
+ },
+ {
+  "key": "4b2e895a",
+  "pack": "bilgi",
+  "text": "Tâif'te"
+ },
+ {
+  "key": "ffc928f0",
+  "pack": "bilgi",
+  "text": "Hazreti Ebû Bekir'in lakabı nedir?"
+ },
+ {
+  "key": "d35c6260",
+  "pack": "bilgi",
+  "text": "Seyfullah"
+ },
+ {
+  "key": "bcb9b389",
+  "pack": "bilgi",
+  "text": "Hazreti Ömer'in lakabı nedir?"
+ },
+ {
+  "key": "f451b363",
+  "pack": "bilgi",
+  "text": "Zinnûreyn"
+ },
+ {
+  "key": "8e4cca85",
+  "pack": "bilgi",
+  "text": "Kur'an-ı Kerim'i ilk kez bir mushaf hâlinde toplatan halife kimdir?"
+ },
+ {
+  "key": "69554e9f",
+  "pack": "bilgi",
+  "text": "Hazreti Ebû Bekir"
+ },
+ {
+  "key": "5b8f4553",
+  "pack": "bilgi",
+  "text": "Hazreti Osman döneminde ise mushaf çoğaltılıp merkezlere gönderildi."
+ },
+ {
+  "key": "b0d73397",
+  "pack": "bilgi",
+  "text": "Şüphesiz zorlukla beraber bir kolaylık vardır ayeti hangi surededir?"
+ },
+ {
+  "key": "a66722bd",
+  "pack": "bilgi",
+  "text": "İnşirâh"
+ },
+ {
+  "key": "b3a2db04",
+  "pack": "bilgi",
+  "text": "Duhâ"
+ },
+ {
+  "key": "d9262098",
+  "pack": "bilgi",
+  "text": "İnşirâh Suresi, 5-6. ayetler."
+ },
+ {
+  "key": "1b15974f",
+  "pack": "bilgi",
+  "text": "Hazreti Musa'nın sabrı öğrendiği yolculuğun kıssası hangi surededir?"
+ },
+ {
+  "key": "ec74b7d9",
+  "pack": "bilgi",
+  "text": "Tâhâ"
+ },
+ {
+  "key": "d62e3d02",
+  "pack": "bilgi",
+  "text": "Kasas"
+ },
+ {
+  "key": "48e9d835",
+  "pack": "bilgi",
+  "text": "Kehf Suresi, 60-82. ayetler."
+ },
+ {
+  "key": "b1aaaa15",
+  "pack": "bilgi",
+  "text": "Sübhâne Rabbiye'l-azîm namazın hangi hâlinde okunur?"
+ },
+ {
+  "key": "53cca25a",
+  "pack": "bilgi",
+  "text": "Rükûda"
+ },
+ {
+  "key": "ac1c9d02",
+  "pack": "bilgi",
+  "text": "Secdede"
+ },
+ {
+  "key": "9a17ed0a",
+  "pack": "bilgi",
+  "text": "Oturuşta"
+ },
+ {
+  "key": "8fbba844",
+  "pack": "bilgi",
+  "text": "Secdede Sübhâne Rabbiye'l-a'lâ okunur."
+ },
+ {
+  "key": "2829b889",
+  "pack": "bilgi",
+  "text": "Hicri takvimin ilk ayı hangisidir?"
+ },
+ {
+  "key": "ed8bef54",
+  "pack": "bilgi",
+  "text": "Zilhicce"
+ },
+ {
+  "key": "366e74ba",
+  "pack": "bilgi",
+  "text": "Medine'de Muhacirler ile Ensar arasında kurulan kardeşliğe ne ad verilir?"
+ },
+ {
+  "key": "4abea2c3",
+  "pack": "bilgi",
+  "text": "Muâhât"
+ },
+ {
+  "key": "5da5586a",
+  "pack": "bilgi",
+  "text": "Hilfü'l-fudûl"
+ },
+ {
+  "key": "c6c86021",
+  "pack": "bilgi",
+  "text": "Bey'at"
+ },
+ {
   "key": "611f5008",
   "pack": "durum",
   "text": "Doğum gününde istediğin oyuncak yerine kocaman bir çorap paketi geldi! Ne yaparsın, ne dersin?"
@@ -2793,6 +7163,36 @@
   "key": "b3dae3bf",
   "pack": "durum",
   "text": "Emeğe teşekkür etmek çok kıymetlidir. Hediyenin arkasındaki sevgiyi görmek de şükürdür."
+ },
+ {
+  "key": "30f63771",
+  "pack": "durum",
+  "text": "Kahvaltıda en sevmediğin peynir var, en sevdiğin reçel de bitmiş. Ne dersin?"
+ },
+ {
+  "key": "83a29327",
+  "pack": "durum",
+  "text": "Sofradaki nimetleri görüp Elhamdülillah demek. Peygamberimiz hiçbir yemeği ayıplamazdı."
+ },
+ {
+  "key": "d526ff95",
+  "pack": "durum",
+  "text": "Dünyada birçok çocuğun temiz suya ulaşmak için kilometrelerce yürüdüğünü öğrendin. Musluğu açınca ne düşünürsün?"
+ },
+ {
+  "key": "bbbe0532",
+  "pack": "durum",
+  "text": "Kolayca ulaştığımız suyun büyük bir nimet olduğunu fark edip şükretmek ve israf etmemek."
+ },
+ {
+  "key": "81c46d01",
+  "pack": "durum",
+  "text": "Yeni taşındığınız ev eskisinden küçük; odanı kardeşinle paylaşacaksın. Ne dersin?"
+ },
+ {
+  "key": "4ee6f01d",
+  "pack": "durum",
+  "text": "Sıcak bir evimiz ve ailemiz olduğu için şükretmek. Kardeşle oda paylaşmak da güzel anılar demektir."
  },
  {
   "key": "a7eeae70",
@@ -2865,6 +7265,36 @@
   "text": "Kardeşine sabır göstermek, ona bir oyun önermek ya da ilahi söylemek yolculuğu güzelleştirir."
  },
  {
+  "key": "c7f4c5c5",
+  "pack": "durum",
+  "text": "Bin parçalık yapbozun yarısındasın ve bir parça kayıp. Ne yaparsın?"
+ },
+ {
+  "key": "7dfe408d",
+  "pack": "durum",
+  "text": "Pes etmeden aramak ya da biraz ara verip sonra devam etmek sabırdır."
+ },
+ {
+  "key": "c957d9c9",
+  "pack": "durum",
+  "text": "Hastalandın, bir hafta dışarı çıkamayacaksın. Ne yaparsın?"
+ },
+ {
+  "key": "5338c036",
+  "pack": "durum",
+  "text": "Hastalıkta sabretmek, dua etmek ve Geçmiş olsun diyenlere teşekkür etmek güzeldir."
+ },
+ {
+  "key": "c19f2e26",
+  "pack": "durum",
+  "text": "Ektiğin tohum bir haftadır filiz vermedi. Ne yaparsın?"
+ },
+ {
+  "key": "3dabe8d3",
+  "pack": "durum",
+  "text": "Her şeyin bir vakti var. Sulamaya devam etmek sabırdır."
+ },
+ {
   "key": "6a3d2f27",
   "pack": "durum",
   "text": "Sınıfa yeni gelen bir öğrenci teneffüste tek başına duruyor. Ne yaparsın?"
@@ -2935,6 +7365,36 @@
   "text": "Büyüklere yardım etmek, merhametin en güzel hâllerinden biridir."
  },
  {
+  "key": "9e90064e",
+  "pack": "durum",
+  "text": "Komşunuz yaşlı amca hasta ve evden çıkamıyor. Ne yaparsın?"
+ },
+ {
+  "key": "a6c462f1",
+  "pack": "durum",
+  "text": "Ona yemek götürmek ve hâlini sormak merhamettir. Hasta ziyareti çok sevaplı bir iştir."
+ },
+ {
+  "key": "1492f219",
+  "pack": "durum",
+  "text": "Otobüste yaşlı bir teyze ayakta kaldı, sen oturuyorsun. Ne yaparsın?"
+ },
+ {
+  "key": "cf6f306b",
+  "pack": "durum",
+  "text": "Yerini vermek merhametin ve saygının güzel bir örneğidir."
+ },
+ {
+  "key": "d375820a",
+  "pack": "durum",
+  "text": "Arkadaşların bir köpeğe taş atıyor. Ne yaparsın?"
+ },
+ {
+  "key": "56be5bb2",
+  "pack": "durum",
+  "text": "Onları nazikçe durdurmak. Hayvanlara eziyet etmek günahtır, onlara iyilik etmek sevaptır."
+ },
+ {
   "key": "b73edbcf",
   "pack": "durum",
   "text": "Topla oynarken vazoyu kırdın ve kimse görmedi. Annen Bunu kim kırdı? diye soruyor. Ne dersin?"
@@ -2993,6 +7453,36 @@
   "key": "65732962",
   "pack": "durum",
   "text": "Kardeşini gizlice suçlamak yerine, onu doğruyu kendisinin söylemesi için cesaretlendirebilirsin."
+ },
+ {
+  "key": "68a80e61",
+  "pack": "durum",
+  "text": "Öğretmen sınavını yanlışlıkla fazla puanla okumuş. Ne yaparsın?"
+ },
+ {
+  "key": "8285a37c",
+  "pack": "durum",
+  "text": "Öğretmene söylemek. Doğruluk iyiliğe götürür."
+ },
+ {
+  "key": "90453f8f",
+  "pack": "durum",
+  "text": "Arkadaşın Annene oyun oynadığımızı söyleme diyor. Ne yaparsın?"
+ },
+ {
+  "key": "f4554908",
+  "pack": "durum",
+  "text": "Anne babaya karşı dürüst olmak. Gizli kapaklı işler kalbi huzursuz eder."
+ },
+ {
+  "key": "de45ed3e",
+  "pack": "durum",
+  "text": "Okula geç kaldın; öğretmen sebebini soruyor ama aslında uyuya kaldın. Ne dersin?"
+ },
+ {
+  "key": "cd3605da",
+  "pack": "durum",
+  "text": "Doğruyu söyleyip özür dilemek. Bahane uydurmak yalan olur."
  },
  {
   "key": "bac62028",
@@ -3055,6 +7545,36 @@
   "text": "Başkasını kendine tercih etmeye îsâr denir. Kur'an'da Medineli Ensar bu güzel ahlakla övülür."
  },
  {
+  "key": "22863cdd",
+  "pack": "durum",
+  "text": "Arkadaşın dersi anlamadı, sen anladın. Ne yaparsın?"
+ },
+ {
+  "key": "487b6b19",
+  "pack": "durum",
+  "text": "Bildiğini öğretmek de bir paylaşmaktır."
+ },
+ {
+  "key": "1af9996a",
+  "pack": "durum",
+  "text": "Kullanmadığın oyuncaklar dolapta yıllardır duruyor. Ne yaparsın?"
+ },
+ {
+  "key": "0d8f59a9",
+  "pack": "durum",
+  "text": "İhtiyacı olan çocuklarla paylaşmak oyuncaklara yeniden hayat verir."
+ },
+ {
+  "key": "f20d6ca4",
+  "pack": "durum",
+  "text": "Bahçenizdeki ağaç bu yıl çok meyve verdi. Ne yaparsınız?"
+ },
+ {
+  "key": "1cf2a9c4",
+  "pack": "durum",
+  "text": "Komşulara ve akrabalara ikram etmek. Paylaşılan nimet bereketlenir."
+ },
+ {
   "key": "d1d153b7",
   "pack": "durum",
   "text": "Annen yorgun gelmiş, sen de çizgi film izliyorsun. Seni sofrayı kurmaya çağırıyor. Ne yaparsın?"
@@ -3115,6 +7635,36 @@
   "text": "Peygamberimiz çocuklarla ilgilenir, torunlarını sırtına alıp onlarla oynardı."
  },
  {
+  "key": "6e8a09b1",
+  "pack": "durum",
+  "text": "Baban seninle konuşurken sen tabletle oynuyorsun. Ne yaparsın?"
+ },
+ {
+  "key": "311267c6",
+  "pack": "durum",
+  "text": "Tableti bırakıp yüzüne bakarak dinlemek anne babaya saygıdır."
+ },
+ {
+  "key": "a8155707",
+  "pack": "durum",
+  "text": "Annen Odanı toplar mısın? dedi, sen de Sonra dedin. Şimdi ne yaparsın?"
+ },
+ {
+  "key": "e835a136",
+  "pack": "durum",
+  "text": "Hemen Peki deyip yardım etmek. Kur'an anne babaya öf bile denmemesini öğütler."
+ },
+ {
+  "key": "c1cd252f",
+  "pack": "durum",
+  "text": "Annen ve baban misafirle konuşuyor, sen sürekli araya giriyorsun. Ne yaparsın?"
+ },
+ {
+  "key": "b0d9d1ed",
+  "pack": "durum",
+  "text": "Sözlerinin bitmesini bekleyip sonra konuşmak. Büyükleri dinlemek saygıdır."
+ },
+ {
   "key": "0d10889d",
   "pack": "durum",
   "text": "Parkta oynadın, ellerin çamur içinde ve çok acıktın. Ne yaparsın?"
@@ -3173,6 +7723,36 @@
   "key": "8268324a",
   "pack": "durum",
   "text": "Ortak alanları temiz tutmak hepimizin görevidir. Öğretmene güzel bir dille haber vermek de bir çözümdür."
+ },
+ {
+  "key": "d77259b2",
+  "pack": "durum",
+  "text": "Parkta çikolatanı yedin ama etrafta çöp kutusu yok. Ne yaparsın?"
+ },
+ {
+  "key": "7557149e",
+  "pack": "durum",
+  "text": "Ambalajı cebine koyup çöp kutusu bulunca atmak temizliktir."
+ },
+ {
+  "key": "d9b089f2",
+  "pack": "durum",
+  "text": "Futboldan ter içinde geldin, hemen yemeğe oturmak istiyorsun. Ne yaparsın?"
+ },
+ {
+  "key": "4b314f19",
+  "pack": "durum",
+  "text": "Önce ellerini yıkayıp temizlenmek hem sağlık hem güzel bir adaptır."
+ },
+ {
+  "key": "46d1f03b",
+  "pack": "durum",
+  "text": "Kıyafetlerini yere attın, annen topluyor. Ne yaparsın?"
+ },
+ {
+  "key": "83261cb5",
+  "pack": "durum",
+  "text": "Kirlileri sepete, temizleri dolaba koymak hem temizlik hem de anneye yardımdır."
  },
  {
   "key": "d0881aba",
@@ -3655,9 +8235,9 @@
   "text": "Kur'an'da adı geçen hayvanları sayın!"
  },
  {
-  "key": "2ba893a6",
+  "key": "8125eb8d",
   "pack": "oyun",
-  "text": "Hazreti Muhammed'in (sallallahu aleyhi ve sellem) aile fertlerinin isimlerini sayın!"
+  "text": "Hazreti Muhammed'in aile fertlerinin isimlerini sayın!"
  },
  {
   "key": "3ef86af3",
@@ -3735,173 +8315,318 @@
   "text": "Özür dilemenin ve teşekkür etmenin yollarını sayın!"
  },
  {
-  "key": "536f8f64",
+  "key": "3b9261a0",
   "pack": "oyun",
-  "text": "Kur'an-ı Kerim'de 114 sure vardır.,"
+  "text": "Kur'an-ı Kerim'de 114 sure vardır."
  },
  {
-  "key": "509236dd",
+  "key": "0ee81d4b",
   "pack": "oyun",
-  "text": "Hazreti Yunus'u bir kedi yuttu.,Hazreti Yunus'u büyük bir balık yuttu."
+  "text": "Hazreti Yunus'u bir kedi yuttu."
  },
  {
-  "key": "65da9a76",
+  "key": "badff4fd",
   "pack": "oyun",
-  "text": "Günde 5 vakit namaz kılınır.,"
+  "text": "Hazreti Yunus'u büyük bir balık yuttu."
  },
  {
-  "key": "ebcf1a0b",
+  "key": "4a4add5e",
   "pack": "oyun",
-  "text": "Ramazan Bayramı'ndan önce bir ay oruç tutulur.,"
+  "text": "Günde 5 vakit namaz kılınır."
  },
  {
-  "key": "0b2bcc64",
+  "key": "ef03b085",
   "pack": "oyun",
-  "text": "Peygamberimiz Medine'de doğdu.,Peygamberimiz Mekke'de doğdu, Medine'ye hicret etti."
+  "text": "Ramazan Bayramı'ndan önce bir ay oruç tutulur."
  },
  {
-  "key": "003d8f42",
+  "key": "b3aa5e27",
   "pack": "oyun",
-  "text": "Hapşırınca Elhamdülillah denir.,"
+  "text": "Peygamberimiz Medine'de doğdu."
  },
  {
-  "key": "c041c77e",
+  "key": "702331c8",
   "pack": "oyun",
-  "text": "Yemeğe sol elle başlanır.,Yemek sağ elle yenir."
+  "text": "Peygamberimiz Mekke'de doğdu, Medine'ye hicret etti."
  },
  {
-  "key": "6d3cc07c",
+  "key": "758b44da",
   "pack": "oyun",
-  "text": "Kâbe Medine'dedir.,Kâbe Mekke'dedir."
+  "text": "Hapşırınca Elhamdülillah denir."
  },
  {
-  "key": "f4fffb40",
+  "key": "05d3b6cf",
   "pack": "oyun",
-  "text": "Hazreti Musa'nın asası yılana dönüştü.,"
+  "text": "Yemeğe sol elle başlanır."
  },
  {
-  "key": "6af8ae94",
+  "key": "63cb172a",
   "pack": "oyun",
-  "text": "Temizlik imanın yarısıdır.,"
+  "text": "Yemek sağ elle yenir."
  },
  {
-  "key": "7b792071",
+  "key": "068d131c",
   "pack": "oyun",
-  "text": "Kur'an'ın ilk suresi İhlâs'tır.,İlk sure Fâtiha'dır."
+  "text": "Kâbe Medine'dedir."
  },
  {
-  "key": "c38f0bab",
+  "key": "02d959cf",
   "pack": "oyun",
-  "text": "Gülümsemek de sadakadır.,"
+  "text": "Kâbe Mekke'dedir."
  },
  {
-  "key": "c7e7b3af",
+  "key": "b0ba1fec",
   "pack": "oyun",
-  "text": "Hazreti İbrahim'i ateş yaktı.,Allah'ın emriyle ateş ona serin ve esenlik oldu."
+  "text": "Hazreti Musa'nın asası yılana dönüştü."
  },
  {
-  "key": "f4f906b7",
+  "key": "d92103b0",
   "pack": "oyun",
-  "text": "Kur'an'da adı karınca olan bir sure vardır.,Neml Suresi, karınca demektir."
+  "text": "Temizlik imanın yarısıdır."
  },
  {
-  "key": "463df0ed",
+  "key": "63db5b2d",
   "pack": "oyun",
-  "text": "Hüdhüd bir balıktır.,Hüdhüd, Hazreti Süleyman'a haber getiren bir kuştur."
+  "text": "Mushaf'ın ilk suresi İhlâs'tır."
  },
  {
-  "key": "ebead681",
+  "key": "ac501e89",
   "pack": "oyun",
-  "text": "Hazreti Meryem'in adı Kur'an'da geçer.,"
+  "text": "Mushaf'ın ilk suresi Fâtiha'dır. İlk inen sure ise Alak Suresi'dir."
  },
  {
-  "key": "3a5f79bf",
+  "key": "e9e97ca5",
   "pack": "oyun",
-  "text": "Akşam ezanı okununca iftar açılır.,"
+  "text": "Gülümsemek de sadakadır."
  },
  {
-  "key": "694fcd92",
+  "key": "82ba9cd4",
   "pack": "oyun",
-  "text": "Komşuya iyilik yapmak önemli değildir.,Peygamberimiz komşu hakkı üzerinde çok durmuştur."
+  "text": "Hazreti İbrahim'i ateş yaktı."
  },
  {
-  "key": "9a0c54c7",
+  "key": "7cd019b6",
   "pack": "oyun",
-  "text": "Peygamberimizin ilk eşi Hazreti Hatice'dir.,"
+  "text": "Allah'ın emriyle ateş ona serin ve esenlik oldu."
  },
  {
-  "key": "5d94a721",
+  "key": "238c7e60",
   "pack": "oyun",
-  "text": "Hazreti Nuh büyük bir gemi yaptı.,"
+  "text": "Kur'an'da adı karınca olan bir sure vardır."
  },
  {
-  "key": "e2fa90da",
+  "key": "dda42576",
   "pack": "oyun",
-  "text": "Abdestte ayaklar en başta yıkanır.,Ayaklar en son yıkanır."
+  "text": "Neml Suresi, karınca demektir."
  },
  {
-  "key": "3f35aa18",
+  "key": "b7584d28",
   "pack": "oyun",
-  "text": "Bir hayvana su vermek sevaptır.,"
+  "text": "Hüdhüd bir balıktır."
  },
  {
-  "key": "49e1e573",
+  "key": "90dae774",
   "pack": "oyun",
-  "text": "Ezanı ilk okuyan sahabi Hazreti Bilâl'dir.,"
+  "text": "Hüdhüd, Hazreti Süleyman'a haber getiren bir kuştur."
  },
  {
-  "key": "80668ba2",
+  "key": "a3c62437",
   "pack": "oyun",
-  "text": "Ramazan ayı yılda iki kez gelir.,Ramazan yılda bir kez gelir."
+  "text": "Hazreti Meryem'in adı Kur'an'da geçer."
  },
  {
-  "key": "0d92b966",
+  "key": "6f897289",
   "pack": "oyun",
-  "text": "Ayaklar en son yıkanır.,Ağız çalkalanır, burna su verilir.,Baş, ıslak elle mesh edilir."
+  "text": "Akşam ezanı okununca iftar açılır."
  },
  {
-  "key": "3f7e2032",
+  "key": "54ffba73",
   "pack": "oyun",
-  "text": "Yemeğe Bismillah diyerek başlanır.,Yemek sağ elle yenir.,İsraf etmeyiz; tabağa yiyebileceğimiz kadar alırız."
+  "text": "Komşuya iyilik yapmak önemli değildir."
  },
  {
-  "key": "b211c152",
+  "key": "971df6ba",
   "pack": "oyun",
-  "text": "Eve girerken Selâmün aleyküm denir.,Ayakkabılar kapıda çıkarılır, ev temiz tutulur.,Kapı yavaşça kapatılır, kimse rahatsız edilmez."
+  "text": "Peygamberimiz komşu hakkı üzerinde çok durmuştur."
  },
  {
-  "key": "a7b784e5",
+  "key": "68403051",
   "pack": "oyun",
-  "text": "Hapşıran Elhamdülillah der.,Duyan Yerhamükellah (Allah sana rahmet etsin) der.,Hapşıran da Yehdînâ ve yehdîkümullah (Allah bize ve size hidayet versin) diye karşılık verir."
+  "text": "Peygamberimizin ilk eşi Hazreti Hatice'dir."
  },
  {
-  "key": "36744220",
+  "key": "d281f4d7",
   "pack": "oyun",
-  "text": "Misafir ayağa kalkılarak, güler yüzle karşılanır.,Hoş geldin denir, hâli hatırı sorulur.,Misafire ikram edilir."
+  "text": "Hazreti Nuh büyük bir gemi yaptı."
  },
  {
-  "key": "fc696472",
+  "key": "9890b5fd",
   "pack": "oyun",
-  "text": "Uyumadan önce dua edilir: Bismikellâhümme emûtü ve ahyâ.,Sünnet olan, sağ tarafa yatmaktır.,Abdestli yatmak güzel bir sünnettir."
+  "text": "Abdestte ayaklar en başta yıkanır."
  },
  {
-  "key": "eb12db29",
+  "key": "1a700500",
   "pack": "oyun",
-  "text": "Hediye verene teşekkür edilir.,Hediye ayıplanmaz; güzel bir söz söylenir.,Peygamberimiz Hediyeleşin, birbirinizi sevin buyurdu."
+  "text": "Ayaklar en son yıkanır."
  },
  {
-  "key": "ef2390cc",
+  "key": "254c5ca4",
   "pack": "oyun",
-  "text": "Su sağ elle içilir.,Oturarak ve üç nefeste içmek sünnettir.,Başlarken Bismillah, bitince Elhamdülillah denir."
+  "text": "Bir hayvana su vermek sevaptır."
  },
  {
-  "key": "63b8c551",
+  "key": "5dcc788d",
   "pack": "oyun",
-  "text": "Konuşmaya selamla başlanır.,Karşımızdakini sözünü kesmeden dinleriz.,Sesimizi yumuşak tutarız."
+  "text": "Ezanı ilk okuyan sahabi Hazreti Bilâl'dir."
  },
  {
-  "key": "7e49eee8",
+  "key": "89de9545",
   "pack": "oyun",
-  "text": "Camiye sağ ayakla girilir.,Camide sessiz ve sakin olunur.,Girerken dua edilir; vakit uygunsa iki rekât tahiyyetü'l-mescid namazı kılınır."
+  "text": "Ramazan ayı yılda iki kez gelir."
+ },
+ {
+  "key": "455dcb8c",
+  "pack": "oyun",
+  "text": "Ramazan yılda bir kez gelir."
+ },
+ {
+  "key": "0acde925",
+  "pack": "oyun",
+  "text": "Ağız çalkalanır, burna su verilir."
+ },
+ {
+  "key": "5c18227f",
+  "pack": "oyun",
+  "text": "Baş, ıslak elle mesh edilir."
+ },
+ {
+  "key": "ae8b470d",
+  "pack": "oyun",
+  "text": "Yemeğe Bismillah diyerek başlanır."
+ },
+ {
+  "key": "570e3c4d",
+  "pack": "oyun",
+  "text": "İsraf etmeyiz; tabağa yiyebileceğimiz kadar alırız."
+ },
+ {
+  "key": "4f030f5c",
+  "pack": "oyun",
+  "text": "Eve girerken Selâmün aleyküm denir."
+ },
+ {
+  "key": "45b2de3e",
+  "pack": "oyun",
+  "text": "Ayakkabılar kapının önüne düzgünce dizilir."
+ },
+ {
+  "key": "65c61df2",
+  "pack": "oyun",
+  "text": "Kapı yavaşça kapatılır, kimse rahatsız edilmez."
+ },
+ {
+  "key": "c1aea42f",
+  "pack": "oyun",
+  "text": "Hapşıran Elhamdülillah der."
+ },
+ {
+  "key": "01d6c32a",
+  "pack": "oyun",
+  "text": "Duyan Yerhamükellah (Allah sana rahmet etsin) der."
+ },
+ {
+  "key": "a95dc7f8",
+  "pack": "oyun",
+  "text": "Hapşıran da Yehdînâ ve yehdîkümullah (Allah bize ve size hidayet versin) diye karşılık verir."
+ },
+ {
+  "key": "154c981c",
+  "pack": "oyun",
+  "text": "Misafir ayağa kalkılarak, güler yüzle karşılanır."
+ },
+ {
+  "key": "849aff92",
+  "pack": "oyun",
+  "text": "Hoş geldin denir, hâli hatırı sorulur."
+ },
+ {
+  "key": "87ce6704",
+  "pack": "oyun",
+  "text": "Misafire ikram edilir."
+ },
+ {
+  "key": "7a31c391",
+  "pack": "oyun",
+  "text": "Uyumadan önce dua edilir: Bismikellâhümme emûtü ve ahyâ."
+ },
+ {
+  "key": "a2c38525",
+  "pack": "oyun",
+  "text": "Sünnet olan, sağ tarafa yatmaktır."
+ },
+ {
+  "key": "98c0a26e",
+  "pack": "oyun",
+  "text": "Abdestli yatmak güzel bir sünnettir."
+ },
+ {
+  "key": "e45dd7b0",
+  "pack": "oyun",
+  "text": "Hediye verene teşekkür edilir."
+ },
+ {
+  "key": "9089363c",
+  "pack": "oyun",
+  "text": "Hediye ayıplanmaz; güzel bir söz söylenir."
+ },
+ {
+  "key": "71ac5fa3",
+  "pack": "oyun",
+  "text": "Peygamberimiz Hediyeleşin, birbirinizi sevin buyurdu."
+ },
+ {
+  "key": "4eabdaea",
+  "pack": "oyun",
+  "text": "Su sağ elle içilir."
+ },
+ {
+  "key": "aae57bb2",
+  "pack": "oyun",
+  "text": "Oturarak ve üç nefeste içmek sünnettir."
+ },
+ {
+  "key": "35eb43bc",
+  "pack": "oyun",
+  "text": "Başlarken Bismillah, bitince Elhamdülillah denir."
+ },
+ {
+  "key": "736d3ac6",
+  "pack": "oyun",
+  "text": "Konuşmaya selamla başlanır."
+ },
+ {
+  "key": "f5f15a79",
+  "pack": "oyun",
+  "text": "Karşımızdakinin sözünü kesmeden dinleriz."
+ },
+ {
+  "key": "70842058",
+  "pack": "oyun",
+  "text": "Sesimizi yumuşak tutarız."
+ },
+ {
+  "key": "e364acf5",
+  "pack": "oyun",
+  "text": "Camiye sağ ayakla girilir."
+ },
+ {
+  "key": "525eb5a7",
+  "pack": "oyun",
+  "text": "Camide sessiz ve sakin olunur."
+ },
+ {
+  "key": "e5d728d6",
+  "pack": "oyun",
+  "text": "Girerken dua edilir; vakit uygunsa iki rekât tahiyyetü'l-mescid namazı kılınır."
  }
 ]

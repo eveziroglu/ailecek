@@ -10,7 +10,7 @@ Hüdhüd'ün sesi varsayılan olarak tatlı bir **küçük kız** tonundadır. U
 
 ## Nasıl oynanır?
 
-1. **Aile kurulumu:** İsimler, yaş aralıkları (3-5, 6-8, 9-12, 13-17, yetişkin) ve simgeler girilir. Aile ekranı ana sayfadaki **Aileyi düzenle** düğmesinden ve Ayarlar › Aile'den her zaman açılır: kişi eklenir, aileden çıkarılır (onaylı), isim, yaş, simge ve kuş değiştirilir. İsim değişince kuş, görev ve iyilik kayıtları yeni isme taşınır.
+1. **Aile kurulumu:** İsimler, yaş aralıkları (3-5, 6-8, 9-12, 13-17, yetişkin) ve simgeler girilir. Aile ekranı Ailemiz sekmesindeki **Aileyi düzenle** düğmesinden ve Ayarlar › Aile'den her zaman açılır: kişi eklenir, aileden çıkarılır (onaylı), isim, yaş, simge ve kuş değiştirilir. İsim değişince kuş, görev ve iyilik kayıtları yeni isme taşınır.
 2. **Tema seçimi:** Şükür, Sabır, Merhamet, Doğruluk, Paylaşmak, Anne Baba, Temizlik ya da rastgele bir tema seçen Sürpriz Gece.
 3. **Turlar:** Sırası gelen **oyun çarkını** çevirir. Çark, yaşına uygun bir mini oyun seçer. Her dört turda bir herkesin katıldığı hareketli bir grup oyunu gelir. Doğru cevaplar ve güzel davranışlar ailenin ortak **bahçesine fidan** diker. Rekabet yoktur, aile tek takımdır.
 4. **Derinlik anı:** Temayla ilgili bir ayet ve hadis, bir sohbet sorusu ve haftalık aile görevi.
@@ -38,7 +38,19 @@ Hüdhüd'ün sesi varsayılan olarak tatlı bir **küçük kız** tonundadır. U
 
 ## Ana sayfa ve gece süresi
 
-- **Ana sayfa sadedir:** Oyun Gecesini Başlat, aile şeridi, (varsa) İyilik Haftası, açık sezonların her biri için tek satır (Ailemizin Yolculuğu, Kuşların Yolculuğu, Kalp Bahçesi) ve Ailemiz kartı. Nar ağacı, bahçe, Hazine Kartları, rozetler, geri bildirim ve ebeveyn bilgileri **Ailemiz** sayfasındadır (`#ailemiz`).
+- **Ana sayfa tek bir işe odaklıdır:** Vitrinde yalnızca “Oyun gecesi başlat” (yarım gece varsa “Geceye devam et”) vardır. Altında Hızlı Oyun, süren İyilik Haftası, özel gün, günün sorusu ve Kâinat Kitabı tek satırlık kartlardır.
+- **Alt menü:** Oyna, Yolculuk (harita ve öteki sezonlar), İyilik (hafta, nar ağacı, defter) ve Ailemiz. Oyun sırasında gizlenir.
+- **Görsel dünya:** `sahne.js` günün vaktine göre değişen ana sahneyi, resimli haritaları, aile seviyesini, seyircileri, sahne geçişini ve ortam sesini içerir. Metindeki simgeler ekrana gelirken `resim/` klasöründeki üç boyutlu resimlere döner. Yeni bir simge ekleyince `python3 resim-hazirla.py <assets klasörü>` çalıştırın; resmi olmayan simge olduğu gibi görünür.
+- **Bahçemizin resmi:** `SAHNE.bahceKarti()` ailenin bahçesini 1080x1350 bir resme çevirir (isim içermez). Ailemiz sekmesinden ve gece sonundan paylaşılır.
+- **Geri:** Her iç ekranda sol üstte geri düğmesi vardır; telefonun geri tuşu da aynı işi yapar. Oyun sırasında geri tuşu önce **Mola**'yı açar, ikinci basış geceyi saklayıp ana sayfaya döner. Bu katman `akis.js` içindedir; yeni bir ekran eklerken `YERLER` tablosuna yazıp render'dan önce `AKIS.yer("ad")` çağırın.
+- **Mola:** Süre ve zamanlayıcılar durur. Oyunun nasıl oynandığı, “Başka oyun”, “Bu turu geç”, ses düğmeleri, sohbete geçme ve kaydedip çıkma buradadır.
+- **Yarım kalan gece:** Her turun başında saklanır (`ailecek:gece`), 18 saat boyunca kaldığı yerden sürdürülür.
+- **Bu gece kimler var?** Gecenin başında o akşam olmayanlar çıkarılır; aile listesi değişmez.
+- **Hızlı Oyun:** Tek bir oyun seçilir; herkes bir tur (ya da ailece tek tur) oynar. Yolculuğa yıldız yazmaz, fidan ve Hazine Kartı kazandırır.
+- **İlk karşılaşma:** Bir oyun ilk kez geldiğinde iki üç adımda anlatılır, sonra yalnızca kısa özeti görünür.
+- **Gecenin unvanları:** Gece sonunda herkes oynadığı oyunlara göre bir unvan alır; sıralama ve kaybeden yoktur.
+- **Yedek:** Ayarlar › Büyükler için: aile bilgileri tek dosyaya kaydedilir ve yeni telefonda geri yüklenir.
+- **Büyük yazı:** Ayarlar'dan açılır.
 - **Gece süresi:** Gecenin başlangıç kartında seçilir ve hatırlanır. **Kısa** 6 tur (yaklaşık 15 dakika), **Tam** aile büyüklüğüne göre 6-12 tur (yaklaşık 40 dakika), **Sakin** 6 tur ve yatmadan önce içindir: Ses Taklidi, Hayvan Yürüyüşü, Kalk-Otur ve Hızlı Tur çıkmaz; hikâye ve sakin oyunlar ağırlıklıdır.
 
 ## Aile kartları, günün sorusu, özel günler ve haftalık özet
@@ -109,7 +121,7 @@ Hüdhüd'ün sesi, cihaz seslerinin yerine **yapay zekâ ile üretilmiş, neşel
 
 - Oyunun söyleyebileceği tüm sabit cümleler (yaklaşık 780 cümle, 46.000 karakter) sayfanın kendi `allSpeechLines()` fonksiyonundan alınır; ekrandaki metinle ses her zaman eşleşir.
 - İsim ve sayı içeren cümleler önceden üretilemez. Yapay zekâ sesinde bunların isimsiz karşılığı okunur ("Sıra Zeynep'te!" yerine "Sıra sende!"); isim ekranda görünür.
-- Ayarlardan **Yapay zekâ sesi** ile **Cihaz sesi** arasında geçiş yapılabilir. Yapay zekâ sesi henüz üretilmemişse Hüdhüd sessiz kalır.
+- Ayarlardan **Yapay zekâ sesi** ile **Cihaz sesi** arasında geçiş yapılabilir. Bir yapay zekâ sesi, cümlelerin en az %90'ı üretilince kullanılır; o zamana kadar Hüdhüd cihazın sesiyle konuşur.
 
 Üretmek için (Node 18+, ffmpeg ve playwright gerekir):
 

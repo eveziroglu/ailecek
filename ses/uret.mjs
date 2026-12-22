@@ -8,14 +8,22 @@
     node ses/uret.mjs uret --saglayici openai       Tüm sesleri üretir, paketler ve ses/ses.json'a ekler
     node ses/uret.mjs uret --saglayici elevenlabs --ses <voice_id>
     node ses/uret.mjs uret --saglayici deneme       Anahtarsız deneme: cümle uzunluğunda bip sesleri (test için)
+    node ses/uret.mjs uret --saglayici gemini --ses Puck --varsayilan
+                                                    Google Gemini TTS ile üretir (Hüdhüd: Puck sesi)
+    node ses/uret.mjs uret --saglayici gemini --ses Puck --sinir 20
+                                                    Yalnızca ilk 20 eksik cümleyi üretir (deneme dinlemesi için)
 
   Seçenekler:
     --ses <ad|id>     OpenAI ses adı (varsayılan coral) veya ElevenLabs voice_id (verilmezse hesabınızdaki en uygun genç kadın/çocuk sesi seçilir)
     --varsayilan      Bu sesi oyunun varsayılan sesi yap
-    --paralel <n>     Aynı anda kaç istek (varsayılan 4)
+    --paralel <n>     Aynı anda kaç istek (varsayılan 4; gemini için 1)
+    --sinir <n>       Bu çalıştırmada en fazla n cümle üret (önbellekteki cümleler sayılmaz)
+    --model <ad>      Gemini TTS modeli (varsayılan gemini-2.5-flash-preview-tts; 3.x TTS modelleri tarifi de
+                      yüksek sesle okuduğu için kullanılmaz)
 
   Anahtarlar:
-    OPENAI_API_KEY veya ELEVENLABS_API_KEY ortam değişkenini tanımlayın.
+    OPENAI_API_KEY, ELEVENLABS_API_KEY veya GEMINI_API_KEY ortam değişkenini tanımlayın.
+    Gemini anahtarı x-goog-api-key başlığıyla gönderilir; bulutta ortam değişkeni (GEMINI_API_KEY) olarak tanımlanır.
 
   Gereksinimler: Node 18+, ffmpeg, playwright (cümle listesi oyun sayfasının kendisinden alınır).
 */
@@ -41,6 +49,12 @@ const OPENAI_TALIMAT = [
   "Ayet, hadis ve dua içeren cümleleri yumuşak, saygılı ve sakin bir sesle oku.",
   "Türkçe telaffuzun kusursuz olsun; Arapça kökenli kelimeleri (Hüdhüd, Elhamdülillah, Selâmün aleyküm, Hazreti) Türkiye'deki gibi doğru söyle."
 ].join(" ");
+
+/* Gemini TTS okuma tarifleri: model, tariften sonra gelen metni okur. Tarif okunmaz, yalnızca tonu belirler. */
+const GEMINI_TARIF = "Çocuklara oyun oynatan neşeli, sıcak bir masalcı gibi, normalden biraz daha yavaş ve tane tane, doğal Türkçeyle oku";
+const GEMINI_TARIF_NAS = "Sakin, ağır ve saygılı bir sesle, acele etmeden, doğal Türkçeyle oku";
+/* Ayet, hadis ve dua içeren cümleler ağır ve saygılı okunur */
+const NAS = /Allah|Rabb|Peygamberimiz|buyurdu|Suresi|ayet|Âmin|dua|Kur'an/i;
 
 const ORNEK_CUMLELER = [
   "Selâmün aleyküm! Ben Hüdhüd. Bu akşam ailecek oynayalım mı?",
@@ -72,13 +86,16 @@ const anahtar = (env, bos) => process.env[env] || bos;   // bulutta vekil gerçe
 async function istek(url, secenek, deneme = 0) {
   const r = await fetch(url, secenek);
   if (r.status === 429 || r.status >= 500) {
+    const govde = r.status === 429 ? await r.clone().text() : "";
+    /* Günlük kota dolduysa yeniden denemenin anlamı yok: dur, kalanı sonraki çalıştırmaya bırak */
+    if (/PerDay/.test(govde)) { const g = /"retryDelay":\s*"(\d+)s"/.exec(govde); throw new Error(`Günlük kota doldu${g ? ` (yaklaşık ${Math.ceil(g[1] / 3600)} saat sonra yenilenir)` : ""}.`); }
     if (deneme >= 5) throw new Error(`${r.status} ${await r.text()}`);
     await new Promise(z => setTimeout(z, 1500 * 2 ** deneme));
     return istek(url, secenek, deneme + 1);
   }
   if (!r.ok) {
     const govde = await r.text();
-    if (r.status === 401 || r.status === 403) throw new Error(`Yetki hatası (${r.status}). Anahtar eksik ya da geçersiz olabilir. ${govde.slice(0, 200)}`);
+    if (r.status === 401 || r.status === 403 || /API_KEY_INVALID|API key not valid/.test(govde)) throw new Error(`Yetki hatası (${r.status}). Anahtar eksik ya da geçersiz olabilir. ${govde.slice(0, 200)}`);
     throw new Error(`${r.status} ${govde.slice(0, 300)}`);
   }
   return Buffer.from(await r.arrayBuffer());
@@ -126,6 +143,29 @@ const SAGLAYICILAR = {
       });
     }
   },
+  gemini: {
+    etiket: ses => `Gemini · ${ses}`,
+    varsayilanSes: async () => "Puck",
+    async seslendir(metin, ses) {
+      const model = opt("model", "gemini-2.5-flash-preview-tts");
+      const tarif = NAS.test(metin) ? GEMINI_TARIF_NAS : GEMINI_TARIF;
+      const govde = await istek(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": anahtar("GEMINI_API_KEY", "vekil-ekler") },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: `${tarif}: ${metin}` }] }],
+          generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: ses } } } }
+        })
+      });
+      const j = JSON.parse(govde.toString("utf8"));
+      const parca = j.candidates && j.candidates[0] && j.candidates[0].content && (j.candidates[0].content.parts || []).find(p => p.inlineData);
+      if (!parca) throw new Error("Gemini ses döndürmedi: " + JSON.stringify(j).slice(0, 200));
+      const pcm = Buffer.from(parca.inlineData.data, "base64");
+      const hz = (/rate=(\d+)/.exec(parca.inlineData.mimeType || "") || [, "24000"])[1];
+      /* Gemini ham PCM (16 bit, tek kanal) döndürür; temizle() için WAV'a sarılır */
+      return execFileSync("ffmpeg", ["-v", "error", "-f", "s16le", "-ar", hz, "-ac", "1", "-i", "pipe:0", "-f", "wav", "pipe:1"], { input: pcm, maxBuffer: 64 << 20 });
+    }
+  },
   deneme: {
     etiket: () => "Deneme (bip)",
     varsayilanSes: async () => "bip",
@@ -154,7 +194,7 @@ async function havuz(isler, n, fn) {
 async function uret() {
   const ad = opt("saglayici");
   const S = SAGLAYICILAR[ad];
-  if (!S) hata("--saglayici openai | elevenlabs | deneme olmalı.");
+  if (!S) hata("--saglayici openai | elevenlabs | gemini | deneme olmalı.");
   if (!ffmpegVarMi()) hata("ffmpeg bulunamadı.");
   let ses = opt("ses"), sesAd = null;
   if (!ses || ses === true) { const v = await S.varsayilanSes(); if (typeof v === "object") { ses = v.id; sesAd = v.ad; } else ses = v; }
@@ -163,14 +203,23 @@ async function uret() {
   console.log(`${liste.length} cümle, ses: ${S.etiket(ses, sesAd)} (${id})`);
   const onbellek = path.join(SES, "onbellek", id);
   fs.mkdirSync(onbellek, { recursive: true });
-  const eksik = liste.filter(l => !fs.existsSync(path.join(onbellek, l.key + ".mp3")));
-  console.log(`${liste.length - eksik.length} cümle önbellekte, ${eksik.length} cümle üretilecek.`);
-  const hatalar = [];
-  await havuz(eksik, +opt("paralel", 4), async l => {
+  let eksik = liste.filter(l => !fs.existsSync(path.join(onbellek, l.key + ".mp3")));
+  const sinir = +opt("sinir", 0);
+  if (sinir > 0 && eksik.length > sinir) eksik = eksik.slice(0, sinir);
+  console.log(`${liste.length - eksik.length} cümle önbellekte ya da bu çalıştırmada atlandı, ${eksik.length} cümle üretilecek.`);
+  const hatalar = []; let kotaDoldu = false;
+  await havuz(eksik, +opt("paralel", ad === "gemini" ? 1 : 4), async l => {
+    if (kotaDoldu) return;
     try { fs.writeFileSync(path.join(onbellek, l.key + ".mp3"), temizle(await S.seslendir(l.text, ses))); }
-    catch (e) { hatalar.push(`${l.key} "${l.text.slice(0, 40)}…": ${e.message}`); if (/Yetki hatası/.test(e.message)) { console.error("\n" + e.message); process.exit(1); } }
+    catch (e) {
+      if (/Günlük kota doldu/.test(e.message)) { if (!kotaDoldu) console.warn("\n" + e.message + " Kalanlar için komutu daha sonra yeniden çalıştırın; önbellekteki cümleler atlanır."); kotaDoldu = true; return; }
+      hatalar.push(`${l.key} "${l.text.slice(0, 40)}…": ${e.message}`); if (/Yetki hatası/.test(e.message)) { console.error("\n" + e.message); process.exit(1); }
+    }
   });
+  const kalan = liste.filter(l => !fs.existsSync(path.join(onbellek, l.key + ".mp3"))).length;
+  if (kalan) console.log(`Kalan: ${kalan} cümle henüz üretilmedi.`);
   if (hatalar.length) console.warn(`${hatalar.length} cümle üretilemedi:\n  ` + hatalar.slice(0, 10).join("\n  "));
+  if (!liste.some(l => fs.existsSync(path.join(onbellek, l.key + ".mp3")))) hata("Hiç ses üretilemedi; ses.json değiştirilmedi.");
   /* Paketle: aynı paketteki parçaları art arda ekle, konumlarını kaydet */
   const klasor = path.join(SES, id); fs.rmSync(klasor, { recursive: true, force: true }); fs.mkdirSync(klasor, { recursive: true });
   const paketler = {}, clips = {}, gruplar = {};

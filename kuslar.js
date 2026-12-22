@@ -1,5 +1,5 @@
 /* Sürüm etiketi: node surum.mjs ile güncellenir; index.html ile aynı olmalı. */
-const KUSLAR_SURUM = "20261123-1922";
+const KUSLAR_SURUM = "20261222-1853";
 /* Kuşların Yolculuğu: Ailecek'in ikinci sezonu.
    Veri: icerik-kuslar.js. Bu dosya index.html'deki ortak fonksiyonları (render, guide, say, P, G, family…)
    yalnızca fonksiyonların içinde kullanır; index.html'in ana betiğinden önce yüklenir. */
@@ -143,7 +143,7 @@ const S2 = (() => {
 
   /* ---------- Davet ve Kuşlar Meclisi ---------- */
   function davet() {
-    closeSheet(); G = null;
+    closeSheet(); G = null; AKIS.yer("kuslar");
     render(`
       <section class="ak-deed">
         <span class="ak-deed__eyebrow">Kuşların Yolculuğu</span>
@@ -156,6 +156,7 @@ const S2 = (() => {
   }
   let order = null;   // Meclis'te sırası gelecek üyeler (yeni seçimde herkes, eksik seçimde yalnızca kuşu olmayanlar)
   function meclis(i, eksik) {
+    G = null; AKIS.yer("kuslar");
     if (i === 0) { tidy(); order = eksik ? missingBirds() : family.slice(); if (!eksik) st().birds = {}; }
     if (!order) order = family.slice();
     if (i >= order.length) { order = null; saveP(); return map(); }
@@ -192,7 +193,7 @@ const S2 = (() => {
   function birdPicker(i) {
     closeSheet();
     const p = family[i]; if (!p) return screenSetup();
-    tidy();
+    tidy(); AKIS.yer("kussec", i);
     const mine = st().birds[p.name], owners = new Map(Object.entries(st().birds).map(([n, b]) => [b, n]));
     render(`
       <section class="ak-card center">
@@ -227,48 +228,14 @@ const S2 = (() => {
 
   /* ---------- Vadi haritası ---------- */
   function map() {
-    closeSheet(); G = null; checkBadges();
+    closeSheet(); G = null; checkBadges(); AKIS.yer("kuslar");
     if (!hasBirds()) return davet();
     tidy();
-    const n = VADILER.length, stepY = 150, top = 90, H = top + (n + 1) * stepY - 40;
-    const xs = i => [50, 26, 72, 34, 70, 28, 66][i % 7];
-    const pts = VADILER.map((v, i) => [xs(i), top + i * stepY]).concat([[50, top + n * stepY]]);
-    const cur = current(), doneIdx = cur ? vIndex(cur.id) : n;
-    const path = arr => arr.map(([x, y], i) => (i ? "L" : "M") + x + " " + y).join(" ");
-    const stations = VADILER.map((v, i) => {
-      const s = st().vadis[v.id] || 0, open = vadiOpen(v.id), isCur = cur && cur.id === v.id;
-      return `<button class="ak-station ${!open ? "is-locked" : ""} ${isCur ? "is-current" : ""} ${onFor(v.color)}" style="left:${pts[i][0]}%;top:${pts[i][1]}px;--c:var(${v.color})" data-act="s2-vadi" data-arg="${v.id}" aria-label="${esc(v.ad)}${open ? "" : " (kilitli)"}">
-        ${isCur ? `<span class="bird-pin">${BIRD}</span>` : ""}
-        <span class="ak-station__ico">${open ? v.e : "🔒"}</span>
-        <span class="ak-station__name">${esc(v.ad)}</span>
-        <span class="ak-station__stars">${s ? starStr(s) : open ? "Yeni!" : ""}</span>
-      </button>`;
-    }).join("");
-    const fin = pts[n], finalOpen = doneCount() === n;
-    render(`
-      ${guide(S2_SOZ.harita)}
-      <section class="ak-card" style="padding:12px 8px 20px;background:var(--ak-stars),var(--gece);color:var(--on-gece)">
-        <div style="display:flex;justify-content:space-between;align-items:center;padding:4px 10px 0;gap:8px">
-          <span class="ak-label" style="color:var(--yildiz)">Kuşların Yolculuğu · ${doneCount()}/${n} vadi</span>
-          <span style="font-size:22px;letter-spacing:2px">${family.map(p => (birdOf(p.name) || {}).e || "").join("")}</span>
-        </div>
-        <div class="map" style="height:${H}px">
-          <svg class="path" viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true">
-            <path class="road" d="${path(pts)}" vector-effect="non-scaling-stroke" style="stroke:color-mix(in srgb, var(--on-gece) 22%, transparent)"/>
-            <path class="road-done" d="${path(pts.slice(0, doneIdx + 1))}" vector-effect="non-scaling-stroke"/>
-            <path class="road-dash" d="${path(pts)}" vector-effect="non-scaling-stroke" style="stroke:var(--gece)"/>
-          </svg>
-          ${stations}
-          <button class="ak-station ak-station--final ${finalOpen ? "" : "is-locked"}" style="left:${fin[0]}%;top:${fin[1]}px" data-act="s2-vadi" data-arg="kaf" aria-label="Kaf Dağı">
-            ${!cur ? `<span class="bird-pin">${BIRD}</span>` : ""}
-            <span class="ak-station__ico">${finalOpen ? "🏔️" : "🔒"}</span>
-            <span class="ak-station__name">Kaf Dağı</span>
-            <span class="ak-station__stars">${st().finalDone ? "✓" : ""}</span>
-          </button>
-        </div>
-      </section>
-      <div class="btn-row"><button class="ak-btn" data-act="s2-gorev">Bahane Görevleri</button><button class="ak-btn ak-btn--ghost" data-act="home">Ana sayfa</button></div>
-      <div style="text-align:center"><button class="link muted" data-act="s2-davet">Kuşları yeniden seç</button></div>`, S2_SOZ.harita);
+    const cur = current(), n = VADILER.length, son = doneCount() === n;
+    render(`${SAHNE.harita({ vadi: true, act: "s2-vadi", baslik: `Yedi vadi <small>${doneCount()}/${n}</small>`,
+      ek: `<div class="harita-ust__dugme"><button class="mini" data-act="s2-gorev">🪶 Bahane Görevleri</button><button class="mini" data-act="s2-davet">Kuşları yeniden seç</button></div>`,
+      duraklar: VADILER.map(v => ({ id: v.id, ad: v.ad, ico: v.e, acik: vadiOpen(v.id), simdi: !!cur && cur.id === v.id, yildiz: st().vadis[v.id] || 0 })),
+      final: { id: "kaf", ad: "Kaf Dağı", ico: "🏔️", acik: son, simdi: !cur } })}`, S2_SOZ.harita);
   }
   function openVadi(id) {
     if (id === "kaf") {
@@ -337,7 +304,7 @@ const S2 = (() => {
 
   /* ---------- Bahane görevleri ---------- */
   function gorevScreen() {
-    closeSheet(); G = null;
+    closeSheet(); G = null; AKIS.yer("kusgorev");
     const last = [...VADILER].reverse().find(v => st().vadis[v.id]);
     const rows = family.map((p, i) => {
       const b = birdOf(p.name); if (!b) return "";
@@ -362,7 +329,7 @@ const S2 = (() => {
 
   /* ---------- Final: Kaf Dağı ve göl aynası (Simurg gösterilmez) ---------- */
   function final(step, m = 0) {
-    closeSheet(); G = null;
+    closeSheet(); G = null; AKIS.yer("kusfinal");
     const birds = family.filter(p => birdOf(p.name));
     const totalStars = VADILER.reduce((a, v) => a + (st().vadis[v.id] || 0), 0);
     const totalDeeds = birds.reduce((a, p) => a + deedsOf(p.name), 0);
@@ -428,5 +395,8 @@ const S2 = (() => {
     "s2-final": a => { const [s, m] = a.split(":"); final(+s, +m); }
   };
 
-  return { isVadi, theme, pool, intro, label, reward, slides, homeCard, homeRow, certButton, playBahane, badgeValue, lines, actions, unlocked, st, birdOf, tidy, birdPicker };
+  /* Ana sayfadaki "Oyun gecesi başlat" sıradaki vadiyi açar */
+  const siradakiGece = () => { const c = unlocked() && hasBirds() && current(); return c ? "v-" + c.id : null; };
+
+  return { siradakiGece, isVadi, theme, pool, intro, label, reward, slides, homeCard, homeRow, certButton, playBahane, badgeValue, lines, actions, unlocked, st, birdOf, tidy, birdPicker };
 })();

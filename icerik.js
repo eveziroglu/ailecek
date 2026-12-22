@@ -1,5 +1,5 @@
 /* Sürüm etiketi: node surum.mjs ile güncellenir; index.html ile aynı olmalı. */
-const ICERIK_SURUM = "20261123-1922";
+const ICERIK_SURUM = "20261222-1853";
 /* Ailecek oyun içeriği.
    Yeni kart eklemek için ilgili listeye bir satır eklemeniz yeterli.
    Bil Bakalım'da ilk seçenek doğru cevaptır (oyunda karıştırılır).
@@ -25,8 +25,8 @@ const GAMES = {
   hizli: { name: "Hızlı Tur", color: "--kandil", ico: "⚡", short: "30 saniyede hep birlikte sayın!" },
   kalkotur: { name: "Kalk-Otur", color: "--cini", ico: "🦘", short: "Doğruysa zıpla, yanlışsa çömel!" },
   hayvan: { name: "Hayvan Yürüyüşü", color: "--zumrut", ico: "🐾", short: "Hayvan gibi yürü, DUR deyince don!" },
-  bilmece: { name: "Bilmece", color: "--lale", ico: "❓", short: "Bilmecem bilmece, bil bakalım ne?" },
-  sirala: { name: "Kıssa Sıralama", color: "--firuze", ico: "🔢", short: "Olayları doğru sıraya dizin!" },
+  bilmece: { name: "Bilmece", color: "--lale", ico: "🧩", short: "Bilmecem bilmece, bil bakalım ne?" },
+  sirala: { name: "Kıssa Sıralama", color: "--firuze", ico: "📜", short: "Olayları doğru sıraya dizin!" },
   farkli: { name: "Hangisi Farklı?", color: "--nar", ico: "🔍", short: "Gruba uymayanı bulun!" },
   kalpdoktoru: { name: "Kalp Doktoru", color: "--zumrut", ico: "🌱", short: "Kalpte hangi ot bitti? İlacını bulalım!" },
   hikaye: { name: "Hikmetli Hikâye", color: "--cini", ico: "📖", short: "Dinle, düşün, hikmeti bul!" },
