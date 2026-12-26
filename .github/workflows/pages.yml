@@ -39,5 +39,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub yeni yüklenen dosyayı hemen listelemeyebiliyor; beklemeden yayın adımı hata veriyor
+      - run: sleep 20
       - id: deploy
         uses: actions/deploy-pages@v4

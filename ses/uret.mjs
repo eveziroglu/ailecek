@@ -29,6 +29,7 @@
 */
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -232,8 +233,10 @@ async function uret() {
       const buf = fs.readFileSync(f); clips[l.key] = [paket, ofs, buf.length]; parcalar.push(buf); ofs += buf.length;
     }
     if (!parcalar.length) continue;
-    fs.writeFileSync(path.join(klasor, paket + ".mp3"), Buffer.concat(parcalar));
-    paketler[paket] = `${id}/${paket}.mp3`; toplam += ofs;
+    const butun = Buffer.concat(parcalar);
+    fs.writeFileSync(path.join(klasor, paket + ".mp3"), butun);
+    /* Adresteki özet, paket değişince değişir: telefon önbellekteki eski paketi yeni konumlarla çalmasın */
+    paketler[paket] = `${id}/${paket}.mp3?v=${createHash("sha256").update(butun).digest("hex").slice(0, 8)}`; toplam += ofs;
     if (ofs > 15 * 1024 * 1024) console.warn(`  ! ${paket} paketi 15 MB'ı aşıyor (${(ofs / 1048576).toFixed(1)} MB); yayınlamak için bölün.`);
   }
   const mf = path.join(SES, "ses.json");

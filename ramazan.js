@@ -1,5 +1,5 @@
 /* Sürüm etiketi: node surum.mjs ile güncellenir; index.html ile aynı olmalı. */
-const RAMAZAN_SURUM = "20261222-2124";
+const RAMAZAN_SURUM = "20261226-1929";
 /* ============ RAMAZAN: MAHYA ============
    Her iftardan sonra beş dakika: sohbet, sofra oyunu, akşamın sözü, yarının iyiliği ve bir kandil.
    Her akşam mahyanın bir harfi yanar; yedi akşamda minareler arasına bir kelime yazılır.

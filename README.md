@@ -122,7 +122,7 @@ Hüdhüd'ün sesi, cihaz seslerinin yerine **yapay zekâ ile üretilmiş, neşel
 
 - Oyunun söyleyebileceği tüm sabit cümleler (yaklaşık 780 cümle, 46.000 karakter) sayfanın kendi `allSpeechLines()` fonksiyonundan alınır; ekrandaki metinle ses her zaman eşleşir.
 - İsim ve sayı içeren cümleler önceden üretilemez. Yapay zekâ sesinde bunların isimsiz karşılığı okunur ("Sıra Zeynep'te!" yerine "Sıra sende!"); isim ekranda görünür.
-- Ayarlardan **Yapay zekâ sesi** ile **Cihaz sesi** arasında geçiş yapılabilir. Bir yapay zekâ sesi, cümlelerin en az %90'ı üretilince kullanılır; o zamana kadar Hüdhüd cihazın sesiyle konuşur.
+- Ayarlardan **Yapay zekâ sesi** ile **Cihaz sesi** arasında geçiş yapılabilir. Üretim sürerken hazır olan cümleler yapay zekâ sesiyle çalınır; bir konuşmanın parçalarından biri bile eksikse tamamını cihazın sesi okur.
 
 Üretmek için (Node 18+, ffmpeg ve playwright gerekir):
 
