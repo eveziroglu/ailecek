@@ -8,9 +8,9 @@
     node ses/uret.mjs uret --saglayici openai       Tüm sesleri üretir, paketler ve ses/ses.json'a ekler
     node ses/uret.mjs uret --saglayici elevenlabs --ses <voice_id>
     node ses/uret.mjs uret --saglayici deneme       Anahtarsız deneme: cümle uzunluğunda bip sesleri (test için)
-    node ses/uret.mjs uret --saglayici gemini --ses Puck --varsayilan
-                                                    Google Gemini TTS ile üretir (Hüdhüd: Puck sesi)
-    node ses/uret.mjs uret --saglayici gemini --ses Puck --sinir 20
+    node ses/uret.mjs uret --saglayici gemini --ses Laomedeia --varsayilan
+                                                    Google Gemini TTS ile üretir (Hüdhüd: Laomedeia sesi)
+    node ses/uret.mjs uret --saglayici gemini --ses Laomedeia --sinir 20
                                                     Yalnızca ilk 20 eksik cümleyi üretir (deneme dinlemesi için)
 
   Seçenekler:
@@ -146,7 +146,7 @@ const SAGLAYICILAR = {
   },
   gemini: {
     etiket: ses => `Gemini · ${ses}`,
-    varsayilanSes: async () => "Puck",
+    varsayilanSes: async () => "Laomedeia",
     async seslendir(metin, ses) {
       const model = opt("model", "gemini-2.5-flash-preview-tts");
       const tarif = NAS.test(metin) ? GEMINI_TARIF_NAS : GEMINI_TARIF;
