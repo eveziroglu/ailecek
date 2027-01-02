@@ -1,10 +1,10 @@
 /* Ailecek çevrimdışı çalışma.
    Uygulama dosyaları ilk açılışta önbelleğe alınır; görseller, ses paketleri ve yazı tipleri
    kullanıldıkça eklenir. Yeni sürüm yayınlanınca SURUM değişir ve eski önbellek silinir. */
-const SURUM = "ailecek-20270102-0931";
-const KABUK = ["./", "index.html", "icerik.js?v=20270102-0931", "icerik-kuslar.js?v=20270102-0931", "kuslar.js?v=20270102-0931", "kalp.js?v=20270102-0931", "kainat.js?v=20270102-0931", "ramazan.js?v=20270102-0931", "akis.js?v=20270102-0931", "resim.js?v=20270102-0931", "sahne.js?v=20270102-0931", "manifest.webmanifest",
+const SURUM = "ailecek-20270102-1009";
+const KABUK = ["./", "index.html", "icerik.js?v=20270102-1009", "icerik-kuslar.js?v=20270102-1009", "kuslar.js?v=20270102-1009", "kalp.js?v=20270102-1009", "kainat.js?v=20270102-1009", "ramazan.js?v=20270102-1009", "akis.js?v=20270102-1009", "resim.js?v=20270102-1009", "sahne.js?v=20270102-1009", "manifest.webmanifest",
   "ikon/logo.svg", "ikon/ikon-192.png", "ikon/ikon-512.png", "ikon/apple-touch-icon.png", "gorsel/gorsel.json", "ses/ses.json",
-  "yazi/yazi.css?v=20270102-0931", "yazi/baloo2-latin-4a324d.woff2", "yazi/baloo2-latin-ext-0d1ee7.woff2", "yazi/figtree-latin-dab710.woff2", "yazi/figtree-latin-ext-c15953.woff2",
+  "yazi/yazi.css?v=20270102-1009", "yazi/baloo2-latin-4a324d.woff2", "yazi/baloo2-latin-ext-0d1ee7.woff2", "yazi/figtree-latin-dab710.woff2", "yazi/figtree-latin-ext-c15953.woff2",
   "hakkinda.html", "gizlilik.html"];
 
 /* Üç boyutlu simgeler sürümden sürüme değişmez; ayrı durur ki her güncellemede yeniden inmesin.
